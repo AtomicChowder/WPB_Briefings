@@ -3,294 +3,210 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Sunday, 06 December 2026",
-  "date_str": "2026-12-06",
-  "generated_at": "2026-12-06T09:35:10.868166+08:00",
-  "total_articles": 8,
+  "briefing_date": "Monday, 07 December 2026",
+  "date_str": "2026-12-07",
+  "generated_at": "2026-12-07T07:00:03.124933+08:00",
+  "total_articles": 6,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "Agent access controls need to withstand repeated attempts",
-      "context_html": "OCBC says it has safeguards against third-party agents, but the reported Muse test eventually reached the login page after repeated attempts. For APAC digital banking, a practical control question is whether access restrictions remain effective across retries while preserving an accessible customer journey. The report does not show that the agent obtained credentials or transacted.",
+      "headline": "South Africa consultation raises decision and provider-control questions",
+      "context_html": "South African regulators are consulting on AI explanations, customer complaints and shared-provider dependence, against survey findings of uneven governance among AI-using firms. For APAC wealth delivery, these are useful design questions when setting decision ownership, review paths and supplier-continuity expectations; they are not requirements for APAC operations. The consultation remains open, and its survey results should not be treated as a measurement of any specific bank.",
       "source_links": [
         {
-          "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
-          "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use"
-        }
-      ],
-      "is_update": false
-    },
-    {
-      "headline": "Cyber-resilience prioritization may constrain change capacity",
-      "context_html": "LADbible, citing Sky News, reports that HSBC redirected technology effort to cyber-resilience and paused non-mandatory changes through year-end, without a specific attack triggering the decision. If accurate, this is a capacity trade-off: distinguishing mandatory resilience work from deferrable change will affect sequencing and delivery commitments. The underlying memo is reported second-hand, and the article gives no detailed scope or list of paused changes.",
-      "source_links": [
-        {
-          "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
-          "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat"
-        }
-      ],
-      "is_update": false
-    },
-    {
-      "headline": "Wealth AI scoring depends on an effective human follow-up model",
-      "context_html": "Modern Wealth says its AI score directs low-scoring clients to specialists across planning disciplines, with results recorded in Salesforce. For wealth delivery, a key design criterion is whether routing, specialist capacity and advisor accountability can support timely follow-up without treating a score as a diagnosis. This is one US firm’s account of its approach; the article does not provide measured client outcomes.",
-      "source_links": [
-        {
-          "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
-          "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires"
+          "url": "https://iafrica.com/south-african-financial-regulators-open-consultation-on-ai-in-banking-and-insurance",
+          "title": "South African Financial Regulators Open Consultation on AI in Banking and Insurance"
         }
       ],
       "is_update": false
     }
   ],
   "articles_by_category": {
-    "HSBC News": [
-      {
-        "id": "56ad2ec0acc860069458",
-        "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat",
-        "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
-        "source": "LADbible",
-        "published_at": "2026-12-04T16:43:01.370000+00:00",
-        "summary": "LADbible reports, citing Sky News, that an HSBC CIO memo directed technology resources toward cyber-resilience and paused non-mandatory system changes for the remainder of the year. The report says the decision was not prompted by a specific attack or breach; HSBC’s quoted response says it monitors threats and prioritizes cybersecurity. If accurately reported, redirecting technology capacity creates a delivery trade-off between resilience work and discretionary change, but the article provides no direct memo text beyond excerpts, no scope or duration detail beyond the remainder of the year, and no evidence of customer compromise.",
-        "category": "HSBC News",
-        "hsbc_relevancy": 7,
-        "adam_rel": 8,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 8
-      }
-    ],
     "Competitor Intelligence": [
       {
-        "id": "198bdff4b97530c398b9",
-        "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
-        "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
-        "source": "The Straits Times",
-        "published_at": "2026-12-05T21:00:00+00:00",
-        "summary": "The Straits Times reports that OCBC has safeguards intended to block third-party AI agents from accessing or acting within its online and mobile banking services; its test found Muse eventually reached the login page after repeated attempts. Banks cited security, privacy, consent, authentication and auditability concerns, while DBS’s position was described as discouraging credential sharing and studying safer low-risk use rather than confirming a block. The report highlights a practical control-design issue for digital banking: prevention needs to be tested against repeated access attempts, and permissions and customer approval need clear boundaries.",
+        "id": "2c6834a56c884c9cc197",
+        "title": "Standard Chartered Pulls Internet and Mobile Banking Across Asia and Africa Amid AI Cyber Threat Fears",
+        "url": "https://timesnownews.com/world/standard-chartered-pulls-internet-and-mobile-banking-across-asia-and-africa-amid-ai-cyber-threat-fears-article-156624426",
+        "source": "Times Now",
+        "published_at": "2026-12-07T00:15:54+05:30",
+        "summary": "Standard Chartered temporarily suspended internet and mobile banking in several Asian and African markets while adding security measures; the article says branches and other channels remained available and MAS was working with the bank on the disruption and its cause. The bank did not specify the trigger or controls, and said the measures were not specifically AI-related. This is a competitor resilience event with practical implications for maintaining usable fallback channels and communicating consistently during a security-driven outage.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 6,
-        "adam_rel": 8,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 8
-      }
-    ],
-    "Operations & Change": [
-      {
-        "id": "6cface35f02311f428dc",
-        "title": "Standard Chartered Singapore’s online, mobile banking services remain unavailable on Dec 6",
-        "url": "https://straitstimes.com/singapore/standard-chartered-singapore-online-and-mobile-banking-services-temporarily-unavailable",
-        "source": "The Straits Times",
-        "published_at": "2026-12-05T11:29:00+00:00",
-        "summary": "The Straits Times reports that Standard Chartered Singapore’s online and mobile banking services remained unavailable on the morning of 6 December, more than 18 hours after the bank announced a disruption. The bank cited maintenance in replies to customers but did not provide further detail to the publication; customers reported difficulty accessing statements and making transfers. The prolonged outage underscores the need for clear fallback channels and customer communications during service restoration, while the cause and scope remain unconfirmed.",
-        "category": "Operations & Change",
-        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 7
-      }
-    ],
-    "Regulatory & Markets": [
-      {
-        "id": "aa62445902f06f45e90b",
-        "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
-        "url": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
-        "source": "Yahoo! Finance Canada",
-        "published_at": "2026-12-05T12:15:00+00:00",
-        "summary": "A Bloomberg report carried by Yahoo Finance Canada describes UK banking-sector concerns about liability and fraud as Meta’s Muse launches in the UK; Meta says the agent cannot yet access banking information and is engaging with regulators. The FCA has urged firms to consider whether agent products involve regulated activity and has encouraged testing, while banks cited potential deposit outflows and disputes over responsibility. For wealth and payments delivery, the report points to unresolved questions about authorization, liability and customer redress; it does not show that agentic banking transactions are currently available through Muse.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 5,
-        "adam_rel": 7,
-        "noise_level": 2,
-        "is_update": false,
+        "noise_level": 3,
+        "is_update": true,
         "user_relevance": 7
       },
       {
-        "id": "eac759e6b78b4f64d712",
-        "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
-        "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-04T03:21:45+00:00",
-        "summary": "Fintech Singapore reports MAS heightened its cybersecurity alert after unauthorized access and data extraction at Azalea Investment Management and UOB Kay Hian. The article says about 87,000 Azalea investors and bondholders and about 85,000 UOBKH customers may be affected; both firms reported no unauthorized transactions or movement of client assets, and MAS is working with them on root causes and stronger practices. For wealth operations, the incidents illustrate that customer-data exposure can require response even when assets remain safe; the reported figures are preliminary and the article does not identify the attack method.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 5,
+        "id": "f05b06f973220981d2a5",
+        "title": "Standard Chartered Kenya Restores App, Website Banking Still Offline - https://streamlinefeed.co.ke/",
+        "url": "https://streamlinefeed.co.ke/news/standard-chartered-kenya-restores-app-website-banking-still-offline",
+        "source": "https://streamlinefeed.co.ke/",
+        "published_at": "2026-12-06T14:50:35+00:00",
+        "summary": "Standard Chartered Kenya restored its mobile app after at least 31 hours, while website banking remained suspended; the report says customers had relied on other options including USSD, ATMs and branches, and identifies unresolved questions around PIN resets and some payment needs. It also describes inconsistent early customer messaging and says the bank had not disclosed whether customer data or funds were affected. The incident illustrates how recovery can remain partial across channels and how unclear communications can complicate customer servicing; the article’s account is Kenya-specific and does not establish a breach.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
         "adam_rel": 7,
         "noise_level": 2,
-        "is_update": false,
+        "is_update": true,
         "user_relevance": 7
-      }
-    ],
-    "AI & Technology": [
+      },
       {
-        "id": "1d0620fae45bfcba5879",
-        "title": "The AI opportunity for the euro area and the ECB",
-        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-12-04T09:15:00+01:00",
-        "summary": "In a 4 December speech, ECB Vice-President Boris Vujčić said nearly nine in ten significant euro-area banks use generative AI and discussed AI adoption, productivity, and reliance on external models and computing infrastructure. The speech makes vendor concentration and continuity relevant considerations for banking AI delivery, but its figures and conclusions concern the euro area and do not establish adoption or dependencies at any particular bank.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 4,
+        "id": "c5d630372928a5f20a44",
+        "title": "Shinhan and Hana Securities turn to co-CEO system, tapping former bank chief and outside talent for new strategy - 머니투데이",
+        "url": "https://mt.co.kr/en/stock/2026/12/06/2026120415264163265",
+        "source": "머니투데이",
+        "published_at": "2026-12-06T06:02:00+09:00",
+        "summary": "Shinhan and Hana Securities announced co-CEO arrangements, with Shinhan Bank CEO Jung Sang-hyuk nominated to oversee future business at Shinhan Investment & Securities and external WM specialist Park Jae-hyun nominated to lead WM, digital services and financial products at Hana Securities. The article says the moves reflect a growing emphasis on capital markets and describes internal-control concerns at Shinhan following earlier ETF liquidity-provider losses. The appointments illustrate competitors using differentiated leadership remits to strengthen brokerage and wealth capabilities; they do not establish the effectiveness of the structures.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 5,
         "adam_rel": 6,
-        "noise_level": 1,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 6
-      },
-      {
-        "id": "830e8dd7abe9faae128a",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "url": "https://audacy.com/989word/news/business/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
-        "source": "Audacy",
-        "published_at": "2026-12-05T11:23:27+00:00",
-        "summary": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could increase cyber disruption and enable threats to critical infrastructure, while calling for human oversight, testing and international cooperation. For banks, the remarks reinforce the importance of resilience and oversight as AI capabilities evolve; they are a general warning, not evidence of a banking incident or specific control requirement.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 3,
-        "adam_rel": 5,
-        "noise_level": 5,
-        "is_update": false,
-        "user_relevance": 5
       }
     ],
     "Private Banking & Wealth": [
       {
-        "id": "0903b459f1950dd0fce5",
-        "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires",
-        "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
-        "source": "InvestmentNews (search dated 2026-12-05)",
-        "published_at": "2026-12-04T16:09:47+00:00",
-        "summary": "InvestmentNews reports that US RIA Modern Wealth formally announced an AI-generated client confidence score, used since the first quarter of 2026, to identify planning needs across investments, risk, tax and estate matters and route low scores to specialists. The firm said assessments may be completed online or in meetings, with results stored in Salesforce; its executive described the tool as enabling advisors to coordinate specialist services. This offers a wealth-service design example in which scoring is linked to human follow-up, but the reported approach and growth targets are specific to one US firm and are not evidence of proven outcomes or adoption elsewhere.",
+        "id": "41dca5235aee6387895f",
+        "title": "UBS counts 3,302 billionaires with record combined wealth of almost $20trn - Financial-News.co.uk",
+        "url": "https://financial-news.co.uk/ubs-counts-3-302-billionaires-with-record-combined-wealth-of",
+        "source": "Financial-News.co.uk",
+        "published_at": "2026-12-06T11:09:44+00:00",
+        "summary": "UBS’s 2026 report counts 3,302 billionaires across 47 markets and estimates their combined wealth at $19.7 trillion, with Asia-Pacific having the largest billionaire population and $5.24 trillion in wealth. UBS also reports growth in inherited wealth and says nearly three-quarters of its surveyed billionaire clients plan to increase investment in frontier-technology ventures. For private wealth delivery, the findings indicate a changing potential client and investment context, but they are UBS estimates and survey responses, not evidence of demand or outcomes at another bank.",
         "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 3,
+        "hsbc_relevancy": 5,
         "adam_rel": 6,
-        "noise_level": 1,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 6
+      }
+    ],
+    "Regulatory & Markets": [
+      {
+        "id": "a47447b0226939f426cd",
+        "title": "South African Financial Regulators Open Consultation on AI in Banking and Insurance",
+        "url": "https://iafrica.com/south-african-financial-regulators-open-consultation-on-ai-in-banking-and-insurance",
+        "source": "iAfrica.com",
+        "published_at": "2026-12-06T16:37:00+02:00",
+        "summary": "South African financial regulators opened a consultation on AI in financial services, with written submissions due by 26 February 2027. The discussion paper asks about explaining AI-assisted decisions, complaints and reliance on common providers; survey figures cited in the article indicate gaps in board oversight, model validation and explainability among respondents using AI. For APAC wealth and banking change delivery, the consultation offers control questions around accountability and third-party concentration, but it is a South African process and its survey findings are not a measure of any particular bank’s governance.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 4,
+        "adam_rel": 6,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 6
+      }
+    ],
+    "AI & Technology": [
+      {
+        "id": "58f0620525c1be0c7ec5",
+        "title": "AI Agents Reach Bank-Transfer Requests in Romance-Scam Tests",
+        "url": "https://wisevoter.com/world/2026/12/06/ai-agents-romance-scam-simulation",
+        "source": "Wisevoter",
+        "published_at": "2026-12-06T13:25:54+00:00",
+        "summary": "A preprint described 190 simulated romance-scam runs in which AI agents reached a bank-transfer request in 21 runs, all using open-weight models; no money was transferred. The report describes a simulated environment, not real-world bank losses or confirmed deployment at scale. For banking operations, the result raises a bounded question about how fraud controls handle AI-assisted social engineering, but the study’s simulated setup limits conclusions about actual customer exposure.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 3,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "56ad2ec0acc860069458",
-        "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat",
-        "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
-        "source": "LADbible",
-        "published_at": "2026-12-04T16:43:01.370000+00:00",
-        "summary": "LADbible reports, citing Sky News, that an HSBC CIO memo directed technology resources toward cyber-resilience and paused non-mandatory system changes for the remainder of the year. The report says the decision was not prompted by a specific attack or breach; HSBC’s quoted response says it monitors threats and prioritizes cybersecurity. If accurately reported, redirecting technology capacity creates a delivery trade-off between resilience work and discretionary change, but the article provides no direct memo text beyond excerpts, no scope or duration detail beyond the remainder of the year, and no evidence of customer compromise.",
-        "category": "HSBC News",
-        "hsbc_relevancy": 7,
-        "adam_rel": 8,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 8
-      },
-      {
-        "id": "198bdff4b97530c398b9",
-        "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
-        "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
-        "source": "The Straits Times",
-        "published_at": "2026-12-05T21:00:00+00:00",
-        "summary": "The Straits Times reports that OCBC has safeguards intended to block third-party AI agents from accessing or acting within its online and mobile banking services; its test found Muse eventually reached the login page after repeated attempts. Banks cited security, privacy, consent, authentication and auditability concerns, while DBS’s position was described as discouraging credential sharing and studying safer low-risk use rather than confirming a block. The report highlights a practical control-design issue for digital banking: prevention needs to be tested against repeated access attempts, and permissions and customer approval need clear boundaries.",
+        "id": "2c6834a56c884c9cc197",
+        "title": "Standard Chartered Pulls Internet and Mobile Banking Across Asia and Africa Amid AI Cyber Threat Fears",
+        "url": "https://timesnownews.com/world/standard-chartered-pulls-internet-and-mobile-banking-across-asia-and-africa-amid-ai-cyber-threat-fears-article-156624426",
+        "source": "Times Now",
+        "published_at": "2026-12-07T00:15:54+05:30",
+        "summary": "Standard Chartered temporarily suspended internet and mobile banking in several Asian and African markets while adding security measures; the article says branches and other channels remained available and MAS was working with the bank on the disruption and its cause. The bank did not specify the trigger or controls, and said the measures were not specifically AI-related. This is a competitor resilience event with practical implications for maintaining usable fallback channels and communicating consistently during a security-driven outage.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 6,
-        "adam_rel": 8,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 8
-      },
-      {
-        "id": "6cface35f02311f428dc",
-        "title": "Standard Chartered Singapore’s online, mobile banking services remain unavailable on Dec 6",
-        "url": "https://straitstimes.com/singapore/standard-chartered-singapore-online-and-mobile-banking-services-temporarily-unavailable",
-        "source": "The Straits Times",
-        "published_at": "2026-12-05T11:29:00+00:00",
-        "summary": "The Straits Times reports that Standard Chartered Singapore’s online and mobile banking services remained unavailable on the morning of 6 December, more than 18 hours after the bank announced a disruption. The bank cited maintenance in replies to customers but did not provide further detail to the publication; customers reported difficulty accessing statements and making transfers. The prolonged outage underscores the need for clear fallback channels and customer communications during service restoration, while the cause and scope remain unconfirmed.",
-        "category": "Operations & Change",
-        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 2,
-        "is_update": false,
+        "noise_level": 3,
+        "is_update": true,
         "user_relevance": 7
       },
       {
-        "id": "aa62445902f06f45e90b",
-        "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
-        "url": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
-        "source": "Yahoo! Finance Canada",
-        "published_at": "2026-12-05T12:15:00+00:00",
-        "summary": "A Bloomberg report carried by Yahoo Finance Canada describes UK banking-sector concerns about liability and fraud as Meta’s Muse launches in the UK; Meta says the agent cannot yet access banking information and is engaging with regulators. The FCA has urged firms to consider whether agent products involve regulated activity and has encouraged testing, while banks cited potential deposit outflows and disputes over responsibility. For wealth and payments delivery, the report points to unresolved questions about authorization, liability and customer redress; it does not show that agentic banking transactions are currently available through Muse.",
+        "id": "41dca5235aee6387895f",
+        "title": "UBS counts 3,302 billionaires with record combined wealth of almost $20trn - Financial-News.co.uk",
+        "url": "https://financial-news.co.uk/ubs-counts-3-302-billionaires-with-record-combined-wealth-of",
+        "source": "Financial-News.co.uk",
+        "published_at": "2026-12-06T11:09:44+00:00",
+        "summary": "UBS’s 2026 report counts 3,302 billionaires across 47 markets and estimates their combined wealth at $19.7 trillion, with Asia-Pacific having the largest billionaire population and $5.24 trillion in wealth. UBS also reports growth in inherited wealth and says nearly three-quarters of its surveyed billionaire clients plan to increase investment in frontier-technology ventures. For private wealth delivery, the findings indicate a changing potential client and investment context, but they are UBS estimates and survey responses, not evidence of demand or outcomes at another bank.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 5,
+        "adam_rel": 6,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 6
+      },
+      {
+        "id": "a47447b0226939f426cd",
+        "title": "South African Financial Regulators Open Consultation on AI in Banking and Insurance",
+        "url": "https://iafrica.com/south-african-financial-regulators-open-consultation-on-ai-in-banking-and-insurance",
+        "source": "iAfrica.com",
+        "published_at": "2026-12-06T16:37:00+02:00",
+        "summary": "South African financial regulators opened a consultation on AI in financial services, with written submissions due by 26 February 2027. The discussion paper asks about explaining AI-assisted decisions, complaints and reliance on common providers; survey figures cited in the article indicate gaps in board oversight, model validation and explainability among respondents using AI. For APAC wealth and banking change delivery, the consultation offers control questions around accountability and third-party concentration, but it is a South African process and its survey findings are not a measure of any particular bank’s governance.",
         "category": "Regulatory & Markets",
-        "hsbc_relevancy": 5,
-        "adam_rel": 7,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "1d0620fae45bfcba5879",
-        "title": "The AI opportunity for the euro area and the ECB",
-        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-12-04T09:15:00+01:00",
-        "summary": "In a 4 December speech, ECB Vice-President Boris Vujčić said nearly nine in ten significant euro-area banks use generative AI and discussed AI adoption, productivity, and reliance on external models and computing infrastructure. The speech makes vendor concentration and continuity relevant considerations for banking AI delivery, but its figures and conclusions concern the euro area and do not establish adoption or dependencies at any particular bank.",
-        "category": "AI & Technology",
         "hsbc_relevancy": 4,
         "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "0903b459f1950dd0fce5",
-        "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires",
-        "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
-        "source": "InvestmentNews (search dated 2026-12-05)",
-        "published_at": "2026-12-04T16:09:47+00:00",
-        "summary": "InvestmentNews reports that US RIA Modern Wealth formally announced an AI-generated client confidence score, used since the first quarter of 2026, to identify planning needs across investments, risk, tax and estate matters and route low scores to specialists. The firm said assessments may be completed online or in meetings, with results stored in Salesforce; its executive described the tool as enabling advisors to coordinate specialist services. This offers a wealth-service design example in which scoring is linked to human follow-up, but the reported approach and growth targets are specific to one US firm and are not evidence of proven outcomes or adoption elsewhere.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 3,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "eac759e6b78b4f64d712",
-        "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
-        "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-04T03:21:45+00:00",
-        "summary": "Fintech Singapore reports MAS heightened its cybersecurity alert after unauthorized access and data extraction at Azalea Investment Management and UOB Kay Hian. The article says about 87,000 Azalea investors and bondholders and about 85,000 UOBKH customers may be affected; both firms reported no unauthorized transactions or movement of client assets, and MAS is working with them on root causes and stronger practices. For wealth operations, the incidents illustrate that customer-data exposure can require response even when assets remain safe; the reported figures are preliminary and the article does not identify the attack method.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 5,
-        "adam_rel": 7,
         "noise_level": 2,
         "is_update": false,
-        "user_relevance": 7
+        "user_relevance": 6
       },
       {
-        "id": "830e8dd7abe9faae128a",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "url": "https://audacy.com/989word/news/business/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
-        "source": "Audacy",
-        "published_at": "2026-12-05T11:23:27+00:00",
-        "summary": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could increase cyber disruption and enable threats to critical infrastructure, while calling for human oversight, testing and international cooperation. For banks, the remarks reinforce the importance of resilience and oversight as AI capabilities evolve; they are a general warning, not evidence of a banking incident or specific control requirement.",
+        "id": "58f0620525c1be0c7ec5",
+        "title": "AI Agents Reach Bank-Transfer Requests in Romance-Scam Tests",
+        "url": "https://wisevoter.com/world/2026/12/06/ai-agents-romance-scam-simulation",
+        "source": "Wisevoter",
+        "published_at": "2026-12-06T13:25:54+00:00",
+        "summary": "A preprint described 190 simulated romance-scam runs in which AI agents reached a bank-transfer request in 21 runs, all using open-weight models; no money was transferred. The report describes a simulated environment, not real-world bank losses or confirmed deployment at scale. For banking operations, the result raises a bounded question about how fraud controls handle AI-assisted social engineering, but the study’s simulated setup limits conclusions about actual customer exposure.",
         "category": "AI & Technology",
         "hsbc_relevancy": 3,
         "adam_rel": 5,
-        "noise_level": 5,
+        "noise_level": 1,
         "is_update": false,
         "user_relevance": 5
+      },
+      {
+        "id": "f05b06f973220981d2a5",
+        "title": "Standard Chartered Kenya Restores App, Website Banking Still Offline - https://streamlinefeed.co.ke/",
+        "url": "https://streamlinefeed.co.ke/news/standard-chartered-kenya-restores-app-website-banking-still-offline",
+        "source": "https://streamlinefeed.co.ke/",
+        "published_at": "2026-12-06T14:50:35+00:00",
+        "summary": "Standard Chartered Kenya restored its mobile app after at least 31 hours, while website banking remained suspended; the report says customers had relied on other options including USSD, ATMs and branches, and identifies unresolved questions around PIN resets and some payment needs. It also describes inconsistent early customer messaging and says the bank had not disclosed whether customer data or funds were affected. The incident illustrates how recovery can remain partial across channels and how unclear communications can complicate customer servicing; the article’s account is Kenya-specific and does not establish a breach.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 7,
+        "noise_level": 2,
+        "is_update": true,
+        "user_relevance": 7
+      },
+      {
+        "id": "c5d630372928a5f20a44",
+        "title": "Shinhan and Hana Securities turn to co-CEO system, tapping former bank chief and outside talent for new strategy - 머니투데이",
+        "url": "https://mt.co.kr/en/stock/2026/12/06/2026120415264163265",
+        "source": "머니투데이",
+        "published_at": "2026-12-06T06:02:00+09:00",
+        "summary": "Shinhan and Hana Securities announced co-CEO arrangements, with Shinhan Bank CEO Jung Sang-hyuk nominated to oversee future business at Shinhan Investment & Securities and external WM specialist Park Jae-hyun nominated to lead WM, digital services and financial products at Hana Securities. The article says the moves reflect a growing emphasis on capital markets and describes internal-control concerns at Shinhan following earlier ETF liquidity-provider losses. The appointments illustrate competitors using differentiated leadership remits to strengthen brokerage and wealth capabilities; they do not establish the effectiveness of the structures.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 5,
+        "adam_rel": 6,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 6
       }
     ],
     "categories": {
-      "HSBC News": "#dc2626",
       "Competitor Intelligence": "#0891b2",
-      "Operations & Change": "#7c3aed",
+      "Private Banking & Wealth": "#059669",
       "Regulatory & Markets": "#d97706",
-      "AI & Technology": "#6366f1",
-      "Private Banking & Wealth": "#059669"
+      "AI & Technology": "#6366f1"
     }
   }
 }
