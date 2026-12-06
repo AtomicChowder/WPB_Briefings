@@ -3,257 +3,294 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Thursday, 26 November 2026",
-  "date_str": "2026-11-26",
-  "generated_at": "2026-11-26T07:00:02.336894+08:00",
-  "total_articles": 7,
+  "briefing_date": "Sunday, 06 December 2026",
+  "date_str": "2026-12-06",
+  "generated_at": "2026-12-06T09:35:10.868166+08:00",
+  "total_articles": 8,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "External AI-agent access raises authorization and liability questions",
-      "context_html": "The KSNV report describes consumer hesitation, survey findings and US banks blocking some third-party agents that use customer credentials. For banking operations, a key control question is whether customers can authorize constrained agent actions without sharing passwords, and how disputed or mistaken actions would be handled. The evidence combines one local news report, survey results and expert commentary, so it should not be treated as a measure of APAC customer adoption or risk.",
+      "headline": "Agent access controls need to withstand repeated attempts",
+      "context_html": "OCBC says it has safeguards against third-party agents, but the reported Muse test eventually reached the login page after repeated attempts. For APAC digital banking, a practical control question is whether access restrictions remain effective across retries while preserving an accessible customer journey. The report does not show that the agent obtained credentials or transacted.",
       "source_links": [
         {
-          "url": "https://news3lv.com/news/local/consumers-weigh-risks-as-banks-warn-ai-agent-mistakes-could-be-customers-liability",
-          "title": "Consumers weigh risks as banks warn AI agent mistakes could be customers’ liability"
+          "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+          "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "Survey points to Asian interest in collecting as a wealth conversation",
-      "context_html": "HSBC Private Bank’s report says surveyed wealthy entrepreneurs in mainland China, Singapore and India show substantial fine-wine collecting, with many Singapore respondents expecting to spend more for enjoyment. For wealth delivery, this may inform client conversations and specialist-content needs, while any service decision would depend on validated client demand and the suitability of the offering. The findings are survey-based and do not demonstrate a change in client behaviour beyond the reported responses.",
+      "headline": "Cyber-resilience prioritization may constrain change capacity",
+      "context_html": "LADbible, citing Sky News, reports that HSBC redirected technology effort to cyber-resilience and paused non-mandatory changes through year-end, without a specific attack triggering the decision. If accurate, this is a capacity trade-off: distinguishing mandatory resilience work from deferrable change will affect sequencing and delivery commitments. The underlying memo is reported second-hand, and the article gives no detailed scope or list of paused changes.",
       "source_links": [
         {
-          "url": "https://fundselectorasia.com/asias-wealthy-are-leading-the-world-in-fine-wine-collecting-hsbc-private-bank",
-          "title": "Asia’s wealthy are leading the world in fine wine collecting – HSBC Private Bank - Fund Selector Asia"
+          "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
+          "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "Screen privacy and transaction authority are separate control questions",
-      "context_html": "Signal says operating-system agents may read displayed app content and is adding platform-specific screen protections, while acknowledging residual access paths. For wealth and banking delivery, a useful design question is whether controls cover only visible information or also data access, delegated permissions and actions; the article describes one app’s measures, not a tested banking standard.",
+      "headline": "Wealth AI scoring depends on an effective human follow-up model",
+      "context_html": "Modern Wealth says its AI score directs low-scoring clients to specialists across planning disciplines, with results recorded in Salesforce. For wealth delivery, a key design criterion is whether routing, specialist capacity and advisor accountability can support timely follow-up without treating a score as a diagnosis. This is one US firm’s account of its approach; the article does not provide measured client outcomes.",
       "source_links": [
         {
-          "url": "https://cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-          "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks - CNBC"
+          "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
+          "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires"
         }
       ],
       "is_update": false
     }
   ],
   "articles_by_category": {
-    "AI & Technology": [
+    "HSBC News": [
       {
-        "id": "37796e6934adc2961acd",
-        "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks - CNBC",
-        "url": "https://cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-        "source": "CNBC",
-        "published_at": "2026-11-24T07:25:41+00:00",
-        "summary": "Signal says it will block screenshots in its iOS app and enable screen security on Android when it detects an AI assistant trying to read the screen, citing the possibility that agents could capture app data beyond its control. It also says these measures do not close every access route, including data already stored on a device. The report notes that banks including JPMorgan Chase and OCBC restrict some third-party agent access; for banking change execution, the distinction between screen access, stored data and transaction authority is a practical control-design issue, not evidence of a common industry standard.",
-        "category": "AI & Technology",
+        "id": "56ad2ec0acc860069458",
+        "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat",
+        "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
+        "source": "LADbible",
+        "published_at": "2026-12-04T16:43:01.370000+00:00",
+        "summary": "LADbible reports, citing Sky News, that an HSBC CIO memo directed technology resources toward cyber-resilience and paused non-mandatory system changes for the remainder of the year. The report says the decision was not prompted by a specific attack or breach; HSBC’s quoted response says it monitors threats and prioritizes cybersecurity. If accurately reported, redirecting technology capacity creates a delivery trade-off between resilience work and discretionary change, but the article provides no direct memo text beyond excerpts, no scope or duration detail beyond the remainder of the year, and no evidence of customer compromise.",
+        "category": "HSBC News",
         "hsbc_relevancy": 7,
+        "adam_rel": 8,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 8
+      }
+    ],
+    "Competitor Intelligence": [
+      {
+        "id": "198bdff4b97530c398b9",
+        "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
+        "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+        "source": "The Straits Times",
+        "published_at": "2026-12-05T21:00:00+00:00",
+        "summary": "The Straits Times reports that OCBC has safeguards intended to block third-party AI agents from accessing or acting within its online and mobile banking services; its test found Muse eventually reached the login page after repeated attempts. Banks cited security, privacy, consent, authentication and auditability concerns, while DBS’s position was described as discouraging credential sharing and studying safer low-risk use rather than confirming a block. The report highlights a practical control-design issue for digital banking: prevention needs to be tested against repeated access attempts, and permissions and customer approval need clear boundaries.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 8,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 8
+      }
+    ],
+    "Operations & Change": [
+      {
+        "id": "6cface35f02311f428dc",
+        "title": "Standard Chartered Singapore’s online, mobile banking services remain unavailable on Dec 6",
+        "url": "https://straitstimes.com/singapore/standard-chartered-singapore-online-and-mobile-banking-services-temporarily-unavailable",
+        "source": "The Straits Times",
+        "published_at": "2026-12-05T11:29:00+00:00",
+        "summary": "The Straits Times reports that Standard Chartered Singapore’s online and mobile banking services remained unavailable on the morning of 6 December, more than 18 hours after the bank announced a disruption. The bank cited maintenance in replies to customers but did not provide further detail to the publication; customers reported difficulty accessing statements and making transfers. The prolonged outage underscores the need for clear fallback channels and customer communications during service restoration, while the cause and scope remain unconfirmed.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 4,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 7
+      }
+    ],
+    "Regulatory & Markets": [
+      {
+        "id": "aa62445902f06f45e90b",
+        "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+        "url": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
+        "source": "Yahoo! Finance Canada",
+        "published_at": "2026-12-05T12:15:00+00:00",
+        "summary": "A Bloomberg report carried by Yahoo Finance Canada describes UK banking-sector concerns about liability and fraud as Meta’s Muse launches in the UK; Meta says the agent cannot yet access banking information and is engaging with regulators. The FCA has urged firms to consider whether agent products involve regulated activity and has encouraged testing, while banks cited potential deposit outflows and disputes over responsibility. For wealth and payments delivery, the report points to unresolved questions about authorization, liability and customer redress; it does not show that agentic banking transactions are currently available through Muse.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 7
       },
       {
-        "id": "1ed30ea83bd78c0a2c3b",
-        "title": "Consumers weigh risks as banks warn AI agent mistakes could be customers’ liability",
-        "url": "https://news3lv.com/news/local/consumers-weigh-risks-as-banks-warn-ai-agent-mistakes-could-be-customers-liability",
-        "source": "KSNV",
-        "published_at": "2026-11-25T02:30:01+00:00",
-        "summary": "A KSNV report cites an ABA survey in which 27% of respondents said they were likely to let an AI agent autonomously manage their bank accounts in the next 12 months, while 20% said an agent had already requested login credentials or a card number. The report also describes consumer concerns, expert warnings about excessive permissions and manipulation, and several US banks blocking external agents from logging in with customer credentials. For banking delivery, the coverage underlines the need to distinguish authorized access from credential sharing and to define liability and escalation controls; the survey and expert views do not establish adoption or risk rates across markets.",
-        "category": "AI & Technology",
+        "id": "eac759e6b78b4f64d712",
+        "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
+        "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
+        "source": "Fintech Singapore",
+        "published_at": "2026-12-04T03:21:45+00:00",
+        "summary": "Fintech Singapore reports MAS heightened its cybersecurity alert after unauthorized access and data extraction at Azalea Investment Management and UOB Kay Hian. The article says about 87,000 Azalea investors and bondholders and about 85,000 UOBKH customers may be affected; both firms reported no unauthorized transactions or movement of client assets, and MAS is working with them on root causes and stronger practices. For wealth operations, the incidents illustrate that customer-data exposure can require response even when assets remain safe; the reported figures are preliminary and the article does not identify the attack method.",
+        "category": "Regulatory & Markets",
         "hsbc_relevancy": 5,
+        "adam_rel": 7,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 7
+      }
+    ],
+    "AI & Technology": [
+      {
+        "id": "1d0620fae45bfcba5879",
+        "title": "The AI opportunity for the euro area and the ECB",
+        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+        "source": "ECB-PRESS",
+        "published_at": "2026-12-04T09:15:00+01:00",
+        "summary": "In a 4 December speech, ECB Vice-President Boris Vujčić said nearly nine in ten significant euro-area banks use generative AI and discussed AI adoption, productivity, and reliance on external models and computing infrastructure. The speech makes vendor concentration and continuity relevant considerations for banking AI delivery, but its figures and conclusions concern the euro area and do not establish adoption or dependencies at any particular bank.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 4,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "6e2cce54c23bc41d688a",
-        "title": "SFF 2026 Hackcelerator Winner LinqAlpha Names New Chief Product Officer",
-        "url": "https://fintechnews.sg/142339/ai/linqalpha-jae-leeholland-chief-product-officer",
-        "source": "Fintech Singapore",
-        "published_at": "2026-11-25T07:27:09+00:00",
-        "summary": "AI investment-research firm LinqAlpha appointed Jae Leeholland as chief product officer to lead global product strategy and platform development for institutional investors. The company previously launched an AI Lab and raised US$22 million in Series A funding, according to the article. The appointment is a limited competitor signal on AI product leadership; the report does not establish product outcomes or adoption by financial institutions.",
+        "id": "830e8dd7abe9faae128a",
+        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+        "url": "https://audacy.com/989word/news/business/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+        "source": "Audacy",
+        "published_at": "2026-12-05T11:23:27+00:00",
+        "summary": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could increase cyber disruption and enable threats to critical infrastructure, while calling for human oversight, testing and international cooperation. For banks, the remarks reinforce the importance of resilience and oversight as AI capabilities evolve; they are a general warning, not evidence of a banking incident or specific control requirement.",
         "category": "AI & Technology",
         "hsbc_relevancy": 3,
         "adam_rel": 5,
-        "noise_level": 1,
+        "noise_level": 5,
         "is_update": false,
         "user_relevance": 5
       }
     ],
     "Private Banking & Wealth": [
       {
-        "id": "fe8326bcd332ed0fcbcb",
-        "title": "Asia’s wealthy are leading the world in fine wine collecting – HSBC Private Bank - Fund Selector Asia",
-        "url": "https://fundselectorasia.com/asias-wealthy-are-leading-the-world-in-fine-wine-collecting-hsbc-private-bank",
-        "source": "Fund Selector Asia",
-        "published_at": "2026-11-25T12:36:19+00:00",
-        "summary": "HSBC Private Bank and Justerini & Brooks published a survey-based report on fine wine and rare whisky collecting, drawing on more than 3,000 HNW and UHNW entrepreneurs. It says 54% of mainland China respondents collect fine wine, compared with 36% in Singapore and India, and 43% of Singapore respondents expect to spend more on their collections for enjoyment over the next 12 months. The findings offer public evidence of collecting interests among surveyed wealthy clients in Asia, but they do not establish broader market demand or specify any change to HSBC’s wealth services.",
+        "id": "0903b459f1950dd0fce5",
+        "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires",
+        "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
+        "source": "InvestmentNews (search dated 2026-12-05)",
+        "published_at": "2026-12-04T16:09:47+00:00",
+        "summary": "InvestmentNews reports that US RIA Modern Wealth formally announced an AI-generated client confidence score, used since the first quarter of 2026, to identify planning needs across investments, risk, tax and estate matters and route low scores to specialists. The firm said assessments may be completed online or in meetings, with results stored in Salesforce; its executive described the tool as enabling advisors to coordinate specialist services. This offers a wealth-service design example in which scoring is linked to human follow-up, but the reported approach and growth targets are specific to one US firm and are not evidence of proven outcomes or adoption elsewhere.",
         "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 8,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "3a1f94a607a3e26a9250",
-        "title": "Fine Wine, Whisky Buyers Widen Horizons For Tasty Results – HSBC - Wealth Briefing",
-        "url": "https://wealthbriefing.com/html/article.php/fine-wine%2C-whisky-buyers-widen-horizons-for-tasty-results--hsbc",
-        "source": "Wealth Briefing (search dated 2026-11-24)",
-        "published_at": "2026-11-24T19:08:43+00:00",
-        "summary": "HSBC Private Bank and Justerini & Brooks published the A Taste for Time report on fine-wine and rare-whisky collecting, based on a survey of more than 3,000 HNW and UHNW entrepreneurs. The article repeats previously reported survey findings on collecting and expected spending, and adds that Scotland exports 43 bottles of whisky every second to more than 160 markets. The coverage reinforces the public profile of passion assets in wealth discussions, but survey responses do not establish broader market demand or a change to HSBC services.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 7,
-        "adam_rel": 5,
-        "noise_level": 2,
-        "is_update": true,
-        "user_relevance": 5
-      },
-      {
-        "id": "f2a015d7f7952732de25",
-        "title": "UBP hires senior wealth planner in HK - Fund Selector Asia",
-        "url": "https://fundselectorasia.com/ubp-hires-senior-wealth-planner-in-hk",
-        "source": "Fund Selector Asia",
-        "published_at": "2026-11-24T00:01:00+00:00",
-        "summary": "UBP appointed Don Lai as senior wealth planner in Hong Kong, effective 23 November 2026, to support its North Asia wealth-planning business. The article says Lai previously held wealth-planning roles at UBS and DBS and earlier roles at Standard Chartered and HSBC. The hire is competitor context for Hong Kong wealth-planning capacity; the report provides no detail on client volumes or changes to service delivery.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      }
-    ],
-    "Regulatory & Markets": [
-      {
-        "id": "e83963f227eb897e6d33",
-        "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-        "url": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-11-25T18:30:00+01:00",
-        "summary": "The ECB and Sveriges Riksbank signed an agreement for Sweden to join T2 for large-value payments in Swedish kronor, with migration targeted for February 2030. The move would replace Sweden’s national settlement platform with shared European infrastructure while retaining settlement in central bank money. For banking operations, the long lead time makes migration planning and coordination with market participants relevant, but the announcement gives no detailed implementation plan or immediate service change.",
-        "category": "Regulatory & Markets",
         "hsbc_relevancy": 3,
-        "adam_rel": 4,
+        "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
+        "user_relevance": 6
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "37796e6934adc2961acd",
-        "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks - CNBC",
-        "url": "https://cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html",
-        "source": "CNBC",
-        "published_at": "2026-11-24T07:25:41+00:00",
-        "summary": "Signal says it will block screenshots in its iOS app and enable screen security on Android when it detects an AI assistant trying to read the screen, citing the possibility that agents could capture app data beyond its control. It also says these measures do not close every access route, including data already stored on a device. The report notes that banks including JPMorgan Chase and OCBC restrict some third-party agent access; for banking change execution, the distinction between screen access, stored data and transaction authority is a practical control-design issue, not evidence of a common industry standard.",
-        "category": "AI & Technology",
+        "id": "56ad2ec0acc860069458",
+        "title": "HSBC issues new cyberattack memo in attempt to protect bank from AI threat",
+        "url": "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
+        "source": "LADbible",
+        "published_at": "2026-12-04T16:43:01.370000+00:00",
+        "summary": "LADbible reports, citing Sky News, that an HSBC CIO memo directed technology resources toward cyber-resilience and paused non-mandatory system changes for the remainder of the year. The report says the decision was not prompted by a specific attack or breach; HSBC’s quoted response says it monitors threats and prioritizes cybersecurity. If accurately reported, redirecting technology capacity creates a delivery trade-off between resilience work and discretionary change, but the article provides no direct memo text beyond excerpts, no scope or duration detail beyond the remainder of the year, and no evidence of customer compromise.",
+        "category": "HSBC News",
         "hsbc_relevancy": 7,
+        "adam_rel": 8,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 8
+      },
+      {
+        "id": "198bdff4b97530c398b9",
+        "title": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
+        "url": "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
+        "source": "The Straits Times",
+        "published_at": "2026-12-05T21:00:00+00:00",
+        "summary": "The Straits Times reports that OCBC has safeguards intended to block third-party AI agents from accessing or acting within its online and mobile banking services; its test found Muse eventually reached the login page after repeated attempts. Banks cited security, privacy, consent, authentication and auditability concerns, while DBS’s position was described as discouraging credential sharing and studying safer low-risk use rather than confirming a block. The report highlights a practical control-design issue for digital banking: prevention needs to be tested against repeated access attempts, and permissions and customer approval need clear boundaries.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 8,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 8
+      },
+      {
+        "id": "6cface35f02311f428dc",
+        "title": "Standard Chartered Singapore’s online, mobile banking services remain unavailable on Dec 6",
+        "url": "https://straitstimes.com/singapore/standard-chartered-singapore-online-and-mobile-banking-services-temporarily-unavailable",
+        "source": "The Straits Times",
+        "published_at": "2026-12-05T11:29:00+00:00",
+        "summary": "The Straits Times reports that Standard Chartered Singapore’s online and mobile banking services remained unavailable on the morning of 6 December, more than 18 hours after the bank announced a disruption. The bank cited maintenance in replies to customers but did not provide further detail to the publication; customers reported difficulty accessing statements and making transfers. The prolonged outage underscores the need for clear fallback channels and customer communications during service restoration, while the cause and scope remain unconfirmed.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 4,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 7
       },
       {
-        "id": "fe8326bcd332ed0fcbcb",
-        "title": "Asia’s wealthy are leading the world in fine wine collecting – HSBC Private Bank - Fund Selector Asia",
-        "url": "https://fundselectorasia.com/asias-wealthy-are-leading-the-world-in-fine-wine-collecting-hsbc-private-bank",
-        "source": "Fund Selector Asia",
-        "published_at": "2026-11-25T12:36:19+00:00",
-        "summary": "HSBC Private Bank and Justerini & Brooks published a survey-based report on fine wine and rare whisky collecting, drawing on more than 3,000 HNW and UHNW entrepreneurs. It says 54% of mainland China respondents collect fine wine, compared with 36% in Singapore and India, and 43% of Singapore respondents expect to spend more on their collections for enjoyment over the next 12 months. The findings offer public evidence of collecting interests among surveyed wealthy clients in Asia, but they do not establish broader market demand or specify any change to HSBC’s wealth services.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 8,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "e83963f227eb897e6d33",
-        "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-        "url": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-11-25T18:30:00+01:00",
-        "summary": "The ECB and Sveriges Riksbank signed an agreement for Sweden to join T2 for large-value payments in Swedish kronor, with migration targeted for February 2030. The move would replace Sweden’s national settlement platform with shared European infrastructure while retaining settlement in central bank money. For banking operations, the long lead time makes migration planning and coordination with market participants relevant, but the announcement gives no detailed implementation plan or immediate service change.",
+        "id": "aa62445902f06f45e90b",
+        "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+        "url": "https://ca.finance.yahoo.com/news/meta-muse-puts-britain-banks-121500921.html",
+        "source": "Yahoo! Finance Canada",
+        "published_at": "2026-12-05T12:15:00+00:00",
+        "summary": "A Bloomberg report carried by Yahoo Finance Canada describes UK banking-sector concerns about liability and fraud as Meta’s Muse launches in the UK; Meta says the agent cannot yet access banking information and is engaging with regulators. The FCA has urged firms to consider whether agent products involve regulated activity and has encouraged testing, while banks cited potential deposit outflows and disputes over responsibility. For wealth and payments delivery, the report points to unresolved questions about authorization, liability and customer redress; it does not show that agentic banking transactions are currently available through Muse.",
         "category": "Regulatory & Markets",
-        "hsbc_relevancy": 3,
-        "adam_rel": 4,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 4
-      },
-      {
-        "id": "3a1f94a607a3e26a9250",
-        "title": "Fine Wine, Whisky Buyers Widen Horizons For Tasty Results – HSBC - Wealth Briefing",
-        "url": "https://wealthbriefing.com/html/article.php/fine-wine%2C-whisky-buyers-widen-horizons-for-tasty-results--hsbc",
-        "source": "Wealth Briefing (search dated 2026-11-24)",
-        "published_at": "2026-11-24T19:08:43+00:00",
-        "summary": "HSBC Private Bank and Justerini & Brooks published the A Taste for Time report on fine-wine and rare-whisky collecting, based on a survey of more than 3,000 HNW and UHNW entrepreneurs. The article repeats previously reported survey findings on collecting and expected spending, and adds that Scotland exports 43 bottles of whisky every second to more than 160 markets. The coverage reinforces the public profile of passion assets in wealth discussions, but survey responses do not establish broader market demand or a change to HSBC services.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 7,
-        "adam_rel": 5,
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
         "noise_level": 2,
-        "is_update": true,
-        "user_relevance": 5
+        "is_update": false,
+        "user_relevance": 7
       },
       {
-        "id": "1ed30ea83bd78c0a2c3b",
-        "title": "Consumers weigh risks as banks warn AI agent mistakes could be customers’ liability",
-        "url": "https://news3lv.com/news/local/consumers-weigh-risks-as-banks-warn-ai-agent-mistakes-could-be-customers-liability",
-        "source": "KSNV",
-        "published_at": "2026-11-25T02:30:01+00:00",
-        "summary": "A KSNV report cites an ABA survey in which 27% of respondents said they were likely to let an AI agent autonomously manage their bank accounts in the next 12 months, while 20% said an agent had already requested login credentials or a card number. The report also describes consumer concerns, expert warnings about excessive permissions and manipulation, and several US banks blocking external agents from logging in with customer credentials. For banking delivery, the coverage underlines the need to distinguish authorized access from credential sharing and to define liability and escalation controls; the survey and expert views do not establish adoption or risk rates across markets.",
+        "id": "1d0620fae45bfcba5879",
+        "title": "The AI opportunity for the euro area and the ECB",
+        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+        "source": "ECB-PRESS",
+        "published_at": "2026-12-04T09:15:00+01:00",
+        "summary": "In a 4 December speech, ECB Vice-President Boris Vujčić said nearly nine in ten significant euro-area banks use generative AI and discussed AI adoption, productivity, and reliance on external models and computing infrastructure. The speech makes vendor concentration and continuity relevant considerations for banking AI delivery, but its figures and conclusions concern the euro area and do not establish adoption or dependencies at any particular bank.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 5,
+        "hsbc_relevancy": 4,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "f2a015d7f7952732de25",
-        "title": "UBP hires senior wealth planner in HK - Fund Selector Asia",
-        "url": "https://fundselectorasia.com/ubp-hires-senior-wealth-planner-in-hk",
-        "source": "Fund Selector Asia",
-        "published_at": "2026-11-24T00:01:00+00:00",
-        "summary": "UBP appointed Don Lai as senior wealth planner in Hong Kong, effective 23 November 2026, to support its North Asia wealth-planning business. The article says Lai previously held wealth-planning roles at UBS and DBS and earlier roles at Standard Chartered and HSBC. The hire is competitor context for Hong Kong wealth-planning capacity; the report provides no detail on client volumes or changes to service delivery.",
+        "id": "0903b459f1950dd0fce5",
+        "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires",
+        "url": "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
+        "source": "InvestmentNews (search dated 2026-12-05)",
+        "published_at": "2026-12-04T16:09:47+00:00",
+        "summary": "InvestmentNews reports that US RIA Modern Wealth formally announced an AI-generated client confidence score, used since the first quarter of 2026, to identify planning needs across investments, risk, tax and estate matters and route low scores to specialists. The firm said assessments may be completed online or in meetings, with results stored in Salesforce; its executive described the tool as enabling advisors to coordinate specialist services. This offers a wealth-service design example in which scoring is linked to human follow-up, but the reported approach and growth targets are specific to one US firm and are not evidence of proven outcomes or adoption elsewhere.",
         "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
+        "hsbc_relevancy": 3,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "6e2cce54c23bc41d688a",
-        "title": "SFF 2026 Hackcelerator Winner LinqAlpha Names New Chief Product Officer",
-        "url": "https://fintechnews.sg/142339/ai/linqalpha-jae-leeholland-chief-product-officer",
+        "id": "eac759e6b78b4f64d712",
+        "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
+        "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
         "source": "Fintech Singapore",
-        "published_at": "2026-11-25T07:27:09+00:00",
-        "summary": "AI investment-research firm LinqAlpha appointed Jae Leeholland as chief product officer to lead global product strategy and platform development for institutional investors. The company previously launched an AI Lab and raised US$22 million in Series A funding, according to the article. The appointment is a limited competitor signal on AI product leadership; the report does not establish product outcomes or adoption by financial institutions.",
+        "published_at": "2026-12-04T03:21:45+00:00",
+        "summary": "Fintech Singapore reports MAS heightened its cybersecurity alert after unauthorized access and data extraction at Azalea Investment Management and UOB Kay Hian. The article says about 87,000 Azalea investors and bondholders and about 85,000 UOBKH customers may be affected; both firms reported no unauthorized transactions or movement of client assets, and MAS is working with them on root causes and stronger practices. For wealth operations, the incidents illustrate that customer-data exposure can require response even when assets remain safe; the reported figures are preliminary and the article does not identify the attack method.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
+        "noise_level": 2,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "830e8dd7abe9faae128a",
+        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+        "url": "https://audacy.com/989word/news/business/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+        "source": "Audacy",
+        "published_at": "2026-12-05T11:23:27+00:00",
+        "summary": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could increase cyber disruption and enable threats to critical infrastructure, while calling for human oversight, testing and international cooperation. For banks, the remarks reinforce the importance of resilience and oversight as AI capabilities evolve; they are a general warning, not evidence of a banking incident or specific control requirement.",
         "category": "AI & Technology",
         "hsbc_relevancy": 3,
         "adam_rel": 5,
-        "noise_level": 1,
+        "noise_level": 5,
         "is_update": false,
         "user_relevance": 5
       }
     ],
     "categories": {
+      "HSBC News": "#dc2626",
+      "Competitor Intelligence": "#0891b2",
+      "Operations & Change": "#7c3aed",
+      "Regulatory & Markets": "#d97706",
       "AI & Technology": "#6366f1",
-      "Private Banking & Wealth": "#059669",
-      "Regulatory & Markets": "#d97706"
+      "Private Banking & Wealth": "#059669"
     }
   }
 }
