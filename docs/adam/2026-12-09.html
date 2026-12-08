@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WPB Intelligence Briefing — Wednesday, 09 December 2026 — Adam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    :root {
+      --hsbc-red: #DB0011;
+      --hsbc-red-dark: #a80009;
+      --navy: #1a1f36;
+      --navy-dark: #0f1424;
+      --navy-mid: #252b47;
+      --surface: #f4f5f7;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --text: #1f2937;
+      --text-mid: #6b7280;
+      --text-light: #9ca3af;
+      --chart-bg: #0a0f1e;
+      --chart-grid: #1e2a3a;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--surface); color: var(--text); line-height: 1.6; }
+    a { color: var(--hsbc-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { font-weight: 600; }
+
+    /* ── Header ── */
+    .site-header {
+      background: var(--navy);
+      border-top: 4px solid var(--hsbc-red);
+      padding: 20px 32px;
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .header-brand { display: flex; align-items: center; gap: 14px; }
+    /* Brand mark: a 4px HSBC-red keyline, not a pseudo-logo. To use the official
+       HSBC logo, add the approved SVG from the design kit as docs/assets/hsbc-logo.svg
+       and swap this block for an <img>. Never hand-draw the trademark. */
+    .hsbc-keyline {
+      width: 4px; height: 40px; background: var(--hsbc-red);
+      flex-shrink: 0;
+    }
+    .brand-text h1 { font-size: 18px; font-weight: 700; color: #fff; letter-spacing: -0.3px; }
+    .brand-text p { font-size: 12px; color: #8a93b2; margin-top: 1px; }
+    .header-meta { text-align: right; }
+    .header-meta .date { font-size: 14px; font-weight: 600; color: #fff; }
+    .header-meta .user-info { font-size: 12px; color: #8a93b2; margin-top: 3px; }
+    .header-meta .user-name { color: #c9d0e8; font-weight: 500; }
+
+    /* ── Shared layout ── */
+    .section-wrap { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+    section { padding: 40px 0; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
+      color: var(--hsbc-red); margin-bottom: 10px;
+    }
+    .section-label::before {
+      content: ''; display: block; width: 16px; height: 2px; background: var(--hsbc-red);
+    }
+    .section-title { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .section-sub { font-size: 13px; color: var(--text-mid); margin-bottom: 28px; }
+
+    /* ── Talking Points ── */
+    .talking-points-section { background: var(--surface); }
+    .tp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    @media (max-width: 900px) { .tp-grid { grid-template-columns: 1fr; } }
+    .tp-card {
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      display: flex; gap: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+      position: relative;
+      overflow: hidden;
+    }
+    .tp-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px; background: var(--hsbc-red);
+    }
+    .tp-card.is-update::before { background: #d97706; }
+    .tp-num {
+      flex-shrink: 0;
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--hsbc-red);
+      color: white; font-weight: 700; font-size: 14px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .tp-card.is-update .tp-num { background: #d97706; }
+    .tp-body { flex: 1; min-width: 0; }
+    .tp-update-badge {
+      display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.5px;
+      background: #fef3c7; color: #92400e; border-radius: 4px; padding: 2px 7px;
+      margin-bottom: 8px; text-transform: uppercase;
+    }
+    .tp-headline { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 10px; line-height: 1.4; }
+    .tp-context { font-size: 13px; color: var(--text-mid); line-height: 1.65; margin-bottom: 14px; }
+    .tp-context strong { color: var(--text); }
+    .tp-sources { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tp-source-link {
+      font-size: 11px; font-weight: 500;
+      color: var(--hsbc-red); background: #fff0f1; border: 1px solid #fbc4c8;
+      border-radius: 4px; padding: 3px 8px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px;
+    }
+    .tp-source-link:hover { background: #ffe0e3; text-decoration: none; }
+
+    /* ── Chart section ── */
+    .chart-section { background: var(--chart-bg); padding: 48px 0; }
+    .chart-section .section-label { color: #e05565; }
+    .chart-section .section-label::before { background: #e05565; }
+    .chart-section .section-title { color: #e2e8f0; }
+    .chart-section .section-sub { color: #64748b; }
+    .chart-layout { display: grid; grid-template-columns: 1fr 180px; gap: 24px; align-items: start; }
+    @media (max-width: 900px) { .chart-layout { grid-template-columns: 1fr; } }
+    #bubble-chart-container svg { display: block; width: 100%; }
+    .chart-legend { padding-top: 40px; }
+    .legend-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 7px 0; cursor: pointer;
+      font-size: 12px; color: #94a3b8;
+      border-bottom: 1px solid #1e2a3a;
+      transition: color 0.15s;
+    }
+    .legend-item:hover { color: #e2e8f0; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .chart-note {
+      margin-top: 14px; font-size: 11px; color: #475569; line-height: 1.6;
+    }
+    .chart-tooltip {
+      position: fixed; display: none;
+      background: #1e293b; color: #f1f5f9;
+      padding: 12px 16px; border-radius: 10px;
+      font-size: 13px; max-width: 300px;
+      pointer-events: none; z-index: 9999;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+      border: 1px solid #334155; line-height: 1.5;
+    }
+
+    /* ── Feed section ── */
+    .feed-section { background: var(--surface); }
+    .category-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .cat-tab {
+      font-size: 12px; font-weight: 500; padding: 6px 14px;
+      border-radius: 20px; border: 1px solid var(--border);
+      background: white; color: var(--text-mid);
+      cursor: pointer; transition: all 0.15s;
+    }
+    .cat-tab:hover { border-color: var(--hsbc-red); color: var(--hsbc-red); }
+    .cat-tab.active { background: var(--hsbc-red); color: white; border-color: var(--hsbc-red); }
+    .category-section { margin-bottom: 36px; }
+    .category-header {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 14px; font-weight: 600; color: var(--navy);
+      margin-bottom: 14px; padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
+    .cat-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .article-card {
+      background: var(--card); border-radius: 10px;
+      border: 1px solid var(--border);
+      padding: 18px; display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      transition: box-shadow 0.15s, border-color 0.15s;
+    }
+    .article-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.1); border-color: #d1d5db; }
+    .article-card.chart-highlighted {
+      border-color: var(--hsbc-red);
+      box-shadow: 0 0 0 2px rgba(219,0,17,0.15), 0 4px 16px rgba(0,0,0,0.1);
+    }
+    .article-scores { display: flex; gap: 8px; flex-wrap: wrap; }
+    .score-badge {
+      font-size: 10px; font-weight: 600; padding: 3px 7px;
+      border-radius: 4px; display: flex; align-items: center; gap: 4px;
+    }
+    .score-badge.hsbc { background: #fff0f1; color: #9b1c1c; }
+    .score-badge.rel  { background: #eff6ff; color: #1e40af; }
+    .score-badge.noise { background: #f0fdf4; color: #166534; letter-spacing: 1px; }
+    .article-title { font-size: 14px; font-weight: 600; line-height: 1.4; }
+    .article-title a { color: var(--navy); }
+    .article-title a:hover { color: var(--hsbc-red); text-decoration: none; }
+    .article-summary { font-size: 12px; color: var(--text-mid); line-height: 1.6; flex: 1; }
+    .article-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 11px; color: var(--text-light);
+      padding-top: 10px; border-top: 1px solid var(--border);
+    }
+    .article-source { font-weight: 500; color: var(--text-mid); }
+
+    /* ── Briefing navigation ── */
+    .nav-bar { background: var(--navy-mid); border-bottom: 1px solid #1e2640; padding: 8px 32px; }
+    .nav-inner {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .nav-btn {
+      font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 5px;
+      background: rgba(255,255,255,0.07); color: #c9d0e8;
+      border: 1px solid rgba(255,255,255,0.1); white-space: nowrap;
+    }
+    .nav-btn:hover:not(.nav-disabled) { background: var(--hsbc-red); color: white; border-color: var(--hsbc-red); text-decoration: none; }
+    .nav-btn.nav-disabled { opacity: 0.4; cursor: default; }
+    .nav-current { font-size: 13px; font-weight: 600; color: #fff; text-align: center; flex: 1; }
+
+    /* ── Footer ── */
+    .site-footer {
+      background: var(--navy-dark); border-top: 1px solid #1e2640;
+      padding: 20px 32px; text-align: center;
+      font-size: 12px; color: #475569;
+    }
+    .site-footer span { color: #64748b; }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <div class="hsbc-keyline"></div>
+      <div class="brand-text">
+        <h1>WPB Market Intelligence</h1>
+        <p>Private Banking &amp; Wealth Solutions · Asia Pacific</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="date">Wednesday, 09 December 2026</div>
+      <div class="user-info">
+        Prepared for <span class="user-name">Adam Chow</span>
+      </div>
+      <div class="user-info">Head of Change Execution, WPB Private Banking &amp; Wealth Solutions, Asia Pacific</div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-bar">
+  <div class="nav-inner">
+    
+    <a class="nav-btn nav-prev" href="./2026-12-08.html">‹ 8 Dec 2026</a>
+    
+    <span class="nav-current">Wednesday, 09 December 2026</span>
+    <a class="nav-btn nav-latest" href="./index.html">Latest ›</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     SECTION 1 — KEY TALKING POINTS
+════════════════════════════════════════════ -->
+<section class="talking-points-section">
+  <div class="section-wrap">
+    <div class="section-label">Intelligence Summary</div>
+    <h2 class="section-title">Today's Key Talking Points</h2>
+    <p class="section-sub">10 articles analysed · Top 3 insights ranked by strategic relevance to your role</p>
+    <div class="tp-grid">
+      
+      <div class="tp-card">
+        <div class="tp-num">1</div>
+        <div class="tp-body">
+          
+          <h3 class="tp-headline">Tokenised gold adds delivery questions beyond digital access</h3>
+          <p class="tp-context">DBS has launched a token backed by physical gold for customers using its app, with institutional exchange listing and physical redemption still planned. A practical delivery question is how customer support, custody evidence and redemption exceptions will work across retail and institutional channels. The article does not describe those operating processes or report customer uptake.</p>
+          
+          <div class="tp-sources">
+            
+            <a href="https://fintechnews.sg/143480/wealthtech/dbs-physical-gold-token-singapore-retail" target="_blank" rel="noopener" class="tp-source-link" title="DBS Launches Physical Gold Token for Retail Investors in Singapore">DBS Launches Physical Gold Token for Retail Investors in Singapore</a>
+            
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 2 — INTELLIGENCE RADAR (BUBBLE CHART)
+════════════════════════════════════════════ -->
+<section class="chart-section">
+  <div class="section-wrap">
+    <div class="section-label">Intelligence Radar</div>
+    <h2 class="section-title">Article Signal Map</h2>
+    <p class="section-sub">Y-axis: HSBC relevancy · X-axis: Relevance to your role · Bubble size: media noise level · Click any bubble to open article</p>
+    <div class="chart-layout">
+      <div id="bubble-chart-container"></div>
+      <div>
+        <div class="chart-legend" id="chart-legend"></div>
+        <div class="chart-note">
+          Bubble size reflects how many sources are covering a story (noise level 1–5).<br><br>
+          Top-right zone = highest strategic priority.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="chart-tooltip" id="chart-tooltip"></div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 3 — INTELLIGENCE FEED
+════════════════════════════════════════════ -->
+<section class="feed-section">
+  <div class="section-wrap">
+    <div class="section-label">Intelligence Feed</div>
+    <h2 class="section-title">Articles by Category</h2>
+    <p class="section-sub">Up to 5 articles per category · Scores reflect HSBC relevancy and personal relevance</p>
+    <div class="category-tabs" id="category-tabs">
+      <button class="cat-tab active" data-cat="all">All (10)</button>
+      
+      <button class="cat-tab" data-cat="Private Banking &amp; Wealth">
+        Private Banking &amp; Wealth (4)
+      </button>
+      
+      <button class="cat-tab" data-cat="AI &amp; Technology">
+        AI &amp; Technology (4)
+      </button>
+      
+      <button class="cat-tab" data-cat="Regulatory &amp; Markets">
+        Regulatory &amp; Markets (1)
+      </button>
+      
+      <button class="cat-tab" data-cat="Competitor Intelligence">
+        Competitor Intelligence (1)
+      </button>
+      
+    </div>
+    
+    <div class="category-section" data-category-group="Private Banking &amp; Wealth">
+      <h3 class="category-header">
+        <span class="cat-dot" style="background: #059669"></span>
+        Private Banking &amp; Wealth
+      </h3>
+      <div class="articles-grid">
+        
+        <article class="article-card" id="article-3761e810cca0d751b4c6" data-category="Private Banking &amp; Wealth">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 7/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 6/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="http://wealthbriefingasia.com/article.php/HSBC-Private-Bank-Maintains-Positive-Outlook-As-2027-Gets-Closer" target="_blank" rel="noopener">HSBC Private Bank Maintains Positive Outlook As 2027 Gets Closer - Wealth Briefing Asia</a>
+          </div>
+          <p class="article-summary">Wealth Briefing Asia reports HSBC Private Bank’s 2027 investment outlook, including an overweight view on US equities and selected Asian markets, diversification to manage concentration risks, and interest from clients in infrastructure and higher-quality bonds. The article attributes views on AI adoption, earnings and market positioning to HSBC executives and the bank’s outlook; they are investment assessments, not established market outcomes. For wealth delivery, the outlook could inform client conversations and portfolio positioning, but no specific client actions or operational changes are reported.</p>
+          <div class="article-footer">
+            <span class="article-source">Wealth Briefing Asia (search dated 2026-12-08)</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-7759c6c4176044e2e74e" data-category="Private Banking &amp; Wealth">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 7/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 6/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://fintechnews.sg/143480/wealthtech/dbs-physical-gold-token-singapore-retail" target="_blank" rel="noopener">DBS Launches Physical Gold Token for Retail Investors in Singapore</a>
+          </div>
+          <p class="article-summary">DBS launched a token representing one gram of physical gold held in a dedicated Singapore vault, available to retail and wealth customers through the digibank app. The bank says it plans to list the token on its digital exchange for institutional investors and is working on physical-bar redemption. For wealth delivery, the product requires clear handling of custody, trading and eventual redemption arrangements; the report does not provide details of those processes or customer uptake.</p>
+          <div class="article-footer">
+            <span class="article-source">Fintech Singapore</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-f94dcf06dd1779522c38" data-category="Private Banking &amp; Wealth">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 5/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 6/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://adgm.com/media/announcements/growhill-wealths-abu-dhabi-debut-brings-ai-wealth-to-gulfs-key-financial-hub" target="_blank" rel="noopener">Growhill Wealth’s Abu Dhabi Debut Brings AI Wealth to Gulf’s Key Financial Hub - ADGM</a>
+          </div>
+          <p class="article-summary">Growhill Wealth announced plans to expand into ADGM, subject to regulatory approvals, offering advisory and asset-management services, access to private-market and multi-asset strategies, and AI-enabled tools. The article says the firm serves around 200 independent advisers and describes an agentic AI workforce for routine work and analysis. For APAC wealth delivery, this is a competitor’s proposed Gulf expansion; the article does not establish approval, launch timing or outcomes from its AI model.</p>
+          <div class="article-footer">
+            <span class="article-source">ADGM (search dated 2026-12-07)</span>
+            <span>7 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-32e4bbe8273a0a539d89" data-category="Private Banking &amp; Wealth">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 5/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 5/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://adgm.com/media/announcements/adgm-unveils-global-family-office-programme-to-serve-growing-demand-from-family-offices-and-hnwis" target="_blank" rel="noopener">ADGM Unveils Global Family Office Programme to Serve Growing Demand from Family Offices and HNWIs - ADGM</a>
+          </div>
+          <p class="article-summary">ADGM announced a Global Family Office Programme, scheduled to launch in January 2027, offering eligible families concierge support, a 12-month introductory licence fee waiver and flexible office arrangements. ADGM also reported 27% growth in family offices and foundations in 2026. The programme indicates a competitor jurisdiction’s effort to attract family wealth; the article does not specify eligibility criteria or quantify expected uptake.</p>
+          <div class="article-footer">
+            <span class="article-source">ADGM (search dated 2026-12-08)</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+    
+    <div class="category-section" data-category-group="AI &amp; Technology">
+      <h3 class="category-header">
+        <span class="cat-dot" style="background: #6366f1"></span>
+        AI &amp; Technology
+      </h3>
+      <div class="articles-grid">
+        
+        <article class="article-card" id="article-1bce82fd82f472555673" data-category="AI &amp; Technology">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 5/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 7/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://fintechnews.sg/142283/ai/ai-agents-banking-huawei-jason-cao" target="_blank" rel="noopener">Your Next Bank Could Be the One Your AI Agent Recommends</a>
+          </div>
+          <p class="article-summary">At the Singapore Fintech Festival, Huawei Digital Finance CEO Jason Cao discussed banks serving customers’ AI agents as well as customers, and referred to MAS plans for a “know your agent” protocol and a proof of concept under PathFin.ai. The article also relays research and proposals about enterprise AI coordination and architecture. For change execution, agent identity and permissioning are concrete design dependencies, but the article reports a speaker’s views and plans rather than settled standards or proven adoption.</p>
+          <div class="article-footer">
+            <span class="article-source">Fintech Singapore</span>
+            <span>7 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-555f23234a243b015b05" data-category="AI &amp; Technology">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 5/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 7/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207" target="_blank" rel="noopener">Lightyear lets customers plug AI agents into their investment accounts - UKTN</a>
+          </div>
+          <p class="article-summary">Lightyear launched an MCP-based feature allowing customers to connect AI assistants to investment accounts, inspect portfolios and draft orders, with customers required to approve every order in the app. The company said the feature is available in its 26 operating countries and reported $2 billion in customer assets. For wealth operations, the design makes permission scope and final customer authorization important control points; the article does not report adoption or operational outcomes.</p>
+          <div class="article-footer">
+            <span class="article-source">UKTN</span>
+            <span>7 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-72004fdf78459cbe24e1" data-category="AI &amp; Technology">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 5/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 7/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts" target="_blank" rel="noopener">Principles for AI Agents Accessing Customers’ Bank Accounts</a>
+          </div>
+          <p class="article-summary">The Bank Policy Institute published principles for AI agents accessing bank accounts, covering bank visibility and control, secure permissioned access, identifiable agents and actions, consumer consent and control, and safeguards proportionate to potential harm. These are principles under development, not binding requirements. For delivery teams, they provide a structured basis for control design—particularly agent identity, least privilege, revocation and transaction approval—but the article does not establish industry-wide adoption or a regulatory standard.</p>
+          <div class="article-footer">
+            <span class="article-source">Bank Policy Institute</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+        <article class="article-card" id="article-59746179b76571cc1166" data-category="AI &amp; Technology">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 4/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 6/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://aimmediahouse.com/banking/wealthfront-ceo-says-few-clients-use-ai-agents-but-inflows-are-positive" target="_blank" rel="noopener">Wealthfront CEO Says Few Clients Use AI Agents, but Inflows Are Positive - AIM Media House</a>
+          </div>
+          <p class="article-summary">Wealthfront says its MCP server gives supported AI applications permissioned access to selected account information, but cannot execute transactions; proposed portfolio changes require client approval. Its CEO said server usage is far below use of Wealthfront’s in-product AI tools, and agent use remains very small. For wealth delivery, the example highlights the need to define data-sharing boundaries, approval steps and third-party privacy limitations; the usage observations are Wealthfront-specific and based on a small agent sample.</p>
+          <div class="article-footer">
+            <span class="article-source">AIM Media House</span>
+            <span>7 Dec 2026</span>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+    
+    <div class="category-section" data-category-group="Regulatory &amp; Markets">
+      <h3 class="category-header">
+        <span class="cat-dot" style="background: #d97706"></span>
+        Regulatory &amp; Markets
+      </h3>
+      <div class="articles-grid">
+        
+        <article class="article-card" id="article-0de96adf1e6c0f9b1ba7" data-category="Regulatory &amp; Markets">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 4/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 6/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://hubbis.com/news/mas-and-china-discuss-ai-and-cross-border-supervision" target="_blank" rel="noopener">MAS and China Discuss AI and Cross-Border Supervision</a>
+          </div>
+          <p class="article-summary">Hubbis reports that MAS and China’s NFRA held their 14th supervisory roundtable in Singapore on 7 December, discussing supervision of banks and insurers operating across their markets and the growing use of AI in finance. No new rules or timetable were announced. For firms active in both markets, the discussion is a signal of supervisory attention rather than a change in requirements; the report gives no specific AI control expectations.</p>
+          <div class="article-footer">
+            <span class="article-source">Hubbis (search dated 2026-12-08)</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+    
+    <div class="category-section" data-category-group="Competitor Intelligence">
+      <h3 class="category-header">
+        <span class="cat-dot" style="background: #0891b2"></span>
+        Competitor Intelligence
+      </h3>
+      <div class="articles-grid">
+        
+        <article class="article-card" id="article-12a6d4cd6349dbe7e2db" data-category="Competitor Intelligence">
+          <div class="article-scores">
+            <span class="score-badge hsbc" title="HSBC Relevancy">HSBC 7/10</span>
+            <span class="score-badge rel" title="Relevance to Role">Rel. 3/10</span>
+            <span class="score-badge noise" title="Media Noise Level">●○○○○</span>
+          </div>
+          <div class="article-title">
+            <a href="https://hedgeweek.com/news/polymer-capital-hires-former-hsbc-apac-trading-head-as-portfolio-manager" target="_blank" rel="noopener">Polymer Capital hires former HSBC APAC trading head as portfolio manager - Hedgeweek</a>
+          </div>
+          <p class="article-summary">Polymer Capital appointed former HSBC APAC foreign-exchange options and commodities trading head Andrew Sharkey as a portfolio manager after his departure from HSBC, following a 23-year career at the bank. The report says he is expected to recruit additional investment professionals. This is a senior competitor hiring move; it does not describe the role’s scope beyond portfolio management or establish any broader talent trend.</p>
+          <div class="article-footer">
+            <span class="article-source">Hedgeweek (search dated 2026-12-08)</span>
+            <span>8 Dec 2026</span>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="site-footer">
+  Generated 2026-12-09T07:00:02.813609+08:00 &nbsp;·&nbsp;
+  <span>HSBC WPB Market Intelligence</span> &nbsp;·&nbsp;
+  Powered by Claude AI (Anthropic)
+</footer>
+
+<!-- ══════════════════════════════════════════
+     D3.js BUBBLE CHART
+════════════════════════════════════════════ -->
+<script>
+const CHART_DATA = {"articles": [{"id": "3761e810cca0d751b4c6", "title": "HSBC Private Bank Maintains Positive Outlook As 2027 Gets Closer - Wealth Briefing Asia", "url": "http://wealthbriefingasia.com/article.php/HSBC-Private-Bank-Maintains-Positive-Outlook-As-2027-Gets-Closer", "source": "Wealth Briefing Asia (search dated 2026-12-08)", "published_at": "2026-12-08T18:19:08+00:00", "summary": "Wealth Briefing Asia reports HSBC Private Bank\u2019s 2027 investment outlook, including an overweight view on US equities and selected Asian markets, diversification to manage concentration risks, and interest from clients in infrastructure and higher-quality bonds. The article attributes views on AI adoption, earnings and market positioning to HSBC executives and the bank\u2019s outlook; they are investment assessments, not established market outcomes. For wealth delivery, the outlook could inform client conversations and portfolio positioning, but no specific client actions or operational changes are reported.", "category": "Private Banking \u0026 Wealth", "hsbc_relevancy": 7, "adam_rel": 6, "noise_level": 1, "is_update": false, "user_relevance": 6}, {"id": "1bce82fd82f472555673", "title": "Your Next Bank Could Be the One Your AI Agent Recommends", "url": "https://fintechnews.sg/142283/ai/ai-agents-banking-huawei-jason-cao", "source": "Fintech Singapore", "published_at": "2026-12-07T02:07:15+00:00", "summary": "At the Singapore Fintech Festival, Huawei Digital Finance CEO Jason Cao discussed banks serving customers\u2019 AI agents as well as customers, and referred to MAS plans for a \u201cknow your agent\u201d protocol and a proof of concept under PathFin.ai. The article also relays research and proposals about enterprise AI coordination and architecture. For change execution, agent identity and permissioning are concrete design dependencies, but the article reports a speaker\u2019s views and plans rather than settled standards or proven adoption.", "category": "AI \u0026 Technology", "hsbc_relevancy": 5, "adam_rel": 7, "noise_level": 1, "is_update": false, "user_relevance": 7}, {"id": "0de96adf1e6c0f9b1ba7", "title": "MAS and China Discuss AI and Cross-Border Supervision", "url": "https://hubbis.com/news/mas-and-china-discuss-ai-and-cross-border-supervision", "source": "Hubbis (search dated 2026-12-08)", "published_at": "2026-12-08T21:04:08+00:00", "summary": "Hubbis reports that MAS and China\u2019s NFRA held their 14th supervisory roundtable in Singapore on 7 December, discussing supervision of banks and insurers operating across their markets and the growing use of AI in finance. No new rules or timetable were announced. For firms active in both markets, the discussion is a signal of supervisory attention rather than a change in requirements; the report gives no specific AI control expectations.", "category": "Regulatory \u0026 Markets", "hsbc_relevancy": 4, "adam_rel": 6, "noise_level": 1, "is_update": false, "user_relevance": 6}, {"id": "12a6d4cd6349dbe7e2db", "title": "Polymer Capital hires former HSBC APAC trading head as portfolio manager - Hedgeweek", "url": "https://hedgeweek.com/news/polymer-capital-hires-former-hsbc-apac-trading-head-as-portfolio-manager", "source": "Hedgeweek (search dated 2026-12-08)", "published_at": "2026-12-08T10:25:37+00:00", "summary": "Polymer Capital appointed former HSBC APAC foreign-exchange options and commodities trading head Andrew Sharkey as a portfolio manager after his departure from HSBC, following a 23-year career at the bank. The report says he is expected to recruit additional investment professionals. This is a senior competitor hiring move; it does not describe the role\u2019s scope beyond portfolio management or establish any broader talent trend.", "category": "Competitor Intelligence", "hsbc_relevancy": 7, "adam_rel": 3, "noise_level": 1, "is_update": false, "user_relevance": 3}, {"id": "7759c6c4176044e2e74e", "title": "DBS Launches Physical Gold Token for Retail Investors in Singapore", "url": "https://fintechnews.sg/143480/wealthtech/dbs-physical-gold-token-singapore-retail", "source": "Fintech Singapore", "published_at": "2026-12-08T07:53:10+00:00", "summary": "DBS launched a token representing one gram of physical gold held in a dedicated Singapore vault, available to retail and wealth customers through the digibank app. The bank says it plans to list the token on its digital exchange for institutional investors and is working on physical-bar redemption. For wealth delivery, the product requires clear handling of custody, trading and eventual redemption arrangements; the report does not provide details of those processes or customer uptake.", "category": "Private Banking \u0026 Wealth", "hsbc_relevancy": 7, "adam_rel": 6, "noise_level": 1, "is_update": false, "user_relevance": 6}, {"id": "555f23234a243b015b05", "title": "Lightyear lets customers plug AI agents into their investment accounts - UKTN", "url": "https://uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207", "source": "UKTN", "published_at": "2026-12-07T15:28:07+00:00", "summary": "Lightyear launched an MCP-based feature allowing customers to connect AI assistants to investment accounts, inspect portfolios and draft orders, with customers required to approve every order in the app. The company said the feature is available in its 26 operating countries and reported $2 billion in customer assets. For wealth operations, the design makes permission scope and final customer authorization important control points; the article does not report adoption or operational outcomes.", "category": "AI \u0026 Technology", "hsbc_relevancy": 5, "adam_rel": 7, "noise_level": 1, "is_update": false, "user_relevance": 7}, {"id": "72004fdf78459cbe24e1", "title": "Principles for AI Agents Accessing Customers\u2019 Bank Accounts", "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts", "source": "Bank Policy Institute", "published_at": "2026-12-08T12:30:00+00:00", "summary": "The Bank Policy Institute published principles for AI agents accessing bank accounts, covering bank visibility and control, secure permissioned access, identifiable agents and actions, consumer consent and control, and safeguards proportionate to potential harm. These are principles under development, not binding requirements. For delivery teams, they provide a structured basis for control design\u2014particularly agent identity, least privilege, revocation and transaction approval\u2014but the article does not establish industry-wide adoption or a regulatory standard.", "category": "AI \u0026 Technology", "hsbc_relevancy": 5, "adam_rel": 7, "noise_level": 1, "is_update": false, "user_relevance": 7}, {"id": "f94dcf06dd1779522c38", "title": "Growhill Wealth\u2019s Abu Dhabi Debut Brings AI Wealth to Gulf\u2019s Key Financial Hub - ADGM", "url": "https://adgm.com/media/announcements/growhill-wealths-abu-dhabi-debut-brings-ai-wealth-to-gulfs-key-financial-hub", "source": "ADGM (search dated 2026-12-07)", "published_at": "2026-12-07T20:49:22+00:00", "summary": "Growhill Wealth announced plans to expand into ADGM, subject to regulatory approvals, offering advisory and asset-management services, access to private-market and multi-asset strategies, and AI-enabled tools. The article says the firm serves around 200 independent advisers and describes an agentic AI workforce for routine work and analysis. For APAC wealth delivery, this is a competitor\u2019s proposed Gulf expansion; the article does not establish approval, launch timing or outcomes from its AI model.", "category": "Private Banking \u0026 Wealth", "hsbc_relevancy": 5, "adam_rel": 6, "noise_level": 1, "is_update": false, "user_relevance": 6}, {"id": "32e4bbe8273a0a539d89", "title": "ADGM Unveils Global Family Office Programme to Serve Growing Demand from Family Offices and HNWIs - ADGM", "url": "https://adgm.com/media/announcements/adgm-unveils-global-family-office-programme-to-serve-growing-demand-from-family-offices-and-hnwis", "source": "ADGM (search dated 2026-12-08)", "published_at": "2026-12-08T12:15:38+00:00", "summary": "ADGM announced a Global Family Office Programme, scheduled to launch in January 2027, offering eligible families concierge support, a 12-month introductory licence fee waiver and flexible office arrangements. ADGM also reported 27% growth in family offices and foundations in 2026. The programme indicates a competitor jurisdiction\u2019s effort to attract family wealth; the article does not specify eligibility criteria or quantify expected uptake.", "category": "Private Banking \u0026 Wealth", "hsbc_relevancy": 5, "adam_rel": 5, "noise_level": 1, "is_update": false, "user_relevance": 5}, {"id": "59746179b76571cc1166", "title": "Wealthfront CEO Says Few Clients Use AI Agents, but Inflows Are Positive - AIM Media House", "url": "https://aimmediahouse.com/banking/wealthfront-ceo-says-few-clients-use-ai-agents-but-inflows-are-positive", "source": "AIM Media House", "published_at": "2026-12-07T13:30:00+00:00", "summary": "Wealthfront says its MCP server gives supported AI applications permissioned access to selected account information, but cannot execute transactions; proposed portfolio changes require client approval. Its CEO said server usage is far below use of Wealthfront\u2019s in-product AI tools, and agent use remains very small. For wealth delivery, the example highlights the need to define data-sharing boundaries, approval steps and third-party privacy limitations; the usage observations are Wealthfront-specific and based on a small agent sample.", "category": "AI \u0026 Technology", "hsbc_relevancy": 4, "adam_rel": 6, "noise_level": 1, "is_update": false, "user_relevance": 6}], "categories": {"Private Banking \u0026 Wealth": "#059669", "AI \u0026 Technology": "#6366f1", "Regulatory \u0026 Markets": "#d97706", "Competitor Intelligence": "#0891b2"}};
+
+function renderChart() {
+  const container = document.getElementById('bubble-chart-container');
+  container.innerHTML = '';
+  const totalW = container.offsetWidth || 800;
+  const margin = { top: 30, right: 20, bottom: 60, left: 60 };
+  const svgH = 480;
+  const W = totalW - margin.left - margin.right;
+  const H = svgH - margin.top - margin.bottom;
+
+  const svg = d3.select('#bubble-chart-container')
+    .append('svg')
+    .attr('width', totalW)
+    .attr('height', svgH)
+    .append('g')
+    .attr('transform', `translate(${margin.left},${margin.top})`);
+
+  // Background
+  svg.append('rect').attr('width', W).attr('height', H)
+    .attr('fill', '#0a0f1e').attr('rx', 4);
+
+  const x = d3.scaleLinear().domain([0, 10]).range([0, W]);
+  const y = d3.scaleLinear().domain([0, 10]).range([H, 0]);
+  const r = d3.scaleLinear().domain([1, 5]).range([9, 30]);
+
+  // Grid
+  [2,4,6,8].forEach(v => {
+    svg.append('line').attr('x1', x(v)).attr('x2', x(v))
+      .attr('y1', 0).attr('y2', H)
+      .attr('stroke', '#1e2a3a').attr('stroke-dasharray', '3,3');
+    svg.append('line').attr('x1', 0).attr('x2', W)
+      .attr('y1', y(v)).attr('y2', y(v))
+      .attr('stroke', '#1e2a3a').attr('stroke-dasharray', '3,3');
+  });
+
+  // High-priority zone (top-right)
+  svg.append('rect')
+    .attr('x', x(6)).attr('y', y(10))
+    .attr('width', x(10) - x(6)).attr('height', y(6) - y(10))
+    .attr('fill', 'rgba(219,0,17,0.07)')
+    .attr('stroke', 'rgba(219,0,17,0.2)').attr('stroke-dasharray', '4,4');
+  svg.append('text')
+    .attr('x', x(8)).attr('y', y(9.6))
+    .attr('text-anchor', 'middle').attr('fill', 'rgba(219,0,17,0.45)')
+    .attr('font-size', '10px').attr('font-family', 'Inter,sans-serif')
+    .attr('font-weight', '600').attr('letter-spacing', '1px')
+    .text('HIGH PRIORITY');
+
+  // Axes
+  const xAxis = svg.append('g').attr('transform', `translate(0,${H})`)
+    .call(d3.axisBottom(x).ticks(10));
+  const yAxis = svg.append('g').call(d3.axisLeft(y).ticks(10));
+  [xAxis, yAxis].forEach(ax => {
+    ax.select('.domain').attr('stroke', '#2d3f55');
+    ax.selectAll('.tick line').attr('stroke', '#2d3f55');
+    ax.selectAll('.tick text').attr('fill', '#64748b').attr('font-size', '11px');
+  });
+
+  // Axis labels
+  svg.append('text').attr('x', W / 2).attr('y', H + 46)
+    .attr('text-anchor', 'middle').attr('fill', '#64748b')
+    .attr('font-size', '12px').attr('font-family', 'Inter,sans-serif')
+    .text('Relevance to Role →');
+  svg.append('text').attr('transform', 'rotate(-90)')
+    .attr('x', -H / 2).attr('y', -46)
+    .attr('text-anchor', 'middle').attr('fill', '#64748b')
+    .attr('font-size', '12px').attr('font-family', 'Inter,sans-serif')
+    .text('↑ HSBC Relevancy');
+
+  const tooltip = document.getElementById('chart-tooltip');
+
+  // Bubble groups
+  const groups = svg.selectAll('.bubble-g')
+    .data(CHART_DATA.articles)
+    .enter().append('g')
+    .attr('class', 'bubble-g')
+    .attr('transform', d => `translate(${x(d.user_relevance)},${y(d.hsbc_relevancy)})`)
+    .style('cursor', 'pointer');
+
+  groups.append('circle')
+    .attr('r', d => r(d.noise_level))
+    .attr('data-base-r', d => r(d.noise_level))
+    .attr('fill', d => (CHART_DATA.categories[d.category] || '#64748b') + 'b0')
+    .attr('stroke', d => CHART_DATA.categories[d.category] || '#64748b')
+    .attr('stroke-width', 1.5);
+
+  groups.append('text')
+    .attr('text-anchor', 'middle').attr('dy', '0.35em')
+    .attr('fill', 'white').attr('pointer-events', 'none')
+    .attr('font-family', 'Inter,sans-serif').attr('font-weight', '700')
+    .attr('font-size', d => r(d.noise_level) > 17 ? '11px' : '9px')
+    .text((d, i) => i + 1);
+
+  groups
+    .on('mouseover', function(event, d) {
+      const i = CHART_DATA.articles.indexOf(d);
+      const color = CHART_DATA.categories[d.category] || '#64748b';
+      const baseR = +d3.select(this).select('circle').attr('data-base-r');
+      d3.select(this).select('circle')
+        .attr('fill', color + 'ff').attr('stroke-width', 2.5)
+        .attr('r', baseR * 1.18);
+
+      tooltip.style.display = 'block';
+      tooltip.innerHTML = `
+        <div style="font-weight:600;margin-bottom:5px;line-height:1.35">#${i+1} — ${d.title}</div>
+        <div style="color:#94a3b8;font-size:12px;margin-bottom:10px">${d.source}</div>
+        <div style="display:flex;gap:12px;font-size:12px">
+          <span>HSBC <strong style="color:#f87171">${d.hsbc_relevancy}/10</strong></span>
+          <span>Rel. <strong style="color:#60a5fa">${d.user_relevance}/10</strong></span>
+          <span>Noise <strong style="color:#fbbf24">${'●'.repeat(d.noise_level)}</strong></span>
+        </div>`;
+
+      document.querySelectorAll('.article-card').forEach(c => c.classList.remove('chart-highlighted'));
+      const card = document.getElementById('article-' + d.id);
+      if (card) card.classList.add('chart-highlighted');
+    })
+    .on('mousemove', function(event) {
+      tooltip.style.left = (event.clientX + 14) + 'px';
+      tooltip.style.top  = (event.clientY - 12) + 'px';
+    })
+    .on('mouseout', function(event, d) {
+      const color = CHART_DATA.categories[d.category] || '#64748b';
+      const baseR = +d3.select(this).select('circle').attr('data-base-r');
+      d3.select(this).select('circle')
+        .attr('fill', color + 'b0').attr('stroke-width', 1.5).attr('r', baseR);
+      tooltip.style.display = 'none';
+      document.querySelectorAll('.article-card').forEach(c => c.classList.remove('chart-highlighted'));
+    })
+    .on('click', (event, d) => window.open(d.url, '_blank'));
+
+  // Legend
+  const legendEl = document.getElementById('chart-legend');
+  legendEl.innerHTML = Object.entries(CHART_DATA.categories).map(([cat, color]) =>
+    `<div class="legend-item" data-cat="${cat}">
+       <span class="legend-dot" style="background:${color}"></span>
+       <span>${cat}</span>
+     </div>`
+  ).join('');
+}
+
+// Category tab filtering
+document.addEventListener('DOMContentLoaded', () => {
+  renderChart();
+
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(renderChart, 180);
+  });
+
+  document.getElementById('category-tabs').addEventListener('click', e => {
+    const btn = e.target.closest('.cat-tab');
+    if (!btn) return;
+    document.querySelectorAll('.cat-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat = btn.dataset.cat;
+    document.querySelectorAll('.category-section').forEach(sec => {
+      sec.style.display = (cat === 'all' || sec.dataset.categoryGroup === cat) ? '' : 'none';
+    });
+  });
+
+  // Article card hover → highlight bubble
+  document.querySelectorAll('.article-card').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      const id = card.id.replace('article-', '');
+      d3.selectAll('.bubble-g').each(function(d) {
+        if (d.id === id) {
+          const color = CHART_DATA.categories[d.category] || '#64748b';
+          const baseR = +d3.select(this).select('circle').attr('data-base-r');
+          d3.select(this).select('circle')
+            .attr('fill', color + 'ff').attr('stroke-width', 2.5).attr('r', baseR * 1.18);
+        }
+      });
+    });
+    card.addEventListener('mouseleave', () => {
+      d3.selectAll('.bubble-g').each(function(d) {
+        const color = CHART_DATA.categories[d.category] || '#64748b';
+        const baseR = +d3.select(this).select('circle').attr('data-base-r');
+        d3.select(this).select('circle')
+          .attr('fill', color + 'b0').attr('stroke-width', 1.5).attr('r', baseR);
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>
