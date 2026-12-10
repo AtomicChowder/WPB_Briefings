@@ -3,19 +3,41 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Thursday, 10 December 2026",
-  "date_str": "2026-12-10",
-  "generated_at": "2026-12-10T07:00:02.482213+08:00",
+  "briefing_date": "Friday, 11 December 2026",
+  "date_str": "2026-12-11",
+  "generated_at": "2026-12-11T07:00:02.903490+08:00",
   "total_articles": 6,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "ADGM is seeking input on AI-provider responsibilities",
-      "context_html": "ADGM’s Registration Authority is seeking feedback on matters including security, incident reporting and responsibility across the AI supply chain, without proposing requirements at this stage. For APAC wealth delivery, a practical dependency is being able to identify which provider is responsible for model, application and infrastructure controls when services are sourced externally. The paper targets AI developers and suppliers and does not determine a regulatory approach.",
+      "headline": "HKMA separates recent incidents by cause",
+      "context_html": "The HKMA described Standard Chartered’s service suspension as a response to anomalous network activity, while characterizing the separate HSBC card withdrawals as magnetic-stripe fraud at older overseas ATMs. For operations, a practical control question is whether incident playbooks distinguish service-continuity events from payment-fraud cases in customer messaging and response ownership. The authority and bank have yet to report the outcome of the Standard Chartered remediation review.",
       "source_links": [
         {
-          "url": "https://adgm.com/media/announcements/adgm-registration-authority-publishes-discussion-paper-on-the-regulatory-governance-of-artificial-intelligence-ai-companies",
-          "title": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies - ADGM"
+          "url": "https://thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-HKMA-chief-executive",
+          "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches: HKMA chief executiveHSBC card fraud abroad not a cyberattack"
+        }
+      ],
+      "is_update": false
+    },
+    {
+      "headline": "Agent detection may need to extend beyond login",
+      "context_html": "LexisNexis reports that many detected agents resembled ordinary browser traffic and that control can shift between a customer and an agent during a session. For digital banking delivery, a proposed design question is how authorization is rechecked for sensitive actions after a session’s actor or permissions change. The figures are from one vendor’s analysis and do not show prevalence across banks.",
+      "source_links": [
+        {
+          "url": "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
+          "title": "Over Half of Detected AI Agent Traffic Looks Like Regular Browser Activity"
+        }
+      ],
+      "is_update": false
+    },
+    {
+      "headline": "Agent workflows show a different usage profile on one platform",
+      "context_html": "OpenRouter reports that agent requests account for most tokens on its platform and consume more tokens per request than human-classified queries. For change execution, a useful capacity question is whether workload and cost estimates distinguish multi-step agent tasks from conventional chatbot interactions. The evidence describes one platform and does not demonstrate adoption or economics in banking.",
+      "source_links": [
+        {
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms?from=mdr",
+          "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November"
         }
       ],
       "is_update": false
@@ -24,48 +46,18 @@
   "articles_by_category": {
     "HSBC News": [
       {
-        "id": "b7f8141e81a4a5e178f6",
-        "title": "HSBC Bank appoints new board chair Trending in BusinessAir Pollutant IndexOthers Also Read",
-        "url": "https://thestar.com.my/business/business-news/2026/12/08/hsbc-bank-appoints-new-board-chair",
-        "source": "The Star (search dated 2026-12-08)",
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "summary": "HSBC Bank Malaysia appointed Tunku Datuk Seri Mahmood Fawzy Tunku Muhiyiddin as board chair, effective 1 January 2027, succeeding Datuk Kamaruddin Taib. He joined the board in 2025 and chairs its Risk Committee. The change places an existing director with risk and governance experience in the chair role; the report does not describe any resulting strategic or operational changes.",
+        "id": "9bd152641d9e1dfe2694",
+        "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches: HKMA chief executiveHSBC card fraud abroad not a cyberattack",
+        "url": "https://thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-HKMA-chief-executive",
+        "source": "The Standard (HK)",
+        "published_at": "2026-12-10T17:42:59+08:00",
+        "summary": "HKMA chief executive Eddie Yue said Standard Chartered’s recent service suspension followed anomalous network activity and was not caused by a cyberattack or data breach; the HKMA and bank will review its remediation and contingency preparedness. He separately said an HSBC cardholder’s overseas withdrawals involved criminals using magnetic-stripe data at older ATMs, not a cyberattack. The clarification distinguishes two different incident types; for banking operations, it underscores the need to align incident communications and response procedures to the established cause. The article does not report the outcome of the follow-up review.",
         "category": "HSBC News",
-        "hsbc_relevancy": 7,
-        "adam_rel": 4,
+        "hsbc_relevancy": 8,
+        "adam_rel": 8,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
-      }
-    ],
-    "Regulatory & Markets": [
-      {
-        "id": "151cc3bbb64c04da7e22",
-        "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-12-09T18:30:00+01:00",
-        "summary": "In opening remarks on 9 December, ECB Executive Board member Frank Elderson discussed AI’s effects on bank competition and operations, reporting that 85% of supervised banks use generative AI, compared with 45% in 2024. He also described AI-related credit and balance-sheet risks, but the supplied speech text ends before those points are developed. The remarks frame AI adoption as both a delivery opportunity and a source of risk; the cited adoption figures concern ECB-supervised banks, not HSBC or APAC institutions.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "acd96fe55c5d7f38efc7",
-        "title": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies - ADGM",
-        "url": "https://adgm.com/media/announcements/adgm-registration-authority-publishes-discussion-paper-on-the-regulatory-governance-of-artificial-intelligence-ai-companies",
-        "source": "ADGM (search dated 2026-12-09)",
-        "published_at": "2026-12-09T12:13:48+00:00",
-        "summary": "ADGM’s Registration Authority published a discussion paper seeking feedback on the regulatory environment for businesses developing or supplying AI. Topics include training data, agentic AI, security, testing, incident reporting, data protection and responsibility across the AI supply chain. The paper is an exploratory discussion document, not proposed rules or new requirements; for banking change delivery, its questions may inform third-party and AI-supply-chain risk assessments, but no regulatory outcome is determined.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 8
       }
     ],
     "AI & Technology": [
@@ -75,21 +67,21 @@
         "url": "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
         "source": "Fintech Singapore",
         "published_at": "2026-12-09T08:25:20+00:00",
-        "summary": "LexisNexis Risk Solutions’ analysis of 14 weekly samples from 5 August to 4 November 2026 found that 55% of detected AI-agent activity appeared as conventional Chrome traffic; the analysis also reported rapid growth in agent activity. The report says agents remain a small share of overall digital traffic and notes that agent detection alone does not establish customer consent. For banking controls, a practical question is how to combine agent signals with authorization and transaction risk checks; the figures come from one company’s analysis and do not establish overall traffic prevalence.",
+        "summary": "LexisNexis Risk Solutions reported that 55% of detected AI-agent activity in its 14 weekly samples appeared as conventional Chrome traffic, and that agent activity grew sixfold from 5 August to 4 November 2026. It said agent detection alone cannot establish customer consent, and noted that control can shift between a customer and an agent during a session. For digital banking controls, this raises a practical question about how to reassess authorization when the actor changes after login. The findings come from one company’s analysis and do not establish overall traffic prevalence.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
         "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
+        "is_update": true,
+        "user_relevance": 7
       },
       {
-        "id": "3a700c74fbff12236fe9",
-        "title": "Narmi appoints Kevin Pettet as SVP and Head of Growth to help more banks and credit unions bring AI-powered banking to their customers - CUInsight",
-        "url": "https://cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers",
-        "source": "CUInsight (search dated 2026-12-08)",
-        "published_at": "2026-12-08T15:56:28+00:00",
-        "summary": "Digital banking provider Narmi appointed Kevin Pettet as SVP and Head of Growth to lead go-to-market teams and commercial strategy. The announcement describes recent AI-related launches, including account-opening decision support, MCP integrations and an AI Marketplace. The appointment may support the provider’s effort to expand these offerings, but the release gives no evidence of adoption or operational outcomes at client institutions.",
+        "id": "7d85f62039815f4c0816",
+        "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms?from=mdr",
+        "source": "The Economic Times",
+        "published_at": "2026-12-09T10:02:34+05:30",
+        "summary": "OpenRouter said AI agents accounted for 79% of tokens processed on its platform in November 2026, up from 19% in December 2025. It reported that agent requests use substantially more tokens than human-classified requests and that average paid-token prices fell, attributing the decline largely to caching, open-weight models and traffic mix. For banking change planning, agent workflows may create different usage and cost profiles from individual chatbot queries, so workload measurement matters when estimating capacity. These are platform-specific figures and do not establish banking adoption or costs.",
         "category": "AI & Technology",
         "hsbc_relevancy": 3,
         "adam_rel": 5,
@@ -98,16 +90,46 @@
         "user_relevance": 5
       }
     ],
+    "Private Banking & Wealth": [
+      {
+        "id": "1fed8e27015069218d49",
+        "title": "The Banker names Andbank Bank of the Year 2026 in Andorra",
+        "url": "https://laveulliure.ad/en/news/andbank-bank-of-the-year-2026-andorra-the-banker",
+        "source": "La Veu Lliure",
+        "published_at": "2026-12-09T12:40:49+01:00",
+        "summary": "The Banker named Andbank Bank of the Year 2026 in Andorra, citing its growth, financial performance, technology strategy and customer-segment coverage. The article reports that the group closed 2025 with €66.15 billion in total business volume and €61.969 billion in assets under management. The recognition is a competitor signal in private banking and wealth, but the award and reported growth do not establish which specific service or technology changes drove customer outcomes.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 5,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
+      }
+    ],
     "Competitor Intelligence": [
       {
-        "id": "66fdf5837e7d6da41cfc",
-        "title": "SEON Names Rick Turco as Chief Revenue Officer",
-        "url": "https://fintechnews.sg/143598/fintech/rick-turco-seon-chief-revenue-officer",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-09T01:29:44+00:00",
-        "summary": "Fraud-prevention platform SEON appointed Rick Turco as Chief Revenue Officer to lead its go-to-market teams. The article describes his prior software-sector sales leadership and SEON’s stated focus on helping fraud teams address attacks while limiting customer friction. The appointment may strengthen SEON’s commercial push to financial institutions, but the report does not describe a new product, bank deployment or operational result.",
+        "id": "b0eca9b3f4c8cb3aefcd",
+        "title": "DBS chief touts Asia's 'Asian Salad' of Opportunity, pitching Hong Kong and Singapore as key hubs for next trillion dollars",
+        "url": "https://thestandard.com.hk/finance/article/345204/DBS-chief-touts-Asias-Asian-Salad-of-Opportunity-pitching-Hong-Kong-and-Singapore-as-key-hubs-for-next-trillion-dollars",
+        "source": "The Standard (HK) (search dated 2026-12-10)",
+        "published_at": "2026-10-12T12:52:51+08:00",
+        "summary": "DBS chief executive Tan Su Shan described Hong Kong and Singapore as complementary Asian financial hubs and argued that businesses need to rethink workflows as AI develops. She also highlighted trust and AI governance as important considerations. For APAC wealth delivery, the remarks frame regional connectivity and trust as strategic themes, but they are executive commentary rather than evidence of specific DBS initiatives or operational outcomes.",
         "category": "Competitor Intelligence",
-        "hsbc_relevancy": 3,
+        "hsbc_relevancy": 5,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
+      },
+      {
+        "id": "54f951feae4455dc8144",
+        "title": "Pave Bank Receives In-Principle Approval to Establish Bank Branch in UAE’s ADGM",
+        "url": "https://fintechnews.sg/143597/digital-banking-news-singapore/pave-bank-adgm-uae-branch-approval",
+        "source": "Fintech Singapore",
+        "published_at": "2026-12-10T06:16:34+00:00",
+        "summary": "Pave Bank received in-principle approval from ADGM’s FSRA to establish a UAE branch, subject to meeting the approval’s conditions before it can receive permission to commence regulated activities. The planned branch would conduct investment advisory and arranging activities. This indicates a prospective entrant establishing a regulated base in Abu Dhabi, but it is not yet authorization to commence operations and the report does not describe services launched or client uptake.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 4,
         "adam_rel": 4,
         "noise_level": 1,
         "is_update": false,
@@ -118,32 +140,18 @@
   "chart_data": {
     "articles": [
       {
-        "id": "b7f8141e81a4a5e178f6",
-        "title": "HSBC Bank appoints new board chair Trending in BusinessAir Pollutant IndexOthers Also Read",
-        "url": "https://thestar.com.my/business/business-news/2026/12/08/hsbc-bank-appoints-new-board-chair",
-        "source": "The Star (search dated 2026-12-08)",
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "summary": "HSBC Bank Malaysia appointed Tunku Datuk Seri Mahmood Fawzy Tunku Muhiyiddin as board chair, effective 1 January 2027, succeeding Datuk Kamaruddin Taib. He joined the board in 2025 and chairs its Risk Committee. The change places an existing director with risk and governance experience in the chair role; the report does not describe any resulting strategic or operational changes.",
+        "id": "9bd152641d9e1dfe2694",
+        "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches: HKMA chief executiveHSBC card fraud abroad not a cyberattack",
+        "url": "https://thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-HKMA-chief-executive",
+        "source": "The Standard (HK)",
+        "published_at": "2026-12-10T17:42:59+08:00",
+        "summary": "HKMA chief executive Eddie Yue said Standard Chartered’s recent service suspension followed anomalous network activity and was not caused by a cyberattack or data breach; the HKMA and bank will review its remediation and contingency preparedness. He separately said an HSBC cardholder’s overseas withdrawals involved criminals using magnetic-stripe data at older ATMs, not a cyberattack. The clarification distinguishes two different incident types; for banking operations, it underscores the need to align incident communications and response procedures to the established cause. The article does not report the outcome of the follow-up review.",
         "category": "HSBC News",
-        "hsbc_relevancy": 7,
-        "adam_rel": 4,
+        "hsbc_relevancy": 8,
+        "adam_rel": 8,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
-      },
-      {
-        "id": "151cc3bbb64c04da7e22",
-        "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-        "url": "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-        "source": "ECB-PRESS",
-        "published_at": "2026-12-09T18:30:00+01:00",
-        "summary": "In opening remarks on 9 December, ECB Executive Board member Frank Elderson discussed AI’s effects on bank competition and operations, reporting that 85% of supervised banks use generative AI, compared with 45% in 2024. He also described AI-related credit and balance-sheet risks, but the supplied speech text ends before those points are developed. The remarks frame AI adoption as both a delivery opportunity and a source of risk; the cited adoption figures concern ECB-supervised banks, not HSBC or APAC institutions.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 8
       },
       {
         "id": "9b55aa0788e94e25b6b6",
@@ -151,49 +159,63 @@
         "url": "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
         "source": "Fintech Singapore",
         "published_at": "2026-12-09T08:25:20+00:00",
-        "summary": "LexisNexis Risk Solutions’ analysis of 14 weekly samples from 5 August to 4 November 2026 found that 55% of detected AI-agent activity appeared as conventional Chrome traffic; the analysis also reported rapid growth in agent activity. The report says agents remain a small share of overall digital traffic and notes that agent detection alone does not establish customer consent. For banking controls, a practical question is how to combine agent signals with authorization and transaction risk checks; the figures come from one company’s analysis and do not establish overall traffic prevalence.",
+        "summary": "LexisNexis Risk Solutions reported that 55% of detected AI-agent activity in its 14 weekly samples appeared as conventional Chrome traffic, and that agent activity grew sixfold from 5 August to 4 November 2026. It said agent detection alone cannot establish customer consent, and noted that control can shift between a customer and an agent during a session. For digital banking controls, this raises a practical question about how to reassess authorization when the actor changes after login. The findings come from one company’s analysis and do not establish overall traffic prevalence.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
         "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
+        "is_update": true,
+        "user_relevance": 7
       },
       {
-        "id": "66fdf5837e7d6da41cfc",
-        "title": "SEON Names Rick Turco as Chief Revenue Officer",
-        "url": "https://fintechnews.sg/143598/fintech/rick-turco-seon-chief-revenue-officer",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-09T01:29:44+00:00",
-        "summary": "Fraud-prevention platform SEON appointed Rick Turco as Chief Revenue Officer to lead its go-to-market teams. The article describes his prior software-sector sales leadership and SEON’s stated focus on helping fraud teams address attacks while limiting customer friction. The appointment may strengthen SEON’s commercial push to financial institutions, but the report does not describe a new product, bank deployment or operational result.",
+        "id": "1fed8e27015069218d49",
+        "title": "The Banker names Andbank Bank of the Year 2026 in Andorra",
+        "url": "https://laveulliure.ad/en/news/andbank-bank-of-the-year-2026-andorra-the-banker",
+        "source": "La Veu Lliure",
+        "published_at": "2026-12-09T12:40:49+01:00",
+        "summary": "The Banker named Andbank Bank of the Year 2026 in Andorra, citing its growth, financial performance, technology strategy and customer-segment coverage. The article reports that the group closed 2025 with €66.15 billion in total business volume and €61.969 billion in assets under management. The recognition is a competitor signal in private banking and wealth, but the award and reported growth do not establish which specific service or technology changes drove customer outcomes.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 5,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
+      },
+      {
+        "id": "b0eca9b3f4c8cb3aefcd",
+        "title": "DBS chief touts Asia's 'Asian Salad' of Opportunity, pitching Hong Kong and Singapore as key hubs for next trillion dollars",
+        "url": "https://thestandard.com.hk/finance/article/345204/DBS-chief-touts-Asias-Asian-Salad-of-Opportunity-pitching-Hong-Kong-and-Singapore-as-key-hubs-for-next-trillion-dollars",
+        "source": "The Standard (HK) (search dated 2026-12-10)",
+        "published_at": "2026-10-12T12:52:51+08:00",
+        "summary": "DBS chief executive Tan Su Shan described Hong Kong and Singapore as complementary Asian financial hubs and argued that businesses need to rethink workflows as AI develops. She also highlighted trust and AI governance as important considerations. For APAC wealth delivery, the remarks frame regional connectivity and trust as strategic themes, but they are executive commentary rather than evidence of specific DBS initiatives or operational outcomes.",
         "category": "Competitor Intelligence",
-        "hsbc_relevancy": 3,
+        "hsbc_relevancy": 5,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
+      },
+      {
+        "id": "54f951feae4455dc8144",
+        "title": "Pave Bank Receives In-Principle Approval to Establish Bank Branch in UAE’s ADGM",
+        "url": "https://fintechnews.sg/143597/digital-banking-news-singapore/pave-bank-adgm-uae-branch-approval",
+        "source": "Fintech Singapore",
+        "published_at": "2026-12-10T06:16:34+00:00",
+        "summary": "Pave Bank received in-principle approval from ADGM’s FSRA to establish a UAE branch, subject to meeting the approval’s conditions before it can receive permission to commence regulated activities. The planned branch would conduct investment advisory and arranging activities. This indicates a prospective entrant establishing a regulated base in Abu Dhabi, but it is not yet authorization to commence operations and the report does not describe services launched or client uptake.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 4,
         "adam_rel": 4,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 4
       },
       {
-        "id": "acd96fe55c5d7f38efc7",
-        "title": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies - ADGM",
-        "url": "https://adgm.com/media/announcements/adgm-registration-authority-publishes-discussion-paper-on-the-regulatory-governance-of-artificial-intelligence-ai-companies",
-        "source": "ADGM (search dated 2026-12-09)",
-        "published_at": "2026-12-09T12:13:48+00:00",
-        "summary": "ADGM’s Registration Authority published a discussion paper seeking feedback on the regulatory environment for businesses developing or supplying AI. Topics include training data, agentic AI, security, testing, incident reporting, data protection and responsibility across the AI supply chain. The paper is an exploratory discussion document, not proposed rules or new requirements; for banking change delivery, its questions may inform third-party and AI-supply-chain risk assessments, but no regulatory outcome is determined.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 6,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "3a700c74fbff12236fe9",
-        "title": "Narmi appoints Kevin Pettet as SVP and Head of Growth to help more banks and credit unions bring AI-powered banking to their customers - CUInsight",
-        "url": "https://cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers",
-        "source": "CUInsight (search dated 2026-12-08)",
-        "published_at": "2026-12-08T15:56:28+00:00",
-        "summary": "Digital banking provider Narmi appointed Kevin Pettet as SVP and Head of Growth to lead go-to-market teams and commercial strategy. The announcement describes recent AI-related launches, including account-opening decision support, MCP integrations and an AI Marketplace. The appointment may support the provider’s effort to expand these offerings, but the release gives no evidence of adoption or operational outcomes at client institutions.",
+        "id": "7d85f62039815f4c0816",
+        "title": "AI agents overtake humans, account for 79% of OpenRouter token usage in November",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms?from=mdr",
+        "source": "The Economic Times",
+        "published_at": "2026-12-09T10:02:34+05:30",
+        "summary": "OpenRouter said AI agents accounted for 79% of tokens processed on its platform in November 2026, up from 19% in December 2025. It reported that agent requests use substantially more tokens than human-classified requests and that average paid-token prices fell, attributing the decline largely to caching, open-weight models and traffic mix. For banking change planning, agent workflows may create different usage and cost profiles from individual chatbot queries, so workload measurement matters when estimating capacity. These are platform-specific figures and do not establish banking adoption or costs.",
         "category": "AI & Technology",
         "hsbc_relevancy": 3,
         "adam_rel": 5,
@@ -204,8 +226,8 @@
     ],
     "categories": {
       "HSBC News": "#dc2626",
-      "Regulatory & Markets": "#d97706",
       "AI & Technology": "#6366f1",
+      "Private Banking & Wealth": "#059669",
       "Competitor Intelligence": "#0891b2"
     }
   }

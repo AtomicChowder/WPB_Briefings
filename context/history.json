@@ -1,6 +1,6 @@
 {
   "adam": {
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-11",
     "daily": [
       {
         "date": "2026-12-06",
@@ -69,8 +69,22 @@
           "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
           "https://thestar.com.my/business/business-news/2026/12/08/hsbc-bank-appoints-new-board-chair"
         ],
+        "topics": []
+      },
+      {
+        "date": "2026-12-11",
+        "urls": [
+          "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms?from=mdr",
+          "https://fintechnews.sg/143597/digital-banking-news-singapore/pave-bank-adgm-uae-branch-approval",
+          "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
+          "https://laveulliure.ad/en/news/andbank-bank-of-the-year-2026-andorra-the-banker",
+          "https://thestandard.com.hk/finance/article/345204/DBS-chief-touts-Asias-Asian-Salad-of-Opportunity-pitching-Hong-Kong-and-Singapore-as-key-hubs-for-next-trillion-dollars",
+          "https://thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-HKMA-chief-executive"
+        ],
         "topics": [
-          "ADGM is seeking input on AI-provider responsibilities"
+          "HKMA separates recent incidents by cause",
+          "Agent detection may need to extend beyond login",
+          "Agent workflows show a different usage profile on one platform"
         ]
       }
     ],
@@ -88,12 +102,14 @@
       "https://cuinsight.com/press-release/narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai-powered-banking-to-their-customers",
       "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "https://ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms?from=mdr",
       "https://financial-news.co.uk/ubs-counts-3-302-billionaires-with-record-combined-wealth-of",
       "https://fintechnews.sg/142283/ai/ai-agents-banking-huawei-jason-cao",
       "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
       "https://fintechnews.sg/143277/insurtech/vinay-surana-bolttech-advisory-board",
       "https://fintechnews.sg/143298/payments/instarem-disruption",
       "https://fintechnews.sg/143480/wealthtech/dbs-physical-gold-token-singapore-retail",
+      "https://fintechnews.sg/143597/digital-banking-news-singapore/pave-bank-adgm-uae-branch-approval",
       "https://fintechnews.sg/143598/fintech/rick-turco-seon-chief-revenue-officer",
       "https://fintechnews.sg/143658/ai/ai-agent-traffic-detection",
       "https://hedgeweek.com/news/polymer-capital-hires-former-hsbc-apac-trading-head-as-portfolio-manager",
@@ -101,12 +117,15 @@
       "https://iafrica.com/south-african-financial-regulators-open-consultation-on-ai-in-banking-and-insurance",
       "https://investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
       "https://ladbible.com/ladwallet/hsbc-cyberattack-memo-ai-613073-20261204",
+      "https://laveulliure.ad/en/news/andbank-bank-of-the-year-2026-andorra-the-banker",
       "https://mt.co.kr/en/stock/2026/12/06/2026120415264163265",
       "https://pymnts.com/legal/2026/new-york-regulators-examine-the-business-behind-ai-financial-advice",
       "https://pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies",
       "https://straitstimes.com/singapore/standard-chartered-singapore-online-and-mobile-banking-services-temporarily-unavailable",
       "https://straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use",
       "https://streamlinefeed.co.ke/news/standard-chartered-kenya-restores-app-website-banking-still-offline",
+      "https://thestandard.com.hk/finance/article/345204/DBS-chief-touts-Asias-Asian-Salad-of-Opportunity-pitching-Hong-Kong-and-Singapore-as-key-hubs-for-next-trillion-dollars",
+      "https://thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-HKMA-chief-executive",
       "https://thestar.com.my/business/business-news/2026/12/08/hsbc-bank-appoints-new-board-chair",
       "https://timesnownews.com/world/standard-chartered-pulls-internet-and-mobile-banking-across-asia-and-africa-amid-ai-cyber-threat-fears-article-156624426",
       "https://tokenpost.com/news/technology/69650",
@@ -116,7 +135,9 @@
       "https://zaobao.com.sg/en/finance/singapore/bank-singapore-hires-more-relationship-managers-tap-taiwans-growing-wealth"
     ],
     "covered_topics": [
-      "ADGM is seeking input on AI-provider responsibilities"
+      "Agent detection may need to extend beyond login",
+      "Agent workflows show a different usage profile on one platform",
+      "HKMA separates recent incidents by cause"
     ]
   }
 }
