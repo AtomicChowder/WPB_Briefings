@@ -3,119 +3,79 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Friday, 18 December 2026",
-  "date_str": "2026-12-18",
-  "generated_at": "2026-12-18T07:00:09.722301+08:00",
-  "total_articles": 6,
+  "briefing_date": "Saturday, 19 December 2026",
+  "date_str": "2026-12-19",
+  "generated_at": "2026-12-19T07:00:05.642600+08:00",
+  "total_articles": 5,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "Singapore’s simplified advice route creates an eligibility and recordkeeping dependency",
-      "context_html": "MAS has simplified the process for specified basic insurance recommendations while excluding vulnerable consumers and requiring explanation and acknowledgement when customers depart from the guidance. For operations, a key delivery question is how firms will identify ineligible customers and retain evidence of the required disclosures and acknowledgements. The report describes the rules but not implementation detail or supervisory expectations beyond those requirements.",
+      "headline": "Agent accountability is still contested in US banking",
+      "context_html": "The Verge describes banks assigning responsibility to customers for some authorized agent activity, while legal and operational questions about disputed transactions remain unsettled. A practical control question is what evidence would be available to investigate whether an agent acted within customer authority; the report concerns US examples and does not establish a settled legal standard.",
       "source_links": [
         {
-          "url": "https://hubbis.com/news/mas-simplifies-advice-rules-for-basic-insurance-in-singapore",
-          "title": "MAS Simplifies Advice Rules for Basic Insurance in Singapore"
-        }
-      ],
-      "is_update": false
-    },
-    {
-      "headline": "Banks are drawing a boundary around AI-agent account access",
-      "context_html": "Citi warned customers about sharing banking credentials or authorizing account access, while the HSBC report says the bank is preventing AI agents from accessing customer accounts pending a safe route. The practical control question is how to distinguish permitted purchase activity from authenticated account access and communicate the customer’s responsibility clearly. The HSBC item is a brief secondary report and gives no technical or implementation detail.",
-      "source_links": [
-        {
-          "url": "https://businessinsider.com/citi-credit-cards-ai-agents-2026-12",
-          "title": "Citi is telling customers to keep AI agents out of their bank accounts"
-        },
-        {
-          "url": "https://eia.media/en/article/economy/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-          "title": "HSBC prevents AI agents from accessing customer accounts"
-        }
-      ],
-      "is_update": false
-    },
-    {
-      "headline": "Bank of Singapore describes an AI-supported investment research workflow",
-      "context_html": "Bank of Singapore says AEIOU uses AI agents to screen equities and initially supports its discretionary portfolio management team, with wider client-segment use planned progressively. A delivery consideration is how investment teams validate opportunity sets and maintain clear accountability as outputs move into additional workflows. The article reports the bank’s description, not independent evidence of performance or client outcomes.",
-      "source_links": [
-        {
-          "url": "https://asianbankingandfinance.net/news/bank-singapore-debuts-ai-engine-analyse-over-16000-stocks",
-          "title": "Bank of Singapore debuts AI engine to analyse over 16,000 stocks"
+          "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure"
         }
       ],
       "is_update": false
     }
   ],
   "articles_by_category": {
-    "HSBC News": [
+    "AI & Technology": [
       {
-        "id": "0093a63f9f9a60086418",
-        "title": "HSBC prevents AI agents from accessing customer accounts",
-        "url": "https://eia.media/en/article/economy/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-        "source": "eia.media",
-        "published_at": "2026-12-17T13:33:05+00:00",
-        "summary": "eia.media, citing The Guardian, reports that HSBC is preventing AI agents from accessing customer accounts and says a safe route is needed before it fully embraces account connections to third-party tools. The report makes agent authorization and access controls a current customer-protection issue, but provides no detail on technical measures, customer impact or implementation timing.",
-        "category": "HSBC News",
-        "hsbc_relevancy": 8,
-        "adam_rel": 8,
+        "id": "1f4310c40c1b94c4ddac",
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "source": "The Verge",
+        "published_at": "2026-12-17T13:30:00+00:00",
+        "summary": "The Verge reports that several US banks have warned customers about AI agents accessing accounts and that PNC planned terms effective December 19 assigning customers responsibility for activity by agents they authorize, subject to applicable law. The article describes unresolved liability questions among banks, customers and AI providers, alongside examples of agent errors and disputed authority. For banking operations, this suggests customer terms alone may not resolve handling of contested agent-initiated transactions; the report discusses US legal uncertainty and does not establish a settled regulatory approach.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 6,
+        "adam_rel": 6,
+        "noise_level": 3,
+        "is_update": false,
+        "user_relevance": 6
+      },
+      {
+        "id": "feed0ad05e18d7c78c29",
+        "title": "Nvidia’s banking chief urges banks to build AI around their own data",
+        "url": "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
+        "source": "Superpower Daily",
+        "published_at": "2026-12-18T06:29:41.003000+00:00",
+        "summary": "Nvidia banking and insurance chief Aser Blanco argued that banks should build AI around their own data, citing Revolut’s PRAGMA research as an example of a model trained on banking-event sequences and evaluated for tasks including credit scoring, fraud detection and customer lifetime-value prediction. The article says the research reports performance gains across multiple domains, while explicitly noting that this is research evidence, not proof of customer benefits at scale. For delivery decisions, data quality, deployment cost and evidence of benefits across intended tasks are relevant evaluation criteria; the article presents a vendor executive’s view and does not establish broad adoption.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 5,
+        "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 8
+        "user_relevance": 6
       }
     ],
-    "Regulatory & Markets": [
+    "Operations & Change": [
       {
-        "id": "06f1ea5a9cf33ef57ed1",
-        "title": "MAS Simplifies Advice Rules for Basic Insurance in Singapore",
-        "url": "https://hubbis.com/news/mas-simplifies-advice-rules-for-basic-insurance-in-singapore",
-        "source": "Hubbis (search dated 2026-12-16)",
-        "published_at": "2026-12-16T21:02:31+00:00",
-        "summary": "Hubbis reports that MAS introduced a simplified advisory process for basic death, permanent-disability and critical-illness insurance policies, effective immediately. The route requires firms to collect four specified customer details, explain the MoneySense guidance and relevant risks, and obtain acknowledgement when customers choose to depart from the guidance; it excludes vulnerable consumers. For Singapore operations, implementation depends on reliable eligibility screening and documented customer acknowledgement, although the article does not detail supervisory guidance or firm-level implementation.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 7,
+        "id": "ddb82908cc4cb7d34350",
+        "title": "Woori Bank chief vows security overhaul after AI-aided hack",
+        "url": "https://koreaherald.com/article/10973264",
+        "source": "The Korea Herald",
+        "published_at": "2026-12-17T19:58:15+09:00",
+        "summary": "Woori Bank’s CEO said an AI-aided attack bypassed two-factor authentication at a system for processing partnership applications, exposing 14,175 personal records, including employee and applicant data; the article says the core banking network was not affected. Woori cut off external access, reported the incident and began notifying affected people, while calling for access-right and authentication reviews. The incident underlines the importance of securing externally connected personal-data systems as well as core banking; the account does not provide technical details about how AI was used in the attack.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 1,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 7
       }
     ],
     "Competitor Intelligence": [
       {
-        "id": "59b558c9ae2d7b2c1dd5",
-        "title": "Citi is telling customers to keep AI agents out of their bank accounts",
-        "url": "https://businessinsider.com/citi-credit-cards-ai-agents-2026-12",
-        "source": "Business Insider",
-        "published_at": "2026-12-16T23:03:52.328000+00:00",
-        "summary": "Business Insider reports that Citi emailed customers warning them about sharing banking credentials with or authorizing AI agents to access accounts, and said customers are responsible for transactions made by agents they authorize. Citi said it is comfortable with customers entering credit-card information into AI agents to make purchases. This highlights a distinction between purchase-card use and account access for customer communications and controls; the article does not describe a new Citi account-access feature or establish the broader prevalence of agent use.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 6,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "b7e1ae136ef19c7a6145",
-        "title": "Bank of Singapore debuts AI engine to analyse over 16,000 stocks",
-        "url": "https://asianbankingandfinance.net/news/bank-singapore-debuts-ai-engine-analyse-over-16000-stocks",
-        "source": "Asian Banking & Finance",
-        "published_at": "2026-12-16T14:35:00+08:00",
-        "summary": "Asian Banking & Finance reports that Bank of Singapore launched AEIOU, an AI-powered equity intelligence engine that analyses more than 16,000 stocks across more than 35 markets. The tool uses AI agents with the bank’s CIO Investment Institute knowledge base and public and sell-side data, initially supports the discretionary portfolio management team, and is planned for progressive extension to other client segments. For wealth delivery, the described operating model combines AI-generated opportunity sets with investment-team input; the article provides no independent evidence of investment performance or outcomes.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 6,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "4b1ab7d5d185f15e19a7",
-        "title": "Julius Baer Names Danial Haris Southeast Asia Group Head",
-        "url": "https://hubbis.com/news/julius-baer-names-danial-haris-southeast-asia-group-head",
-        "source": "Hubbis (search dated 2026-12-16)",
-        "published_at": "2026-12-16T21:02:32+00:00",
-        "summary": "Hubbis reports that Julius Baer appointed Danial Haris Group Head South East Asia, effective 22 January 2027, based in Singapore and reporting to Andrew Lee; Haris previously led ASEAN markets at Bank of Singapore. The move is a competitor leadership signal in Southeast Asian private banking, but the report does not specify resulting strategic or operational changes.",
+        "id": "dae799de8319c11173f1",
+        "title": "India’s 360 ONE Wealth Makes Senior Hire - WealthBriefingAsia",
+        "url": "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire",
+        "source": "WealthBriefingAsia",
+        "published_at": "2026-12-17T11:24:37+00:00",
+        "summary": "360 ONE Wealth appointed Saurabh Goswami to lead The First Families, its ultra-high-net-worth family and family-office segment; the firm says it serves families with net worth of ₹500 crore and above across generations and jurisdictions. Goswami previously spent more than two decades at Kotak Private Banking and began his career at HSBC and Citi. The appointment is a competitor talent move in Indian UHNW wealth, but the report does not specify resulting strategic or operational changes.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 5,
@@ -124,115 +84,101 @@
         "user_relevance": 5
       }
     ],
-    "Private Banking & Wealth": [
+    "Regulatory & Markets": [
       {
-        "id": "f73edeba09e74e363bbf",
-        "title": "Interest rates top family office financing driver, finds Deutsche Bank survey - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/interest-rates-top-family-office-financing",
-        "source": "Private Banker International",
-        "published_at": "2026-12-16T10:34:56+00:00",
-        "summary": "Private Banker International reports findings from Deutsche Bank Wealth Management’s survey of 174 family offices conducted between June and October 2026: interest rates were the leading influence on financing decisions over the next 12 months, and nearly two-thirds of surveyed APAC family offices described financing as a tool for tactical opportunities. The report says overall APAC borrowing remains moderate and financing use varies with wealth structure and investment plans. For wealth advisers, these findings suggest the importance of assessing liquidity and downside exposure alongside borrowing capacity, but they are survey results and do not establish demand across all APAC family offices.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
+        "id": "b9c4c305bd1ba1e84e01",
+        "title": "MAS and FinDev Canada to Boost Climate Investment in Asia",
+        "url": "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
+        "source": "Fintech Singapore",
+        "published_at": "2026-12-18T03:52:28+00:00",
+        "summary": "MAS and FinDev Canada signed an MoU to explore joint financing opportunities for Asia-Pacific climate projects, potentially including investments through FAST-P, and to exchange expertise on blended finance. For regional banking and wealth delivery, this is a possible development in sustainable-finance collaboration; the article specifies no transactions, commitments or implementation timetable.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 4,
+        "adam_rel": 4,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 4
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "0093a63f9f9a60086418",
-        "title": "HSBC prevents AI agents from accessing customer accounts",
-        "url": "https://eia.media/en/article/economy/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-        "source": "eia.media",
-        "published_at": "2026-12-17T13:33:05+00:00",
-        "summary": "eia.media, citing The Guardian, reports that HSBC is preventing AI agents from accessing customer accounts and says a safe route is needed before it fully embraces account connections to third-party tools. The report makes agent authorization and access controls a current customer-protection issue, but provides no detail on technical measures, customer impact or implementation timing.",
-        "category": "HSBC News",
-        "hsbc_relevancy": 8,
-        "adam_rel": 8,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 8
-      },
-      {
-        "id": "06f1ea5a9cf33ef57ed1",
-        "title": "MAS Simplifies Advice Rules for Basic Insurance in Singapore",
-        "url": "https://hubbis.com/news/mas-simplifies-advice-rules-for-basic-insurance-in-singapore",
-        "source": "Hubbis (search dated 2026-12-16)",
-        "published_at": "2026-12-16T21:02:31+00:00",
-        "summary": "Hubbis reports that MAS introduced a simplified advisory process for basic death, permanent-disability and critical-illness insurance policies, effective immediately. The route requires firms to collect four specified customer details, explain the MoneySense guidance and relevant risks, and obtain acknowledgement when customers choose to depart from the guidance; it excludes vulnerable consumers. For Singapore operations, implementation depends on reliable eligibility screening and documented customer acknowledgement, although the article does not detail supervisory guidance or firm-level implementation.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 7,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "59b558c9ae2d7b2c1dd5",
-        "title": "Citi is telling customers to keep AI agents out of their bank accounts",
-        "url": "https://businessinsider.com/citi-credit-cards-ai-agents-2026-12",
-        "source": "Business Insider",
-        "published_at": "2026-12-16T23:03:52.328000+00:00",
-        "summary": "Business Insider reports that Citi emailed customers warning them about sharing banking credentials with or authorizing AI agents to access accounts, and said customers are responsible for transactions made by agents they authorize. Citi said it is comfortable with customers entering credit-card information into AI agents to make purchases. This highlights a distinction between purchase-card use and account access for customer communications and controls; the article does not describe a new Citi account-access feature or establish the broader prevalence of agent use.",
-        "category": "Competitor Intelligence",
+        "id": "1f4310c40c1b94c4ddac",
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "source": "The Verge",
+        "published_at": "2026-12-17T13:30:00+00:00",
+        "summary": "The Verge reports that several US banks have warned customers about AI agents accessing accounts and that PNC planned terms effective December 19 assigning customers responsibility for activity by agents they authorize, subject to applicable law. The article describes unresolved liability questions among banks, customers and AI providers, alongside examples of agent errors and disputed authority. For banking operations, this suggests customer terms alone may not resolve handling of contested agent-initiated transactions; the report discusses US legal uncertainty and does not establish a settled regulatory approach.",
+        "category": "AI & Technology",
         "hsbc_relevancy": 6,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "f73edeba09e74e363bbf",
-        "title": "Interest rates top family office financing driver, finds Deutsche Bank survey - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/interest-rates-top-family-office-financing",
-        "source": "Private Banker International",
-        "published_at": "2026-12-16T10:34:56+00:00",
-        "summary": "Private Banker International reports findings from Deutsche Bank Wealth Management’s survey of 174 family offices conducted between June and October 2026: interest rates were the leading influence on financing decisions over the next 12 months, and nearly two-thirds of surveyed APAC family offices described financing as a tool for tactical opportunities. The report says overall APAC borrowing remains moderate and financing use varies with wealth structure and investment plans. For wealth advisers, these findings suggest the importance of assessing liquidity and downside exposure alongside borrowing capacity, but they are survey results and do not establish demand across all APAC family offices.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
         "adam_rel": 6,
-        "noise_level": 1,
+        "noise_level": 3,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "b7e1ae136ef19c7a6145",
-        "title": "Bank of Singapore debuts AI engine to analyse over 16,000 stocks",
-        "url": "https://asianbankingandfinance.net/news/bank-singapore-debuts-ai-engine-analyse-over-16000-stocks",
-        "source": "Asian Banking & Finance",
-        "published_at": "2026-12-16T14:35:00+08:00",
-        "summary": "Asian Banking & Finance reports that Bank of Singapore launched AEIOU, an AI-powered equity intelligence engine that analyses more than 16,000 stocks across more than 35 markets. The tool uses AI agents with the bank’s CIO Investment Institute knowledge base and public and sell-side data, initially supports the discretionary portfolio management team, and is planned for progressive extension to other client segments. For wealth delivery, the described operating model combines AI-generated opportunity sets with investment-team input; the article provides no independent evidence of investment performance or outcomes.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 6,
+        "id": "ddb82908cc4cb7d34350",
+        "title": "Woori Bank chief vows security overhaul after AI-aided hack",
+        "url": "https://koreaherald.com/article/10973264",
+        "source": "The Korea Herald",
+        "published_at": "2026-12-17T19:58:15+09:00",
+        "summary": "Woori Bank’s CEO said an AI-aided attack bypassed two-factor authentication at a system for processing partnership applications, exposing 14,175 personal records, including employee and applicant data; the article says the core banking network was not affected. Woori cut off external access, reported the incident and began notifying affected people, while calling for access-right and authentication reviews. The incident underlines the importance of securing externally connected personal-data systems as well as core banking; the account does not provide technical details about how AI was used in the attack.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 1,
+        "noise_level": 2,
         "is_update": false,
         "user_relevance": 7
       },
       {
-        "id": "4b1ab7d5d185f15e19a7",
-        "title": "Julius Baer Names Danial Haris Southeast Asia Group Head",
-        "url": "https://hubbis.com/news/julius-baer-names-danial-haris-southeast-asia-group-head",
-        "source": "Hubbis (search dated 2026-12-16)",
-        "published_at": "2026-12-16T21:02:32+00:00",
-        "summary": "Hubbis reports that Julius Baer appointed Danial Haris Group Head South East Asia, effective 22 January 2027, based in Singapore and reporting to Andrew Lee; Haris previously led ASEAN markets at Bank of Singapore. The move is a competitor leadership signal in Southeast Asian private banking, but the report does not specify resulting strategic or operational changes.",
+        "id": "dae799de8319c11173f1",
+        "title": "India’s 360 ONE Wealth Makes Senior Hire - WealthBriefingAsia",
+        "url": "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire",
+        "source": "WealthBriefingAsia",
+        "published_at": "2026-12-17T11:24:37+00:00",
+        "summary": "360 ONE Wealth appointed Saurabh Goswami to lead The First Families, its ultra-high-net-worth family and family-office segment; the firm says it serves families with net worth of ₹500 crore and above across generations and jurisdictions. Goswami previously spent more than two decades at Kotak Private Banking and began his career at HSBC and Citi. The appointment is a competitor talent move in Indian UHNW wealth, but the report does not specify resulting strategic or operational changes.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 5,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 5
+      },
+      {
+        "id": "b9c4c305bd1ba1e84e01",
+        "title": "MAS and FinDev Canada to Boost Climate Investment in Asia",
+        "url": "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
+        "source": "Fintech Singapore",
+        "published_at": "2026-12-18T03:52:28+00:00",
+        "summary": "MAS and FinDev Canada signed an MoU to explore joint financing opportunities for Asia-Pacific climate projects, potentially including investments through FAST-P, and to exchange expertise on blended finance. For regional banking and wealth delivery, this is a possible development in sustainable-finance collaboration; the article specifies no transactions, commitments or implementation timetable.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 4,
+        "adam_rel": 4,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 4
+      },
+      {
+        "id": "feed0ad05e18d7c78c29",
+        "title": "Nvidia’s banking chief urges banks to build AI around their own data",
+        "url": "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
+        "source": "Superpower Daily",
+        "published_at": "2026-12-18T06:29:41.003000+00:00",
+        "summary": "Nvidia banking and insurance chief Aser Blanco argued that banks should build AI around their own data, citing Revolut’s PRAGMA research as an example of a model trained on banking-event sequences and evaluated for tasks including credit scoring, fraud detection and customer lifetime-value prediction. The article says the research reports performance gains across multiple domains, while explicitly noting that this is research evidence, not proof of customer benefits at scale. For delivery decisions, data quality, deployment cost and evidence of benefits across intended tasks are relevant evaluation criteria; the article presents a vendor executive’s view and does not establish broad adoption.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 5,
+        "adam_rel": 6,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 6
       }
     ],
     "categories": {
-      "HSBC News": "#dc2626",
-      "Regulatory & Markets": "#d97706",
+      "AI & Technology": "#6366f1",
+      "Operations & Change": "#7c3aed",
       "Competitor Intelligence": "#0891b2",
-      "Private Banking & Wealth": "#059669"
+      "Regulatory & Markets": "#d97706"
     }
   }
 }

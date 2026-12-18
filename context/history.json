@@ -1,19 +1,7 @@
 {
   "adam": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "daily": [
-      {
-        "date": "2026-12-12",
-        "urls": [
-          "https://asianbankingandfinance.net/wealth-management/news/dbs-ties-eastwest-and-metrobank-wealth-management-services",
-          "https://cxodigitalpulse.com/laura-cao-appointed-chief-ai-officer-for-asia-middle-east-at-hsbc",
-          "https://db.com/news/detail/20261209-deutsche-bank-private-bank-wins-wealth-management-awards-across-the-middle-east-and-asia?language_id=1",
-          "https://fintechnews.sg/143804/ai/huawei-cloud-agentarts-ai-agents-apac-singapore",
-          "https://myjoyonline.com/stanbic-bank-ghana-appoints-tara-squire-as-head-of-personal-and-private-banking",
-          "https://thefintechtimes.com/regulation/vivox-ai-integrates-asiaverify-registry-data-kyb-agents"
-        ],
-        "topics": []
-      },
       {
         "date": "2026-12-18",
         "urls": [
@@ -24,31 +12,37 @@
           "https://hubbis.com/news/mas-simplifies-advice-rules-for-basic-insurance-in-singapore",
           "https://privatebankerinternational.com/news/interest-rates-top-family-office-financing"
         ],
+        "topics": []
+      },
+      {
+        "date": "2026-12-19",
+        "urls": [
+          "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
+          "https://koreaherald.com/article/10973264",
+          "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
+          "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire"
+        ],
         "topics": [
-          "Singapore’s simplified advice route creates an eligibility and recordkeeping dependency",
-          "Banks are drawing a boundary around AI-agent account access",
-          "Bank of Singapore describes an AI-supported investment research workflow"
+          "Agent accountability is still contested in US banking"
         ]
       }
     ],
     "covered_urls": [
       "https://asianbankingandfinance.net/news/bank-singapore-debuts-ai-engine-analyse-over-16000-stocks",
-      "https://asianbankingandfinance.net/wealth-management/news/dbs-ties-eastwest-and-metrobank-wealth-management-services",
       "https://businessinsider.com/citi-credit-cards-ai-agents-2026-12",
-      "https://cxodigitalpulse.com/laura-cao-appointed-chief-ai-officer-for-asia-middle-east-at-hsbc",
-      "https://db.com/news/detail/20261209-deutsche-bank-private-bank-wins-wealth-management-awards-across-the-middle-east-and-asia?language_id=1",
       "https://eia.media/en/article/economy/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "https://fintechnews.sg/143804/ai/huawei-cloud-agentarts-ai-agents-apac-singapore",
+      "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
       "https://hubbis.com/news/julius-baer-names-danial-haris-southeast-asia-group-head",
       "https://hubbis.com/news/mas-simplifies-advice-rules-for-basic-insurance-in-singapore",
-      "https://myjoyonline.com/stanbic-bank-ghana-appoints-tara-squire-as-head-of-personal-and-private-banking",
+      "https://koreaherald.com/article/10973264",
       "https://privatebankerinternational.com/news/interest-rates-top-family-office-financing",
-      "https://thefintechtimes.com/regulation/vivox-ai-integrates-asiaverify-registry-data-kyb-agents"
+      "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
+      "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire"
     ],
     "covered_topics": [
-      "Bank of Singapore describes an AI-supported investment research workflow",
-      "Banks are drawing a boundary around AI-agent account access",
-      "Singapore’s simplified advice route creates an eligibility and recordkeeping dependency"
+      "Agent accountability is still contested in US banking"
     ]
   }
 }
