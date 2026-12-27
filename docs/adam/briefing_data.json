@@ -3,79 +3,145 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Saturday, 19 December 2026",
-  "date_str": "2026-12-19",
-  "generated_at": "2026-12-19T07:00:05.642600+08:00",
-  "total_articles": 5,
+  "briefing_date": "Monday, 28 December 2026",
+  "date_str": "2026-12-28",
+  "generated_at": "2026-12-28T07:00:05.775897+08:00",
+  "total_articles": 8,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "Agent accountability is still contested in US banking",
-      "context_html": "The Verge describes banks assigning responsibility to customers for some authorized agent activity, while legal and operational questions about disputed transactions remain unsettled. A practical control question is what evidence would be available to investigate whether an agent acted within customer authority; the report concerns US examples and does not establish a settled legal standard.",
+      "headline": "Cyber remediation speed may constrain safe change windows",
+      "context_html": "Business Today reports that AI-assisted attacks can shorten the time available to remediate vulnerabilities, while rushed fixes may disrupt legacy systems. For change execution, a practical question is whether emergency patching paths preserve adequate regression testing and service-recovery capacity. The article’s incident figures and timelines are not independently established by the supplied evidence.",
       "source_links": [
         {
-          "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure"
+          "url": "https://businesstoday.in/technology/story/cyber-warfare-how-cheap-ai-agents-are-putting-global-banks-on-edge-575715-2026-12-26",
+          "title": "Cyber warfare: How cheap AI agents are putting global banks on edge"
+        }
+      ],
+      "is_update": false
+    },
+    {
+      "headline": "Agent-led payments put consent and credential controls in focus",
+      "context_html": "FinanceX describes vendor approaches using single-use credentials and approval before an AI assistant places an order. For banking operations, a useful control question is how transaction scope, revocation and authentication remain clear when an agent acts for a customer. These are described announcements, not evidence of broad adoption or tested banking outcomes.",
+      "source_links": [
+        {
+          "url": "https://financexmagazine.com/post/ai-agent-payments-meet-stripes-new-stablecoin-bank",
+          "title": "AI Agent Payments Meet Stripe's New Stablecoin Bank - FinanceX Magazine"
+        }
+      ],
+      "is_update": false
+    },
+    {
+      "headline": "Wealth growth plans depend on operational capacity",
+      "context_html": "The WMIQ research summary says firms favour improving existing-advisor productivity and identify operational capacity as a constraint. A practical delivery consideration is whether service processes and technology can absorb higher client activity without relying solely on additional advisor headcount. The supplied summary does not provide sample or methodology details, so the findings should be treated as survey indications rather than a universal forecast.",
+      "source_links": [
+        {
+          "url": "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms",
+          "title": "WMIQ Research: The Growth Outlook for Wealth Management Firms"
         }
       ],
       "is_update": false
     }
   ],
   "articles_by_category": {
-    "AI & Technology": [
+    "HSBC News": [
       {
-        "id": "1f4310c40c1b94c4ddac",
-        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-        "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-        "source": "The Verge",
-        "published_at": "2026-12-17T13:30:00+00:00",
-        "summary": "The Verge reports that several US banks have warned customers about AI agents accessing accounts and that PNC planned terms effective December 19 assigning customers responsibility for activity by agents they authorize, subject to applicable law. The article describes unresolved liability questions among banks, customers and AI providers, alongside examples of agent errors and disputed authority. For banking operations, this suggests customer terms alone may not resolve handling of contested agent-initiated transactions; the report discusses US legal uncertainty and does not establish a settled regulatory approach.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 6,
-        "adam_rel": 6,
-        "noise_level": 3,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "feed0ad05e18d7c78c29",
-        "title": "Nvidia’s banking chief urges banks to build AI around their own data",
-        "url": "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
-        "source": "Superpower Daily",
-        "published_at": "2026-12-18T06:29:41.003000+00:00",
-        "summary": "Nvidia banking and insurance chief Aser Blanco argued that banks should build AI around their own data, citing Revolut’s PRAGMA research as an example of a model trained on banking-event sequences and evaluated for tasks including credit scoring, fraud detection and customer lifetime-value prediction. The article says the research reports performance gains across multiple domains, while explicitly noting that this is research evidence, not proof of customer benefits at scale. For delivery decisions, data quality, deployment cost and evidence of benefits across intended tasks are relevant evaluation criteria; the article presents a vendor executive’s view and does not establish broad adoption.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
+        "id": "9ddb3ad7a3ff15ec99d3",
+        "title": "HSBC stock: Malta approvals and Hong Kong asset deal in focus - AD HOC NEWS",
+        "url": "https://ad-hoc-news.de/boerse/news/corporate-news/hsbc-stock-malta-approvals-and-hong-kong-asset-deal-in-focus/70701984",
+        "source": "AD HOC NEWS",
+        "published_at": "2026-12-26T11:36:19+01:00",
+        "summary": "AD HOC NEWS reports that HSBC proposed combining its Hong Kong asset-management business with Hang Seng Investment Management, with completion expected in 2027 subject to regulatory and statutory processes; it also reports approvals for CrediaBank’s proposed acquisition of HSBC’s 70.03% holding in HSBC Malta. The Hong Kong proposal would bring together active and passive investment capabilities, while the Malta approvals mark a step toward completion; both developments have potential operating-model and transition implications, but the article gives limited detail on execution arrangements.",
+        "category": "HSBC News",
+        "hsbc_relevancy": 8,
+        "adam_rel": 7,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 7
+      }
+    ],
+    "AI & Technology": [
+      {
+        "id": "3ef69fe900a8910b7a34",
+        "title": "Cyber warfare: How cheap AI agents are putting global banks on edge",
+        "url": "https://businesstoday.in/technology/story/cyber-warfare-how-cheap-ai-agents-are-putting-global-banks-on-edge-575715-2026-12-26",
+        "source": "Business Today",
+        "published_at": "2026-12-26T08:36:56+05:30",
+        "summary": "Business Today reports increased use of AI-assisted cyberattack tools, citing incidents at financial institutions, compressed vulnerability-patching windows and warnings about temporary payment outages. For banking change execution, the article highlights the operational tension between rapid remediation and testing changes against legacy systems; its claims and figures are reported by this single supplied source.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 7,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "5440cc86b8b40faf5d1a",
+        "title": "ChatGPT, Claude and your bank: Who is liable when AI agents pay - Notebookcheck",
+        "url": "https://notebookcheck.net/ChatGPT-Claude-and-your-bank-Who-is-liable-when-AI-agents-pay.1489220.0.html",
+        "source": "Notebookcheck",
+        "published_at": "2026-12-27T15:00:00+01:00",
+        "summary": "Notebookcheck reports that BBVA’s customer terms in Spain are to restrict sharing passwords with AI agents from February 24, 2027, and cites HSBC’s December 16 statement that it does not permit third-party AI agents to access or transact in its digital banking platforms. The article also describes uncertainty over how existing German banking terms and liability rules apply to agent-directed payments; for banking change execution, this underlines the need to align access controls, customer terms and transaction authorization, while the legal discussion is specific to the jurisdictions and sources cited.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 7,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "490da33bfa6463e69e3f",
+        "title": "AI Agent Payments Meet Stripe's New Stablecoin Bank - FinanceX Magazine",
+        "url": "https://financexmagazine.com/post/ai-agent-payments-meet-stripes-new-stablecoin-bank",
+        "source": "FinanceX Magazine (search dated 2026-12-26)",
+        "published_at": "2026-12-25T13:00:08.190000+00:00",
+        "summary": "FinanceX Magazine describes December announcements involving a US national trust charter for Stripe’s Bridge subsidiary, single-use payment credentials for an AI shopping assistant, and Razorpay’s AI commerce infrastructure. The examples point to changing payment controls and customer consent needs as AI agents take on transaction tasks; the article reports vendor announcements and does not establish widespread customer adoption.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 4,
+        "adam_rel": 5,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 5
       }
     ],
     "Operations & Change": [
       {
-        "id": "ddb82908cc4cb7d34350",
-        "title": "Woori Bank chief vows security overhaul after AI-aided hack",
-        "url": "https://koreaherald.com/article/10973264",
-        "source": "The Korea Herald",
-        "published_at": "2026-12-17T19:58:15+09:00",
-        "summary": "Woori Bank’s CEO said an AI-aided attack bypassed two-factor authentication at a system for processing partnership applications, exposing 14,175 personal records, including employee and applicant data; the article says the core banking network was not affected. Woori cut off external access, reported the incident and began notifying affected people, while calling for access-right and authentication reviews. The incident underlines the importance of securing externally connected personal-data systems as well as core banking; the account does not provide technical details about how AI was used in the attack.",
+        "id": "4dc1a8a42238726b635d",
+        "title": "Maybank Singapore Hit by Cyberattack, With S$227,000 in Unauthorised Transfers & About 1,160 Customers Affected - Goody Feed",
+        "url": "https://goodyfeed.com/maybank-singapore-hit-by-cyberattack-with-s227000-in-unauthorised-transfers-about-1160-customers-affected",
+        "source": "Goody Feed",
+        "published_at": "2026-12-27T19:35:00+00:00",
+        "summary": "Goody Feed reports that Maybank Singapore disclosed a cybersecurity incident affecting about 1,160 customers, including 138 with unauthorized transfers totaling S$227,000, and said it would reimburse affected customers. The bank suspended web banking access, restricted some transactions and lowered transfer limits while investigating with Singapore authorities; the response illustrates the service-continuity and customer-support trade-offs involved in containing a digital banking incident, but the article does not describe the attack method.",
         "category": "Operations & Change",
         "hsbc_relevancy": 5,
         "adam_rel": 7,
-        "noise_level": 2,
+        "noise_level": 1,
         "is_update": false,
         "user_relevance": 7
       }
     ],
     "Competitor Intelligence": [
       {
-        "id": "dae799de8319c11173f1",
-        "title": "India’s 360 ONE Wealth Makes Senior Hire - WealthBriefingAsia",
-        "url": "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire",
-        "source": "WealthBriefingAsia",
-        "published_at": "2026-12-17T11:24:37+00:00",
-        "summary": "360 ONE Wealth appointed Saurabh Goswami to lead The First Families, its ultra-high-net-worth family and family-office segment; the firm says it serves families with net worth of ₹500 crore and above across generations and jurisdictions. Goswami previously spent more than two decades at Kotak Private Banking and began his career at HSBC and Citi. The appointment is a competitor talent move in Indian UHNW wealth, but the report does not specify resulting strategic or operational changes.",
+        "id": "ad68b15ac6c4af6cc9ec",
+        "title": "Standard Chartered faces backlash over manual SC Shilingi Funds withdrawal process",
+        "url": "https://hapakenya.com/2026/12/26/standard-chartered-faces-backlash-over-manual-sc-shilingi-funds-withdrawal-process",
+        "source": "HapaKenya -",
+        "published_at": "2026-12-26T06:14:54+00:00",
+        "summary": "HapaKenya reports that SC Shilingi Fund redemptions require customers to send a secure message through the SC Mobile App, with a 3:00 p.m. cut-off and a stated two-to-three-working-day settlement time. The report says customers have criticized this manual process compared with instant mobile-money fund withdrawals; this highlights redemption workflow and liquidity expectations as relevant considerations in digital wealth service design.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 6,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 6
+      },
+      {
+        "id": "215f410caeacfdf0f5af",
+        "title": "Standard Chartered Is Backing Haier with $150 Million",
+        "url": "https://digitalpakistan.pk/standard-chartered-is-backing-haier-with-150-million",
+        "source": "Digital Pakistan",
+        "published_at": "2026-12-27T06:00:44+00:00",
+        "summary": "Digital Pakistan reports that Standard Chartered Pakistan arranged a $150 million multi-product facility for Haier Pakistan’s inventory, distribution and supply-chain needs, extending a relationship that the article says began in 2024 with value-chain digitisation and receivables management. The deal illustrates a competitor combining financing and supply-chain support for a corporate client, though the article does not establish broader market adoption.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 5,
@@ -84,60 +150,116 @@
         "user_relevance": 5
       }
     ],
-    "Regulatory & Markets": [
+    "Private Banking & Wealth": [
       {
-        "id": "b9c4c305bd1ba1e84e01",
-        "title": "MAS and FinDev Canada to Boost Climate Investment in Asia",
-        "url": "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-18T03:52:28+00:00",
-        "summary": "MAS and FinDev Canada signed an MoU to explore joint financing opportunities for Asia-Pacific climate projects, potentially including investments through FAST-P, and to exchange expertise on blended finance. For regional banking and wealth delivery, this is a possible development in sustainable-finance collaboration; the article specifies no transactions, commitments or implementation timetable.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 4,
+        "id": "333a2aab5a9570d4cd4a",
+        "title": "WMIQ Research: The Growth Outlook for Wealth Management Firms",
+        "url": "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms",
+        "source": "Wealth Management (search dated 2026-12-27)",
+        "published_at": "2026-12-27T02:08:37+00:00",
+        "summary": "Wealth Management reports WMIQ survey findings that wealth firms expect organic revenue growth to accelerate and are prioritising advisor productivity, technology and operational efficiency, while citing capacity, lead-generation and recruiting constraints. For wealth delivery, the findings suggest that growth plans may depend on scalable operations and advisor capacity, but the supplied article provides no survey sample details to assess how broadly they apply.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 3,
+        "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
+        "user_relevance": 6
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "1f4310c40c1b94c4ddac",
-        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-        "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-        "source": "The Verge",
-        "published_at": "2026-12-17T13:30:00+00:00",
-        "summary": "The Verge reports that several US banks have warned customers about AI agents accessing accounts and that PNC planned terms effective December 19 assigning customers responsibility for activity by agents they authorize, subject to applicable law. The article describes unresolved liability questions among banks, customers and AI providers, alongside examples of agent errors and disputed authority. For banking operations, this suggests customer terms alone may not resolve handling of contested agent-initiated transactions; the report discusses US legal uncertainty and does not establish a settled regulatory approach.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 6,
-        "adam_rel": 6,
-        "noise_level": 3,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "ddb82908cc4cb7d34350",
-        "title": "Woori Bank chief vows security overhaul after AI-aided hack",
-        "url": "https://koreaherald.com/article/10973264",
-        "source": "The Korea Herald",
-        "published_at": "2026-12-17T19:58:15+09:00",
-        "summary": "Woori Bank’s CEO said an AI-aided attack bypassed two-factor authentication at a system for processing partnership applications, exposing 14,175 personal records, including employee and applicant data; the article says the core banking network was not affected. Woori cut off external access, reported the incident and began notifying affected people, while calling for access-right and authentication reviews. The incident underlines the importance of securing externally connected personal-data systems as well as core banking; the account does not provide technical details about how AI was used in the attack.",
-        "category": "Operations & Change",
-        "hsbc_relevancy": 5,
+        "id": "9ddb3ad7a3ff15ec99d3",
+        "title": "HSBC stock: Malta approvals and Hong Kong asset deal in focus - AD HOC NEWS",
+        "url": "https://ad-hoc-news.de/boerse/news/corporate-news/hsbc-stock-malta-approvals-and-hong-kong-asset-deal-in-focus/70701984",
+        "source": "AD HOC NEWS",
+        "published_at": "2026-12-26T11:36:19+01:00",
+        "summary": "AD HOC NEWS reports that HSBC proposed combining its Hong Kong asset-management business with Hang Seng Investment Management, with completion expected in 2027 subject to regulatory and statutory processes; it also reports approvals for CrediaBank’s proposed acquisition of HSBC’s 70.03% holding in HSBC Malta. The Hong Kong proposal would bring together active and passive investment capabilities, while the Malta approvals mark a step toward completion; both developments have potential operating-model and transition implications, but the article gives limited detail on execution arrangements.",
+        "category": "HSBC News",
+        "hsbc_relevancy": 8,
         "adam_rel": 7,
-        "noise_level": 2,
+        "noise_level": 1,
         "is_update": false,
         "user_relevance": 7
       },
       {
-        "id": "dae799de8319c11173f1",
-        "title": "India’s 360 ONE Wealth Makes Senior Hire - WealthBriefingAsia",
-        "url": "https://wealthbriefingasia.com/posts/indias-360-one-wealth-makes-senior-hire",
-        "source": "WealthBriefingAsia",
-        "published_at": "2026-12-17T11:24:37+00:00",
-        "summary": "360 ONE Wealth appointed Saurabh Goswami to lead The First Families, its ultra-high-net-worth family and family-office segment; the firm says it serves families with net worth of ₹500 crore and above across generations and jurisdictions. Goswami previously spent more than two decades at Kotak Private Banking and began his career at HSBC and Citi. The appointment is a competitor talent move in Indian UHNW wealth, but the report does not specify resulting strategic or operational changes.",
+        "id": "3ef69fe900a8910b7a34",
+        "title": "Cyber warfare: How cheap AI agents are putting global banks on edge",
+        "url": "https://businesstoday.in/technology/story/cyber-warfare-how-cheap-ai-agents-are-putting-global-banks-on-edge-575715-2026-12-26",
+        "source": "Business Today",
+        "published_at": "2026-12-26T08:36:56+05:30",
+        "summary": "Business Today reports increased use of AI-assisted cyberattack tools, citing incidents at financial institutions, compressed vulnerability-patching windows and warnings about temporary payment outages. For banking change execution, the article highlights the operational tension between rapid remediation and testing changes against legacy systems; its claims and figures are reported by this single supplied source.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 7,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "4dc1a8a42238726b635d",
+        "title": "Maybank Singapore Hit by Cyberattack, With S$227,000 in Unauthorised Transfers & About 1,160 Customers Affected - Goody Feed",
+        "url": "https://goodyfeed.com/maybank-singapore-hit-by-cyberattack-with-s227000-in-unauthorised-transfers-about-1160-customers-affected",
+        "source": "Goody Feed",
+        "published_at": "2026-12-27T19:35:00+00:00",
+        "summary": "Goody Feed reports that Maybank Singapore disclosed a cybersecurity incident affecting about 1,160 customers, including 138 with unauthorized transfers totaling S$227,000, and said it would reimburse affected customers. The bank suspended web banking access, restricted some transactions and lowered transfer limits while investigating with Singapore authorities; the response illustrates the service-continuity and customer-support trade-offs involved in containing a digital banking incident, but the article does not describe the attack method.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "ad68b15ac6c4af6cc9ec",
+        "title": "Standard Chartered faces backlash over manual SC Shilingi Funds withdrawal process",
+        "url": "https://hapakenya.com/2026/12/26/standard-chartered-faces-backlash-over-manual-sc-shilingi-funds-withdrawal-process",
+        "source": "HapaKenya -",
+        "published_at": "2026-12-26T06:14:54+00:00",
+        "summary": "HapaKenya reports that SC Shilingi Fund redemptions require customers to send a secure message through the SC Mobile App, with a 3:00 p.m. cut-off and a stated two-to-three-working-day settlement time. The report says customers have criticized this manual process compared with instant mobile-money fund withdrawals; this highlights redemption workflow and liquidity expectations as relevant considerations in digital wealth service design.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 6,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 6
+      },
+      {
+        "id": "333a2aab5a9570d4cd4a",
+        "title": "WMIQ Research: The Growth Outlook for Wealth Management Firms",
+        "url": "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms",
+        "source": "Wealth Management (search dated 2026-12-27)",
+        "published_at": "2026-12-27T02:08:37+00:00",
+        "summary": "Wealth Management reports WMIQ survey findings that wealth firms expect organic revenue growth to accelerate and are prioritising advisor productivity, technology and operational efficiency, while citing capacity, lead-generation and recruiting constraints. For wealth delivery, the findings suggest that growth plans may depend on scalable operations and advisor capacity, but the supplied article provides no survey sample details to assess how broadly they apply.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 3,
+        "adam_rel": 6,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 6
+      },
+      {
+        "id": "5440cc86b8b40faf5d1a",
+        "title": "ChatGPT, Claude and your bank: Who is liable when AI agents pay - Notebookcheck",
+        "url": "https://notebookcheck.net/ChatGPT-Claude-and-your-bank-Who-is-liable-when-AI-agents-pay.1489220.0.html",
+        "source": "Notebookcheck",
+        "published_at": "2026-12-27T15:00:00+01:00",
+        "summary": "Notebookcheck reports that BBVA’s customer terms in Spain are to restrict sharing passwords with AI agents from February 24, 2027, and cites HSBC’s December 16 statement that it does not permit third-party AI agents to access or transact in its digital banking platforms. The article also describes uncertainty over how existing German banking terms and liability rules apply to agent-directed payments; for banking change execution, this underlines the need to align access controls, customer terms and transaction authorization, while the legal discussion is specific to the jurisdictions and sources cited.",
+        "category": "AI & Technology",
+        "hsbc_relevancy": 7,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "215f410caeacfdf0f5af",
+        "title": "Standard Chartered Is Backing Haier with $150 Million",
+        "url": "https://digitalpakistan.pk/standard-chartered-is-backing-haier-with-150-million",
+        "source": "Digital Pakistan",
+        "published_at": "2026-12-27T06:00:44+00:00",
+        "summary": "Digital Pakistan reports that Standard Chartered Pakistan arranged a $150 million multi-product facility for Haier Pakistan’s inventory, distribution and supply-chain needs, extending a relationship that the article says began in 2024 with value-chain digitisation and receivables management. The deal illustrates a competitor combining financing and supply-chain support for a corporate client, though the article does not establish broader market adoption.",
         "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 5,
@@ -146,39 +268,26 @@
         "user_relevance": 5
       },
       {
-        "id": "b9c4c305bd1ba1e84e01",
-        "title": "MAS and FinDev Canada to Boost Climate Investment in Asia",
-        "url": "https://fintechnews.sg/144202/green-fintech/mas-findev-canada-climate-investment",
-        "source": "Fintech Singapore",
-        "published_at": "2026-12-18T03:52:28+00:00",
-        "summary": "MAS and FinDev Canada signed an MoU to explore joint financing opportunities for Asia-Pacific climate projects, potentially including investments through FAST-P, and to exchange expertise on blended finance. For regional banking and wealth delivery, this is a possible development in sustainable-finance collaboration; the article specifies no transactions, commitments or implementation timetable.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 4,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 4
-      },
-      {
-        "id": "feed0ad05e18d7c78c29",
-        "title": "Nvidia’s banking chief urges banks to build AI around their own data",
-        "url": "https://superpowerdaily.com/posts/nvidia-s-banking-chief-urges-banks-to-build-ai-around-their-own-data",
-        "source": "Superpower Daily",
-        "published_at": "2026-12-18T06:29:41.003000+00:00",
-        "summary": "Nvidia banking and insurance chief Aser Blanco argued that banks should build AI around their own data, citing Revolut’s PRAGMA research as an example of a model trained on banking-event sequences and evaluated for tasks including credit scoring, fraud detection and customer lifetime-value prediction. The article says the research reports performance gains across multiple domains, while explicitly noting that this is research evidence, not proof of customer benefits at scale. For delivery decisions, data quality, deployment cost and evidence of benefits across intended tasks are relevant evaluation criteria; the article presents a vendor executive’s view and does not establish broad adoption.",
+        "id": "490da33bfa6463e69e3f",
+        "title": "AI Agent Payments Meet Stripe's New Stablecoin Bank - FinanceX Magazine",
+        "url": "https://financexmagazine.com/post/ai-agent-payments-meet-stripes-new-stablecoin-bank",
+        "source": "FinanceX Magazine (search dated 2026-12-26)",
+        "published_at": "2026-12-25T13:00:08.190000+00:00",
+        "summary": "FinanceX Magazine describes December announcements involving a US national trust charter for Stripe’s Bridge subsidiary, single-use payment credentials for an AI shopping assistant, and Razorpay’s AI commerce infrastructure. The examples point to changing payment controls and customer consent needs as AI agents take on transaction tasks; the article reports vendor announcements and does not establish widespread customer adoption.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
+        "hsbc_relevancy": 4,
+        "adam_rel": 5,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 5
       }
     ],
     "categories": {
+      "HSBC News": "#dc2626",
       "AI & Technology": "#6366f1",
       "Operations & Change": "#7c3aed",
       "Competitor Intelligence": "#0891b2",
-      "Regulatory & Markets": "#d97706"
+      "Private Banking & Wealth": "#059669"
     }
   }
 }
