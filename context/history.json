@@ -1,6 +1,6 @@
 {
   "adam": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "daily": [
       {
         "date": "2026-12-28",
@@ -14,27 +14,51 @@
           "https://notebookcheck.net/ChatGPT-Claude-and-your-bank-Who-is-liable-when-AI-agents-pay.1489220.0.html",
           "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms"
         ],
+        "topics": []
+      },
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
+          "https://aimmediahouse.com/banking/stripe-is-testing-a-way-for-ai-shopping-agents-to-take-up-to-50-of-a-sale",
+          "https://cxodigitalpulse.com/anirudha-deodhar-elevated-to-chief-data-analytics-officer-for-us-consumer-banking-at-barclays",
+          "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
+          "https://privatebankerinternational.com/news/kotak-wealth-arm-indias-family-succession-demand",
+          "https://privatebankerinternational.com/news/lgt-becomes-wealth-partner-for-australian-open",
+          "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+          "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
+          "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking"
+        ],
         "topics": [
-          "Cyber remediation speed may constrain safe change windows",
-          "Agent-led payments put consent and credential controls in focus",
-          "Wealth growth plans depend on operational capacity"
+          "Standard Chartered reports access disruption across three Asian markets",
+          "AI-agent transaction authority remains a proposed control issue",
+          "Maybank response combines containment with continued service access"
         ]
       }
     ],
     "covered_urls": [
       "https://ad-hoc-news.de/boerse/news/corporate-news/hsbc-stock-malta-approvals-and-hong-kong-asset-deal-in-focus/70701984",
+      "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
+      "https://aimmediahouse.com/banking/stripe-is-testing-a-way-for-ai-shopping-agents-to-take-up-to-50-of-a-sale",
       "https://businesstoday.in/technology/story/cyber-warfare-how-cheap-ai-agents-are-putting-global-banks-on-edge-575715-2026-12-26",
+      "https://cxodigitalpulse.com/anirudha-deodhar-elevated-to-chief-data-analytics-officer-for-us-consumer-banking-at-barclays",
       "https://digitalpakistan.pk/standard-chartered-is-backing-haier-with-150-million",
       "https://financexmagazine.com/post/ai-agent-payments-meet-stripes-new-stablecoin-bank",
       "https://goodyfeed.com/maybank-singapore-hit-by-cyberattack-with-s227000-in-unauthorised-transfers-about-1160-customers-affected",
       "https://hapakenya.com/2026/12/26/standard-chartered-faces-backlash-over-manual-sc-shilingi-funds-withdrawal-process",
+      "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
       "https://notebookcheck.net/ChatGPT-Claude-and-your-bank-Who-is-liable-when-AI-agents-pay.1489220.0.html",
+      "https://privatebankerinternational.com/news/kotak-wealth-arm-indias-family-succession-demand",
+      "https://privatebankerinternational.com/news/lgt-becomes-wealth-partner-for-australian-open",
+      "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+      "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
+      "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking",
       "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms"
     ],
     "covered_topics": [
-      "Agent-led payments put consent and credential controls in focus",
-      "Cyber remediation speed may constrain safe change windows",
-      "Wealth growth plans depend on operational capacity"
+      "AI-agent transaction authority remains a proposed control issue",
+      "Maybank response combines containment with continued service access",
+      "Standard Chartered reports access disruption across three Asian markets"
     ]
   }
 }
