@@ -1,6 +1,6 @@
 {
   "adam": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "daily": [
       {
         "date": "2026-12-28",
@@ -29,10 +29,23 @@
           "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
           "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking"
         ],
+        "topics": []
+      },
+      {
+        "date": "2026-12-30",
+        "urls": [
+          "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
+          "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
+          "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
+          "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
+          "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
+          "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+          "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong"
+        ],
         "topics": [
-          "Standard Chartered reports access disruption across three Asian markets",
-          "AI-agent transaction authority remains a proposed control issue",
-          "Maybank response combines containment with continued service access"
+          "Agent permissions and customer protection",
+          "Sequencing AI-agent delivery in wealth",
+          "HKMA response adds reporting and stability expectations to the outage"
         ]
       }
     ],
@@ -40,25 +53,32 @@
       "https://ad-hoc-news.de/boerse/news/corporate-news/hsbc-stock-malta-approvals-and-hong-kong-asset-deal-in-focus/70701984",
       "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
       "https://aimmediahouse.com/banking/stripe-is-testing-a-way-for-ai-shopping-agents-to-take-up-to-50-of-a-sale",
+      "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
       "https://businesstoday.in/technology/story/cyber-warfare-how-cheap-ai-agents-are-putting-global-banks-on-edge-575715-2026-12-26",
       "https://cxodigitalpulse.com/anirudha-deodhar-elevated-to-chief-data-analytics-officer-for-us-consumer-banking-at-barclays",
       "https://digitalpakistan.pk/standard-chartered-is-backing-haier-with-150-million",
+      "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
       "https://financexmagazine.com/post/ai-agent-payments-meet-stripes-new-stablecoin-bank",
+      "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
       "https://goodyfeed.com/maybank-singapore-hit-by-cyberattack-with-s227000-in-unauthorised-transfers-about-1160-customers-affected",
       "https://hapakenya.com/2026/12/26/standard-chartered-faces-backlash-over-manual-sc-shilingi-funds-withdrawal-process",
       "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
+      "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
+      "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
+      "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
       "https://notebookcheck.net/ChatGPT-Claude-and-your-bank-Who-is-liable-when-AI-agents-pay.1489220.0.html",
       "https://privatebankerinternational.com/news/kotak-wealth-arm-indias-family-succession-demand",
       "https://privatebankerinternational.com/news/lgt-becomes-wealth-partner-for-australian-open",
+      "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
       "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
       "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
       "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking",
       "https://wealthmanagement.com/insights-analysis/wmiq-research-the-growth-outlook-for-wealth-management-firms"
     ],
     "covered_topics": [
-      "AI-agent transaction authority remains a proposed control issue",
-      "Maybank response combines containment with continued service access",
-      "Standard Chartered reports access disruption across three Asian markets"
+      "Agent permissions and customer protection",
+      "HKMA response adds reporting and stability expectations to the outage",
+      "Sequencing AI-agent delivery in wealth"
     ]
   }
 }

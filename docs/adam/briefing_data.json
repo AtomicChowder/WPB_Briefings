@@ -3,41 +3,49 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Tuesday, 29 December 2026",
-  "date_str": "2026-12-29",
-  "generated_at": "2026-12-29T07:00:04.854120+08:00",
-  "total_articles": 9,
+  "briefing_date": "Wednesday, 30 December 2026",
+  "date_str": "2026-12-30",
+  "generated_at": "2026-12-30T07:00:05.264299+08:00",
+  "total_articles": 7,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "Standard Chartered reports access disruption across three Asian markets",
-      "context_html": "The bank said technical difficulties affected access to select services in Singapore, Hong Kong and Malaysia, with its initial probe not indicating a cyber incident. For regional delivery, a practical question is how incident triage distinguishes shared-platform faults from security events while communicating service scope and restoration status. The supplied report gives neither the root cause nor the duration.",
+      "headline": "Agent permissions and customer protection",
+      "context_html": "The RBI describes governance expectations for autonomous agents, while the FCA cautions consumers against sharing bank credentials and reports HSBC’s restriction on agent access. For banking operations, a key control question is how permitted access, transaction limits and customer support routes fit together without relying on customers to disclose login credentials. The RBI framework is voluntary, and the FCA article does not specify individual case outcomes.",
       "source_links": [
         {
-          "url": "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
-          "title": "Standard Chartered bank hit by digital banking disruptions across Asia - India's News.Net"
+          "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+          "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking"
+        },
+        {
+          "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
+          "title": "Don't give AI agents your bank password, UK watchdog warns"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "AI-agent transaction authority remains a proposed control issue",
-      "context_html": "ChainIT’s filing urges regulators to require checks on agent identity, delegated authority, compliance and accountability; this is advocacy by a vendor, not an adopted rule. For banking operations, the concrete design question is whether permissions can be checked at each transaction and revoked in time, without relying on the agent to determine its own authority. The article does not establish regulatory acceptance or broad bank adoption.",
+      "headline": "Sequencing AI-agent delivery in wealth",
+      "context_html": "Huawei Cloud recommends beginning with frequent, lower-risk tasks and preserving human approval for high-risk decisions; QNB’s Avaloq selection is a separate example of integration across wealth channels and relationship-manager tools. A practical decision criterion is whether process ownership, data integration and manual fallback are ready before expanding automation across client and staff workflows. Huawei’s recommendations are vendor views, and QNB’s report provides no rollout timetable or measured results.",
       "source_links": [
         {
-          "url": "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking",
-          "title": "Federal Regulators Urged to Mandate AI Agent Accountability in Banking"
+          "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
+          "title": "Asian banks urged to scale AI agents through low-risk tasks"
+        },
+        {
+          "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
+          "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "Maybank response combines containment with continued service access",
-      "context_html": "The report says Maybank suspended web banking, cut transfer limits and kept mobile, card and ATM services running, while MAS followed up and alerted financial institutions. For APAC incident planning, this illustrates the operational trade-off between restricting exposed channels and retaining essential access; a practical control question is how channel-specific restrictions and customer assistance are coordinated. The article does not describe the attack method or establish which controls would have prevented it.",
+      "headline": "HKMA response adds reporting and stability expectations to the outage",
+      "context_html": "The HKMA required Standard Chartered to submit a report and take effective measures to strengthen system stability, and the bank said Hong Kong services had resumed. For regional delivery, a practical question is what evidence demonstrates service recovery across affected channels and supports customer updates; the disruption’s cause is not reported.",
       "source_links": [
         {
-          "url": "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
-          "title": "MAS closely following up with Maybank Singapore on cyberattack, unauthorised fund transfers of $227k"
+          "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
+          "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions"
         }
       ],
       "is_update": false
@@ -46,273 +54,220 @@
   "articles_by_category": {
     "Competitor Intelligence": [
       {
-        "id": "01e2213d1b70d4974f57",
-        "title": "Standard Chartered bank hit by digital banking disruptions across Asia - India's News.Net",
-        "url": "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
-        "source": "India's News.Net (search dated 2026-12-28)",
-        "published_at": "2026-12-28T20:18:00+00:00",
-        "summary": "Standard Chartered said technical difficulties affected access to select banking services in Singapore, Hong Kong and Malaysia on December 28, and that its initial investigation did not indicate a cybersecurity issue; the cause and restoration status are not given in this report. The outage is a relevant regional resilience example, but the article does not establish a link to the separate incidents it also lists at Indian financial institutions.",
+        "id": "f2c78f3308194c2974b7",
+        "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions",
+        "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
+        "source": "South China Morning Post",
+        "published_at": "2026-12-28T22:07:25+08:00",
+        "summary": "The HKMA said it was highly concerned about Standard Chartered’s multi-market online and mobile banking disruption, required the bank to submit a report and strengthen system stability, and asked it to improve customer communications. Standard Chartered Hong Kong said services had resumed; the report also discusses a separate earlier incident involving limited personal information and prior outages. For regional change execution, the regulator’s reporting and stability demands make recovery evidence and customer communications relevant operational considerations; the cause of this disruption remains undisclosed.",
         "category": "Competitor Intelligence",
-        "hsbc_relevancy": 8,
-        "adam_rel": 8,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 8
-      },
-      {
-        "id": "44b0288ff5c49bf51ad7",
-        "title": "Industrial Development Bank appoints Mohamed Ishak as CIO",
-        "url": "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
-        "source": "Tech Observer Magazine",
-        "published_at": "2026-12-28T12:13:05+05:30",
-        "summary": "Industrial Development Bank in Egypt promoted Mohamed Ishak to CIO in December 2026. The bank says he has more than 26 years of banking technology experience, including work on core banking modernisation, ERP and data governance; the appointment is a competitor leadership change, but the article gives no detail on a specific transformation programme.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 5,
-        "adam_rel": 5,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 5
-      },
-      {
-        "id": "f2bf64d67efbbb2d0093",
-        "title": "Anirudha Deodhar Elevated to Chief Data & Analytics Officer for US Consumer Banking at Barclays.",
-        "url": "https://cxodigitalpulse.com/anirudha-deodhar-elevated-to-chief-data-analytics-officer-for-us-consumer-banking-at-barclays",
-        "source": "CXO Digitalpulse",
-        "published_at": "2026-12-28T06:14:23+00:00",
-        "summary": "Barclays elevated Anirudha Deodhar to Chief Data & Analytics Officer for its US Consumer Banking business. The report says the role is expected to contribute to data, analytics and technology-led transformation, but supplies no programme details; the appointment is a competitor leadership signal rather than evidence of a specific delivery change.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 5,
-        "adam_rel": 5,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 5
-      }
-    ],
-    "Regulatory & Markets": [
-      {
-        "id": "f3af959e82f2ddf3e651",
-        "title": "MAS closely following up with Maybank Singapore on cyberattack, unauthorised fund transfers of $227k",
-        "url": "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
-        "source": "The Straits Times",
-        "published_at": "2026-12-27T15:13:00+00:00",
-        "summary": "Maybank Singapore said a cyber incident affected about 1,160 customers, with 138 incurring unauthorised transfers totalling S$227,000; it said affected customers would be reimbursed. The bank suspended web banking, reduced online transfer limits and kept mobile, card and ATM services available while investigating with MAS, CSA and police. The article adds that MAS is following up closely and alerted financial institutions to take precautions; these details point to containment and customer-support decisions, while the report does not establish the attack method.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 8,
+        "hsbc_relevancy": 6,
         "adam_rel": 8,
         "noise_level": 2,
         "is_update": true,
         "user_relevance": 8
       }
     ],
-    "Private Banking & Wealth": [
+    "Regulatory & Markets": [
       {
-        "id": "bc9e60e995da27b79702",
-        "title": "Kotak wealth arm bets on India’s family succession demand – report - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/kotak-wealth-arm-indias-family-succession-demand",
-        "source": "Private Banker International",
-        "published_at": "2026-12-28T09:44:04+00:00",
-        "summary": "Kotak Mahindra Bank’s wealth arm is targeting demand for succession and family-governance advice as control passes to younger heirs, including entrepreneurs in smaller Indian cities. A Kotak executive said 60% to 70% of business families in its portfolio want succession and governance planning; this is a competitor positioning signal, not evidence of market-wide demand or a specified service rollout.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 6,
+        "id": "d160d9febdc5c046b136",
+        "title": "Don't give AI agents your bank password, UK watchdog warns",
+        "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
+        "source": "EasternEye",
+        "published_at": "2026-12-29T09:56:59+00:00",
+        "summary": "The FCA warns consumers not to give AI agents banking passwords and advises checking permissions and transaction approvals; its cited research says 16% of adults and nearly a third of 18- to 24-year-olds had used a personal AI agent. The article says HSBC is among UK banks that prohibit agents accessing accounts or conducting online transactions. For banks, customer terms and safe alternatives to credential sharing are relevant controls; the report does not detail how any individual dispute would be resolved.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 7,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "162760178b2c8c62384c",
-        "title": "LGT becomes wealth partner for Australian Open - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/lgt-becomes-wealth-partner-for-australian-open",
-        "source": "Private Banker International",
-        "published_at": "2026-12-28T10:26:05+00:00",
-        "summary": "LGT entered a multi-year agreement to be the Australian Open’s official wealth management partner, providing a platform to connect with audiences in Australia and the wider Asia-Pacific region. The sponsorship extends LGT’s regional profile, though the article does not describe any associated wealth-service or operating changes.",
-        "category": "Private Banking & Wealth",
+        "id": "29fbf8ff0e1608a89d7b",
+        "title": "MAS Fines Six Singapore Payment Firms S$1.32m Over AML Gaps",
+        "url": "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
+        "source": "JournalArta",
+        "published_at": "2026-12-29T01:57:17+00:00",
+        "summary": "MAS imposed S$1.32 million in composition penalties on six Singapore Major Payment Institutions for AML/CFT breaches involving cross-border money transfers; five had screening deficiencies and five omitted originator information from payment messages. MAS said all six had remediation plans and that it would monitor progress. For banking operations, the findings make customer due diligence and preservation of payment-message information concrete control points; the report does not describe the firms’ detailed remediation plans.",
+        "category": "Regulatory & Markets",
         "hsbc_relevancy": 5,
-        "adam_rel": 4,
+        "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
+        "user_relevance": 6
+      },
+      {
+        "id": "9528953816dff5487651",
+        "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+        "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+        "source": "Livemint",
+        "published_at": "2026-12-29T13:11:37+05:30",
+        "summary": "The RBI’s 2025–26 banking report highlights accountability, customer protection, explainability, privacy, security and third-party dependency risks as AI agents gain autonomy. Its voluntary principles-based guidance calls for task-suitability assessment, limits on autonomy, human intervention and ongoing oversight; the RBI also describes AI use in supervisory analysis. For banks, the report makes governance and supervisory evidence relevant to AI change decisions, but does not establish that the proposed practices have been adopted across the sector.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 4,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      }
+    ],
+    "Private Banking & Wealth": [
+      {
+        "id": "7b8f6a47f52219607c87",
+        "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global",
+        "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
+        "source": "FinTech Global",
+        "published_at": "2026-12-29T08:12:02+00:00",
+        "summary": "QNB Group selected Avaloq’s core platform, digital banking and relationship-manager workplace products for its Qatar-based asset and wealth management business, integrating them with existing technology. The report describes consolidated client information and digital access to balances, holdings, transactions, payments and investment orders. This is a regional wealth-platform implementation example; delivery will depend on integrating advisory, investment and digital workflows, while the article gives no implementation timetable or outcome data.",
+        "category": "Private Banking & Wealth",
+        "hsbc_relevancy": 5,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
       }
     ],
     "AI & Technology": [
       {
-        "id": "58b272be837e6ab0b965",
-        "title": "Capital One Will Hold Customers Liable for AI Agents That Ignore Instructions. - AIM Media House",
-        "url": "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
-        "source": "AIM Media House",
-        "published_at": "2026-12-28T15:30:00+00:00",
-        "summary": "AIM Media House reports that Capital One’s terms are due to take effect on January 23, 2027, assigning customers responsibility for certain AI-tool activity even when it does not follow their instructions, subject to legal limits; its account of Capital One’s wording relies on a Yahoo Finance summary rather than the bank’s agreement. The article also describes related terms at Wells Fargo, Truist and BBVA. These differing clauses make customer authorization, permitted access and liability boundaries concrete change considerations, but the report does not establish how a particular dispute would be resolved.",
+        "id": "7a060dd232deeb1db202",
+        "title": "Asian banks urged to scale AI agents through low-risk tasks",
+        "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
+        "source": "Asian Business Review",
+        "published_at": "2026-12-29T13:38:45+08:00",
+        "summary": "Huawei Cloud urged Asia-Pacific banks to start AI-agent deployment with frequent, low-risk tasks, retain human approval for high-risk decisions and govern identities, permissions and tool access. It cited examples at ICBC and China Merchants Bank and recommended measuring return on investment rather than AI-call volume. This vendor perspective points to a practical sequencing choice for banking change: define control thresholds and manual alternatives alongside use-case value; the article does not establish broader adoption or independently validate the cited examples.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "74c62bf0dbb2c2d8a50e",
-        "title": "Federal Regulators Urged to Mandate AI Agent Accountability in Banking",
-        "url": "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking",
-        "source": "TradingView",
-        "published_at": "2026-12-27T23:05:51+00:00",
-        "summary": "ChainIT says it submitted a December 16 comment to US banking regulators proposing accountability requirements for AI agents, including verification of identity, authority, compliance and responsibility before authorization and payment. This is a vendor proposal, not an adopted regulatory requirement; it illustrates the controls banks may need to evaluate if agent-led transactions become relevant to their services.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 3,
-        "adam_rel": 6,
+        "hsbc_relevancy": 4,
+        "adam_rel": 7,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
-      },
+        "user_relevance": 7
+      }
+    ],
+    "HSBC News": [
       {
-        "id": "3cbff0f4e1783bbfb964",
-        "title": "Stripe Is Testing a Way for AI Shopping Agents to Take Up to 50% of a Sale. - AIM Media House",
-        "url": "https://aimmediahouse.com/banking/stripe-is-testing-a-way-for-ai-shopping-agents-to-take-up-to-50-of-a-sale",
-        "source": "AIM Media House",
-        "published_at": "2026-12-28T13:30:00+00:00",
-        "summary": "Stripe is testing a private-preview feature that lets an issuer attach a percentage fee to a shared payment token used by an AI shopping agent, with the fee billed separately to a business named by the issuer. The article says refunds or disputes do not reverse the fee in the preview, and reports no public data on actual agent fee rates; this raises a specific settlement and returns-control question for businesses, but does not establish broad adoption.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 3,
-        "adam_rel": 5,
-        "noise_level": 2,
+        "id": "5d027e5a961b683417a9",
+        "title": "HSBC Bank plc Admits Seven Linked Notes to London Stock Exchange Main Market on 29 December 2026",
+        "url": "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
+        "source": "kalkine.co.uk",
+        "published_at": "2026-12-29T11:00:00+00:00",
+        "summary": "HSBC Bank plc announced the issuance and London Stock Exchange admission of seven series of structured notes linked to UKSED3P Investments Limited, with a combined value exceeding £10.1 million. The article identifies individual series and values but provides no coupon rates or maturity dates. This is a specific HSBC capital-markets issuance rather than evidence of a change to wealth or banking operations.",
+        "category": "HSBC News",
+        "hsbc_relevancy": 7,
+        "adam_rel": 3,
+        "noise_level": 1,
         "is_update": false,
-        "user_relevance": 5
+        "user_relevance": 3
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "01e2213d1b70d4974f57",
-        "title": "Standard Chartered bank hit by digital banking disruptions across Asia - India's News.Net",
-        "url": "https://indiasnews.net/news/279529954/standard-chartered-bank-hit-by-digital-banking-disruptions-across-asia",
-        "source": "India's News.Net (search dated 2026-12-28)",
-        "published_at": "2026-12-28T20:18:00+00:00",
-        "summary": "Standard Chartered said technical difficulties affected access to select banking services in Singapore, Hong Kong and Malaysia on December 28, and that its initial investigation did not indicate a cybersecurity issue; the cause and restoration status are not given in this report. The outage is a relevant regional resilience example, but the article does not establish a link to the separate incidents it also lists at Indian financial institutions.",
+        "id": "f2c78f3308194c2974b7",
+        "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions",
+        "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
+        "source": "South China Morning Post",
+        "published_at": "2026-12-28T22:07:25+08:00",
+        "summary": "The HKMA said it was highly concerned about Standard Chartered’s multi-market online and mobile banking disruption, required the bank to submit a report and strengthen system stability, and asked it to improve customer communications. Standard Chartered Hong Kong said services had resumed; the report also discusses a separate earlier incident involving limited personal information and prior outages. For regional change execution, the regulator’s reporting and stability demands make recovery evidence and customer communications relevant operational considerations; the cause of this disruption remains undisclosed.",
         "category": "Competitor Intelligence",
-        "hsbc_relevancy": 8,
-        "adam_rel": 8,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 8
-      },
-      {
-        "id": "f3af959e82f2ddf3e651",
-        "title": "MAS closely following up with Maybank Singapore on cyberattack, unauthorised fund transfers of $227k",
-        "url": "https://straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
-        "source": "The Straits Times",
-        "published_at": "2026-12-27T15:13:00+00:00",
-        "summary": "Maybank Singapore said a cyber incident affected about 1,160 customers, with 138 incurring unauthorised transfers totalling S$227,000; it said affected customers would be reimbursed. The bank suspended web banking, reduced online transfer limits and kept mobile, card and ATM services available while investigating with MAS, CSA and police. The article adds that MAS is following up closely and alerted financial institutions to take precautions; these details point to containment and customer-support decisions, while the report does not establish the attack method.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 8,
+        "hsbc_relevancy": 6,
         "adam_rel": 8,
         "noise_level": 2,
         "is_update": true,
         "user_relevance": 8
       },
       {
-        "id": "bc9e60e995da27b79702",
-        "title": "Kotak wealth arm bets on India’s family succession demand – report - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/kotak-wealth-arm-indias-family-succession-demand",
-        "source": "Private Banker International",
-        "published_at": "2026-12-28T09:44:04+00:00",
-        "summary": "Kotak Mahindra Bank’s wealth arm is targeting demand for succession and family-governance advice as control passes to younger heirs, including entrepreneurs in smaller Indian cities. A Kotak executive said 60% to 70% of business families in its portfolio want succession and governance planning; this is a competitor positioning signal, not evidence of market-wide demand or a specified service rollout.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 6,
+        "id": "d160d9febdc5c046b136",
+        "title": "Don't give AI agents your bank password, UK watchdog warns",
+        "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
+        "source": "EasternEye",
+        "published_at": "2026-12-29T09:56:59+00:00",
+        "summary": "The FCA warns consumers not to give AI agents banking passwords and advises checking permissions and transaction approvals; its cited research says 16% of adults and nearly a third of 18- to 24-year-olds had used a personal AI agent. The article says HSBC is among UK banks that prohibit agents accessing accounts or conducting online transactions. For banks, customer terms and safe alternatives to credential sharing are relevant controls; the report does not detail how any individual dispute would be resolved.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 7,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "58b272be837e6ab0b965",
-        "title": "Capital One Will Hold Customers Liable for AI Agents That Ignore Instructions. - AIM Media House",
-        "url": "https://aimmediahouse.com/banking/capital-one-will-hold-customers-liable-for-ai-agents-that-ignore-instructions",
-        "source": "AIM Media House",
-        "published_at": "2026-12-28T15:30:00+00:00",
-        "summary": "AIM Media House reports that Capital One’s terms are due to take effect on January 23, 2027, assigning customers responsibility for certain AI-tool activity even when it does not follow their instructions, subject to legal limits; its account of Capital One’s wording relies on a Yahoo Finance summary rather than the bank’s agreement. The article also describes related terms at Wells Fargo, Truist and BBVA. These differing clauses make customer authorization, permitted access and liability boundaries concrete change considerations, but the report does not establish how a particular dispute would be resolved.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 5,
-        "adam_rel": 6,
-        "noise_level": 2,
-        "is_update": false,
-        "user_relevance": 6
-      },
-      {
-        "id": "44b0288ff5c49bf51ad7",
-        "title": "Industrial Development Bank appoints Mohamed Ishak as CIO",
-        "url": "https://techobserver.in/news/business/industrial-development-bank-appoints-mohamed-ishak-cio-330937",
-        "source": "Tech Observer Magazine",
-        "published_at": "2026-12-28T12:13:05+05:30",
-        "summary": "Industrial Development Bank in Egypt promoted Mohamed Ishak to CIO in December 2026. The bank says he has more than 26 years of banking technology experience, including work on core banking modernisation, ERP and data governance; the appointment is a competitor leadership change, but the article gives no detail on a specific transformation programme.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 5,
-        "adam_rel": 5,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 5
-      },
-      {
-        "id": "f2bf64d67efbbb2d0093",
-        "title": "Anirudha Deodhar Elevated to Chief Data & Analytics Officer for US Consumer Banking at Barclays.",
-        "url": "https://cxodigitalpulse.com/anirudha-deodhar-elevated-to-chief-data-analytics-officer-for-us-consumer-banking-at-barclays",
-        "source": "CXO Digitalpulse",
-        "published_at": "2026-12-28T06:14:23+00:00",
-        "summary": "Barclays elevated Anirudha Deodhar to Chief Data & Analytics Officer for its US Consumer Banking business. The report says the role is expected to contribute to data, analytics and technology-led transformation, but supplies no programme details; the appointment is a competitor leadership signal rather than evidence of a specific delivery change.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 5,
-        "adam_rel": 5,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 5
-      },
-      {
-        "id": "162760178b2c8c62384c",
-        "title": "LGT becomes wealth partner for Australian Open - Private Banker International",
-        "url": "https://privatebankerinternational.com/news/lgt-becomes-wealth-partner-for-australian-open",
-        "source": "Private Banker International",
-        "published_at": "2026-12-28T10:26:05+00:00",
-        "summary": "LGT entered a multi-year agreement to be the Australian Open’s official wealth management partner, providing a platform to connect with audiences in Australia and the wider Asia-Pacific region. The sponsorship extends LGT’s regional profile, though the article does not describe any associated wealth-service or operating changes.",
+        "id": "7b8f6a47f52219607c87",
+        "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global",
+        "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
+        "source": "FinTech Global",
+        "published_at": "2026-12-29T08:12:02+00:00",
+        "summary": "QNB Group selected Avaloq’s core platform, digital banking and relationship-manager workplace products for its Qatar-based asset and wealth management business, integrating them with existing technology. The report describes consolidated client information and digital access to balances, holdings, transactions, payments and investment orders. This is a regional wealth-platform implementation example; delivery will depend on integrating advisory, investment and digital workflows, while the article gives no implementation timetable or outcome data.",
         "category": "Private Banking & Wealth",
         "hsbc_relevancy": 5,
-        "adam_rel": 4,
+        "adam_rel": 7,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 4
+        "user_relevance": 7
       },
       {
-        "id": "74c62bf0dbb2c2d8a50e",
-        "title": "Federal Regulators Urged to Mandate AI Agent Accountability in Banking",
-        "url": "https://tradingview.com/news/eqs:60baf4b29094b:0-federal-regulators-urged-to-mandate-ai-agent-accountability-in-banking",
-        "source": "TradingView",
-        "published_at": "2026-12-27T23:05:51+00:00",
-        "summary": "ChainIT says it submitted a December 16 comment to US banking regulators proposing accountability requirements for AI agents, including verification of identity, authority, compliance and responsibility before authorization and payment. This is a vendor proposal, not an adopted regulatory requirement; it illustrates the controls banks may need to evaluate if agent-led transactions become relevant to their services.",
+        "id": "7a060dd232deeb1db202",
+        "title": "Asian banks urged to scale AI agents through low-risk tasks",
+        "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
+        "source": "Asian Business Review",
+        "published_at": "2026-12-29T13:38:45+08:00",
+        "summary": "Huawei Cloud urged Asia-Pacific banks to start AI-agent deployment with frequent, low-risk tasks, retain human approval for high-risk decisions and govern identities, permissions and tool access. It cited examples at ICBC and China Merchants Bank and recommended measuring return on investment rather than AI-call volume. This vendor perspective points to a practical sequencing choice for banking change: define control thresholds and manual alternatives alongside use-case value; the article does not establish broader adoption or independently validate the cited examples.",
         "category": "AI & Technology",
-        "hsbc_relevancy": 3,
+        "hsbc_relevancy": 4,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "5d027e5a961b683417a9",
+        "title": "HSBC Bank plc Admits Seven Linked Notes to London Stock Exchange Main Market on 29 December 2026",
+        "url": "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
+        "source": "kalkine.co.uk",
+        "published_at": "2026-12-29T11:00:00+00:00",
+        "summary": "HSBC Bank plc announced the issuance and London Stock Exchange admission of seven series of structured notes linked to UKSED3P Investments Limited, with a combined value exceeding £10.1 million. The article identifies individual series and values but provides no coupon rates or maturity dates. This is a specific HSBC capital-markets issuance rather than evidence of a change to wealth or banking operations.",
+        "category": "HSBC News",
+        "hsbc_relevancy": 7,
+        "adam_rel": 3,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 3
+      },
+      {
+        "id": "29fbf8ff0e1608a89d7b",
+        "title": "MAS Fines Six Singapore Payment Firms S$1.32m Over AML Gaps",
+        "url": "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
+        "source": "JournalArta",
+        "published_at": "2026-12-29T01:57:17+00:00",
+        "summary": "MAS imposed S$1.32 million in composition penalties on six Singapore Major Payment Institutions for AML/CFT breaches involving cross-border money transfers; five had screening deficiencies and five omitted originator information from payment messages. MAS said all six had remediation plans and that it would monitor progress. For banking operations, the findings make customer due diligence and preservation of payment-message information concrete control points; the report does not describe the firms’ detailed remediation plans.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 5,
         "adam_rel": 6,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 6
       },
       {
-        "id": "3cbff0f4e1783bbfb964",
-        "title": "Stripe Is Testing a Way for AI Shopping Agents to Take Up to 50% of a Sale. - AIM Media House",
-        "url": "https://aimmediahouse.com/banking/stripe-is-testing-a-way-for-ai-shopping-agents-to-take-up-to-50-of-a-sale",
-        "source": "AIM Media House",
-        "published_at": "2026-12-28T13:30:00+00:00",
-        "summary": "Stripe is testing a private-preview feature that lets an issuer attach a percentage fee to a shared payment token used by an AI shopping agent, with the fee billed separately to a business named by the issuer. The article says refunds or disputes do not reverse the fee in the preview, and reports no public data on actual agent fee rates; this raises a specific settlement and returns-control question for businesses, but does not establish broad adoption.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 3,
-        "adam_rel": 5,
-        "noise_level": 2,
+        "id": "9528953816dff5487651",
+        "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+        "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+        "source": "Livemint",
+        "published_at": "2026-12-29T13:11:37+05:30",
+        "summary": "The RBI’s 2025–26 banking report highlights accountability, customer protection, explainability, privacy, security and third-party dependency risks as AI agents gain autonomy. Its voluntary principles-based guidance calls for task-suitability assessment, limits on autonomy, human intervention and ongoing oversight; the RBI also describes AI use in supervisory analysis. For banks, the report makes governance and supervisory evidence relevant to AI change decisions, but does not establish that the proposed practices have been adopted across the sector.",
+        "category": "Regulatory & Markets",
+        "hsbc_relevancy": 4,
+        "adam_rel": 7,
+        "noise_level": 1,
         "is_update": false,
-        "user_relevance": 5
+        "user_relevance": 7
       }
     ],
     "categories": {
       "Competitor Intelligence": "#0891b2",
       "Regulatory & Markets": "#d97706",
       "Private Banking & Wealth": "#059669",
-      "AI & Technology": "#6366f1"
+      "AI & Technology": "#6366f1",
+      "HSBC News": "#dc2626"
     }
   }
 }
