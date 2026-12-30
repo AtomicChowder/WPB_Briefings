@@ -3,94 +3,116 @@
   "user_name": "Adam Chow",
   "user_display_name": "Adam",
   "user_title": "Head of Change Execution, WPB Private Banking & Wealth Solutions, Asia Pacific",
-  "briefing_date": "Wednesday, 30 December 2026",
-  "date_str": "2026-12-30",
-  "generated_at": "2026-12-30T07:00:05.264299+08:00",
+  "briefing_date": "Thursday, 31 December 2026",
+  "date_str": "2026-12-31",
+  "generated_at": "2026-12-31T07:00:05.340724+08:00",
   "total_articles": 7,
   "breaking_news": [],
   "talking_points": [
     {
-      "headline": "Agent permissions and customer protection",
-      "context_html": "The RBI describes governance expectations for autonomous agents, while the FCA cautions consumers against sharing bank credentials and reports HSBC’s restriction on agent access. For banking operations, a key control question is how permitted access, transaction limits and customer support routes fit together without relying on customers to disclose login credentials. The RBI framework is voluntary, and the FCA article does not specify individual case outcomes.",
+      "headline": "HKMA guidance links cyber readiness to endpoint exposure",
+      "context_html": "The HKMA reported that most of the more than 10 cybersecurity reports it received since its endpoint scan began involved attacks on bank systems, and published AI-cyber guidance and use cases. For APAC change delivery, a practical question is whether endpoint inventories, partner-data exposure and incident-response evidence are addressed together when systems or access paths change. The article does not identify the affected banks or describe the underlying incidents.",
       "source_links": [
         {
-          "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-          "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking"
-        },
-        {
-          "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
-          "title": "Don't give AI agents your bank password, UK watchdog warns"
+          "url": "https://thestandard.com.hk/finance/article/352675/HKMA-urges-stronger-bank-defenses-as-AI-driven-cyber-attacks-grow-more-sophisticated",
+          "title": "HKMA urges stronger bank defenses as AI-driven cyber attacks grow more sophisticated"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "Sequencing AI-agent delivery in wealth",
-      "context_html": "Huawei Cloud recommends beginning with frequent, lower-risk tasks and preserving human approval for high-risk decisions; QNB’s Avaloq selection is a separate example of integration across wealth channels and relationship-manager tools. A practical decision criterion is whether process ownership, data integration and manual fallback are ready before expanding automation across client and staff workflows. Huawei’s recommendations are vendor views, and QNB’s report provides no rollout timetable or measured results.",
+      "headline": "MAS enforcement highlights review and remediation controls",
+      "context_html": "MAS cited late or inadequate customer reviews, transaction monitoring and source-of-wealth checks at three financial institutions, which have appointed independent reviewers after remediation. For change execution, a useful control question is whether review backlogs, high-risk cases and remediation validation have clear owners and auditable completion evidence. The article gives no detail on the firms’ remediation plans or reviewer findings.",
       "source_links": [
         {
-          "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
-          "title": "Asian banks urged to scale AI agents through low-risk tasks"
-        },
-        {
-          "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
-          "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global"
+          "url": "https://businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
+          "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total S$5.5 million"
         }
       ],
       "is_update": false
     },
     {
-      "headline": "HKMA response adds reporting and stability expectations to the outage",
-      "context_html": "The HKMA required Standard Chartered to submit a report and take effective measures to strengthen system stability, and the bank said Hong Kong services had resumed. For regional delivery, a practical question is what evidence demonstrates service recovery across affected channels and supports customer updates; the disruption’s cause is not reported.",
+      "headline": "Hong Kong settlement disruption shows participant dependency",
+      "context_html": "The report says a Standard Chartered fault delayed clearing and settlement while CHATS remained operational, and other banks drew a record HK$35.3 billion from the HKMA discount window. This points to a resilience dependency beyond the central platform: operational readiness and liquidity arrangements at key settlement institutions and counterparties. The article does not disclose the fault’s cause, and the reported liquidity draw is from this single source.",
       "source_links": [
         {
-          "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
-          "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions"
+          "url": "https://disruptionbanking.com/2026/12/30/did-standard-chartereds-outage-just-expose-hong-kongs-rtgs-weak-spot",
+          "title": "Did Standard Chartered’s Outage Just Expose Hong Kong’s RTGS Weak Spot?"
         }
       ],
       "is_update": false
     }
   ],
   "articles_by_category": {
-    "Competitor Intelligence": [
+    "Operations & Change": [
       {
-        "id": "f2c78f3308194c2974b7",
-        "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions",
-        "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
-        "source": "South China Morning Post",
-        "published_at": "2026-12-28T22:07:25+08:00",
-        "summary": "The HKMA said it was highly concerned about Standard Chartered’s multi-market online and mobile banking disruption, required the bank to submit a report and strengthen system stability, and asked it to improve customer communications. Standard Chartered Hong Kong said services had resumed; the report also discusses a separate earlier incident involving limited personal information and prior outages. For regional change execution, the regulator’s reporting and stability demands make recovery evidence and customer communications relevant operational considerations; the cause of this disruption remains undisclosed.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 6,
+        "id": "dcb5864c3337c934eb56",
+        "title": "Did Standard Chartered’s Outage Just Expose Hong Kong’s RTGS Weak Spot?",
+        "url": "https://disruptionbanking.com/2026/12/30/did-standard-chartereds-outage-just-expose-hong-kongs-rtgs-weak-spot",
+        "source": "Disruption Banking",
+        "published_at": "2026-12-30T11:54:10+00:00",
+        "summary": "Disruption Banking reports that a December 28 technical fault at Standard Chartered delayed interbank clearing and settlement in Hong Kong, while CHATS itself remained operational; it says other banks drew a record HK$35.3 billion from the HKMA discount window. The report highlights that payment continuity depends not only on the core platform but also on settlement institutions and participants; it does not identify the fault’s cause or independently establish the operational impact beyond the reported liquidity draw.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 7,
         "adam_rel": 8,
-        "noise_level": 2,
+        "noise_level": 1,
         "is_update": true,
         "user_relevance": 8
       }
     ],
     "Regulatory & Markets": [
       {
-        "id": "d160d9febdc5c046b136",
-        "title": "Don't give AI agents your bank password, UK watchdog warns",
-        "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
-        "source": "EasternEye",
-        "published_at": "2026-12-29T09:56:59+00:00",
-        "summary": "The FCA warns consumers not to give AI agents banking passwords and advises checking permissions and transaction approvals; its cited research says 16% of adults and nearly a third of 18- to 24-year-olds had used a personal AI agent. The article says HSBC is among UK banks that prohibit agents accessing accounts or conducting online transactions. For banks, customer terms and safe alternatives to credential sharing are relevant controls; the report does not detail how any individual dispute would be resolved.",
+        "id": "49c4f06f9be0454b5e7a",
+        "title": "HKMA urges stronger bank defenses as AI-driven cyber attacks grow more sophisticated",
+        "url": "https://thestandard.com.hk/finance/article/352675/HKMA-urges-stronger-bank-defenses-as-AI-driven-cyber-attacks-grow-more-sophisticated",
+        "source": "The Standard (HK)",
+        "published_at": "2026-12-30T15:46:23+08:00",
+        "summary": "The HKMA said Hong Kong banks must comprehensively scan internet-accessible endpoints and reported that about 80% of more than 10 cybersecurity reports received since the scan began involved attacks on bank systems. It also described two AI-cyber-risk publications, including a practice guide with over 20 scenarios and a catalogue of 12 defensive use cases. The guidance makes endpoint exposure, third-party data risks and response readiness concrete control considerations; the article does not identify a specific bank affected by these findings.",
         "category": "Regulatory & Markets",
-        "hsbc_relevancy": 7,
-        "adam_rel": 6,
+        "hsbc_relevancy": 6,
+        "adam_rel": 8,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 8
       },
       {
-        "id": "29fbf8ff0e1608a89d7b",
-        "title": "MAS Fines Six Singapore Payment Firms S$1.32m Over AML Gaps",
-        "url": "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
-        "source": "JournalArta",
-        "published_at": "2026-12-29T01:57:17+00:00",
-        "summary": "MAS imposed S$1.32 million in composition penalties on six Singapore Major Payment Institutions for AML/CFT breaches involving cross-border money transfers; five had screening deficiencies and five omitted originator information from payment messages. MAS said all six had remediation plans and that it would monitor progress. For banking operations, the findings make customer due diligence and preservation of payment-message information concrete control points; the report does not describe the firms’ detailed remediation plans.",
+        "id": "febb2caac797fae4fc58",
+        "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total S$5.5 million",
+        "url": "https://businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
+        "source": "The Business Times",
+        "published_at": "2026-12-30T15:01:45+00:00",
+        "summary": "The Business Times reports that MAS fined CIMB, CGSI and Raffles Family Office a combined S$5.5 million for AML/CFT deficiencies, including weaknesses in transaction review, customer due diligence and source-of-wealth checks; it says all three paid the fines, took remedial action and appointed independent reviewers. For banking operations and wealth delivery, the findings make timely review completion and independently validated remediation concrete control considerations; the article does not detail the reviewers’ work or the firms’ remediation outcomes.",
         "category": "Regulatory & Markets",
+        "hsbc_relevancy": 6,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      }
+    ],
+    "Competitor Intelligence": [
+      {
+        "id": "4e799cad7ffe746523a7",
+        "title": "Shinhan Bank creates dedicated units for retirement pension, wealth management",
+        "url": "https://mbiz.heraldcorp.com/article/10983379",
+        "source": "헤럴드경제",
+        "published_at": "2026-12-29T18:26:52+09:00",
+        "summary": "Herald Economy reports that Shinhan Bank plans dedicated retirement-pension and high-net-worth wealth units, a reorganized customer-facing sales structure, an expanded Super SOL business unit integrating digital marketing and customer management, and a financial fraud prevention center. The changes indicate a competitor is aligning business ownership, digital functions and consumer protection structures; the article does not provide implementation milestones or evidence of results.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "cba293e16c25e283e1eb",
+        "title": "NH-Amundi Asset Management appoints Shin Yong-in as next CEO - Private Banker International",
+        "url": "https://privatebankerinternational.com/news/nh-amundi-asset-management-shin-yong-in-next-ceo",
+        "source": "Private Banker International",
+        "published_at": "2026-12-30T09:44:31+00:00",
+        "summary": "NH-Amundi Asset Management appointed Shin Yong-in, previously its chief marketing officer, as CEO following shareholder approval on 24 December; he is expected to take office in early January. His prior roles included leading NH NongHyup’s wealth-management and pension businesses. This is a competitor leadership change with relevant wealth-sector experience, but the report does not describe a specific operating or transformation plan.",
+        "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 6,
         "noise_level": 1,
@@ -98,149 +120,117 @@
         "user_relevance": 6
       },
       {
-        "id": "9528953816dff5487651",
-        "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-        "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-        "source": "Livemint",
-        "published_at": "2026-12-29T13:11:37+05:30",
-        "summary": "The RBI’s 2025–26 banking report highlights accountability, customer protection, explainability, privacy, security and third-party dependency risks as AI agents gain autonomy. Its voluntary principles-based guidance calls for task-suitability assessment, limits on autonomy, human intervention and ongoing oversight; the RBI also describes AI use in supervisory analysis. For banks, the report makes governance and supervisory evidence relevant to AI change decisions, but does not establish that the proposed practices have been adopted across the sector.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 7,
+        "id": "a48a988f4f19d6b04f82",
+        "title": "Flixapay Group Appoints Halima Begum as Global Head of Wealth & Asset ManagementFlixapay Group Appoints Halima Begum as Global Head of Wealth & Asset Management",
+        "url": "https://einpresswire.com/article/965076925/flixapay-group-appoints-halima-begum-as-global-head-of-wealth-asset-management",
+        "source": "EIN Presswire",
+        "published_at": "2026-12-29T07:03:38+00:00",
+        "summary": "A press release says Flixapay Group appointed Halima Begum, formerly of Barclays Private Bank, as Global Head of Wealth & Asset Management, to lead its strategy, including a planned Wealth Division launch. The supplied release provides no details on the proposed division, launch timing or the appointee’s remit. The announcement is a limited competitor signal; its practical significance is difficult to assess without evidence of the planned service or operating model.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 3,
+        "adam_rel": 4,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 7
-      }
-    ],
-    "Private Banking & Wealth": [
-      {
-        "id": "7b8f6a47f52219607c87",
-        "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global",
-        "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
-        "source": "FinTech Global",
-        "published_at": "2026-12-29T08:12:02+00:00",
-        "summary": "QNB Group selected Avaloq’s core platform, digital banking and relationship-manager workplace products for its Qatar-based asset and wealth management business, integrating them with existing technology. The report describes consolidated client information and digital access to balances, holdings, transactions, payments and investment orders. This is a regional wealth-platform implementation example; delivery will depend on integrating advisory, investment and digital workflows, while the article gives no implementation timetable or outcome data.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      }
-    ],
-    "AI & Technology": [
-      {
-        "id": "7a060dd232deeb1db202",
-        "title": "Asian banks urged to scale AI agents through low-risk tasks",
-        "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
-        "source": "Asian Business Review",
-        "published_at": "2026-12-29T13:38:45+08:00",
-        "summary": "Huawei Cloud urged Asia-Pacific banks to start AI-agent deployment with frequent, low-risk tasks, retain human approval for high-risk decisions and govern identities, permissions and tool access. It cited examples at ICBC and China Merchants Bank and recommended measuring return on investment rather than AI-call volume. This vendor perspective points to a practical sequencing choice for banking change: define control thresholds and manual alternatives alongside use-case value; the article does not establish broader adoption or independently validate the cited examples.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 4,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
+        "user_relevance": 4
       }
     ],
     "HSBC News": [
       {
-        "id": "5d027e5a961b683417a9",
-        "title": "HSBC Bank plc Admits Seven Linked Notes to London Stock Exchange Main Market on 29 December 2026",
-        "url": "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
-        "source": "kalkine.co.uk",
-        "published_at": "2026-12-29T11:00:00+00:00",
-        "summary": "HSBC Bank plc announced the issuance and London Stock Exchange admission of seven series of structured notes linked to UKSED3P Investments Limited, with a combined value exceeding £10.1 million. The article identifies individual series and values but provides no coupon rates or maturity dates. This is a specific HSBC capital-markets issuance rather than evidence of a change to wealth or banking operations.",
+        "id": "4a1ede529c64f698ccbf",
+        "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows - Bellingham Herald",
+        "url": "https://bellinghamherald.com/news/nation-world/national/article318795534.html",
+        "source": "Bellingham Herald",
+        "published_at": "2026-12-30T07:44:01-08:00",
+        "summary": "A Reuters report on an HSBC survey said emerging-market investor net sentiment fell to 25%, its lowest level since December 2024, and that appetite for Asia fell to 12% from 46%. The survey of 103 investors managing $441 billion cited higher-for-longer US rates, slowing growth and uncertainty over AI investment among concerns. This is a market-sentiment indicator rather than a forecast of client flows; for wealth delivery, it supports sensitivity to changing risk appetite, but does not establish how clients or portfolios will respond.",
         "category": "HSBC News",
         "hsbc_relevancy": 7,
-        "adam_rel": 3,
-        "noise_level": 1,
+        "adam_rel": 5,
+        "noise_level": 2,
         "is_update": false,
-        "user_relevance": 3
+        "user_relevance": 5
       }
     ]
   },
   "chart_data": {
     "articles": [
       {
-        "id": "f2c78f3308194c2974b7",
-        "title": "HKMA ‘highly concerned’ after Standard Chartered service disruptions",
-        "url": "https://scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
-        "source": "South China Morning Post",
-        "published_at": "2026-12-28T22:07:25+08:00",
-        "summary": "The HKMA said it was highly concerned about Standard Chartered’s multi-market online and mobile banking disruption, required the bank to submit a report and strengthen system stability, and asked it to improve customer communications. Standard Chartered Hong Kong said services had resumed; the report also discusses a separate earlier incident involving limited personal information and prior outages. For regional change execution, the regulator’s reporting and stability demands make recovery evidence and customer communications relevant operational considerations; the cause of this disruption remains undisclosed.",
-        "category": "Competitor Intelligence",
-        "hsbc_relevancy": 6,
+        "id": "dcb5864c3337c934eb56",
+        "title": "Did Standard Chartered’s Outage Just Expose Hong Kong’s RTGS Weak Spot?",
+        "url": "https://disruptionbanking.com/2026/12/30/did-standard-chartereds-outage-just-expose-hong-kongs-rtgs-weak-spot",
+        "source": "Disruption Banking",
+        "published_at": "2026-12-30T11:54:10+00:00",
+        "summary": "Disruption Banking reports that a December 28 technical fault at Standard Chartered delayed interbank clearing and settlement in Hong Kong, while CHATS itself remained operational; it says other banks drew a record HK$35.3 billion from the HKMA discount window. The report highlights that payment continuity depends not only on the core platform but also on settlement institutions and participants; it does not identify the fault’s cause or independently establish the operational impact beyond the reported liquidity draw.",
+        "category": "Operations & Change",
+        "hsbc_relevancy": 7,
         "adam_rel": 8,
-        "noise_level": 2,
+        "noise_level": 1,
         "is_update": true,
         "user_relevance": 8
       },
       {
-        "id": "d160d9febdc5c046b136",
-        "title": "Don't give AI agents your bank password, UK watchdog warns",
-        "url": "https://easterneye.biz/1-uk-watchdog-ai-agents-bank-password-warning",
-        "source": "EasternEye",
-        "published_at": "2026-12-29T09:56:59+00:00",
-        "summary": "The FCA warns consumers not to give AI agents banking passwords and advises checking permissions and transaction approvals; its cited research says 16% of adults and nearly a third of 18- to 24-year-olds had used a personal AI agent. The article says HSBC is among UK banks that prohibit agents accessing accounts or conducting online transactions. For banks, customer terms and safe alternatives to credential sharing are relevant controls; the report does not detail how any individual dispute would be resolved.",
+        "id": "49c4f06f9be0454b5e7a",
+        "title": "HKMA urges stronger bank defenses as AI-driven cyber attacks grow more sophisticated",
+        "url": "https://thestandard.com.hk/finance/article/352675/HKMA-urges-stronger-bank-defenses-as-AI-driven-cyber-attacks-grow-more-sophisticated",
+        "source": "The Standard (HK)",
+        "published_at": "2026-12-30T15:46:23+08:00",
+        "summary": "The HKMA said Hong Kong banks must comprehensively scan internet-accessible endpoints and reported that about 80% of more than 10 cybersecurity reports received since the scan began involved attacks on bank systems. It also described two AI-cyber-risk publications, including a practice guide with over 20 scenarios and a catalogue of 12 defensive use cases. The guidance makes endpoint exposure, third-party data risks and response readiness concrete control considerations; the article does not identify a specific bank affected by these findings.",
         "category": "Regulatory & Markets",
-        "hsbc_relevancy": 7,
-        "adam_rel": 6,
+        "hsbc_relevancy": 6,
+        "adam_rel": 8,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 6
+        "user_relevance": 8
       },
       {
-        "id": "7b8f6a47f52219607c87",
-        "title": "QNB Group bets on Avaloq to unify Qatar wealth operations - FinTech Global",
-        "url": "https://fintech.global/2026/12/29/qnb-group-bets-on-avaloq-to-unify-qatar-wealth-operations",
-        "source": "FinTech Global",
-        "published_at": "2026-12-29T08:12:02+00:00",
-        "summary": "QNB Group selected Avaloq’s core platform, digital banking and relationship-manager workplace products for its Qatar-based asset and wealth management business, integrating them with existing technology. The report describes consolidated client information and digital access to balances, holdings, transactions, payments and investment orders. This is a regional wealth-platform implementation example; delivery will depend on integrating advisory, investment and digital workflows, while the article gives no implementation timetable or outcome data.",
-        "category": "Private Banking & Wealth",
-        "hsbc_relevancy": 5,
+        "id": "4e799cad7ffe746523a7",
+        "title": "Shinhan Bank creates dedicated units for retirement pension, wealth management",
+        "url": "https://mbiz.heraldcorp.com/article/10983379",
+        "source": "헤럴드경제",
+        "published_at": "2026-12-29T18:26:52+09:00",
+        "summary": "Herald Economy reports that Shinhan Bank plans dedicated retirement-pension and high-net-worth wealth units, a reorganized customer-facing sales structure, an expanded Super SOL business unit integrating digital marketing and customer management, and a financial fraud prevention center. The changes indicate a competitor is aligning business ownership, digital functions and consumer protection structures; the article does not provide implementation milestones or evidence of results.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 6,
         "adam_rel": 7,
         "noise_level": 1,
         "is_update": false,
         "user_relevance": 7
       },
       {
-        "id": "7a060dd232deeb1db202",
-        "title": "Asian banks urged to scale AI agents through low-risk tasks",
-        "url": "https://asianbusinessreview.com/exclusive/asian-banks-urged-scale-ai-agents-through-low-risk-tasks",
-        "source": "Asian Business Review",
-        "published_at": "2026-12-29T13:38:45+08:00",
-        "summary": "Huawei Cloud urged Asia-Pacific banks to start AI-agent deployment with frequent, low-risk tasks, retain human approval for high-risk decisions and govern identities, permissions and tool access. It cited examples at ICBC and China Merchants Bank and recommended measuring return on investment rather than AI-call volume. This vendor perspective points to a practical sequencing choice for banking change: define control thresholds and manual alternatives alongside use-case value; the article does not establish broader adoption or independently validate the cited examples.",
-        "category": "AI & Technology",
-        "hsbc_relevancy": 4,
-        "adam_rel": 7,
-        "noise_level": 1,
-        "is_update": false,
-        "user_relevance": 7
-      },
-      {
-        "id": "5d027e5a961b683417a9",
-        "title": "HSBC Bank plc Admits Seven Linked Notes to London Stock Exchange Main Market on 29 December 2026",
-        "url": "https://kalkine.co.uk/news/announcements/hsbc-bank-plc-admits-seven-linked-notes-to-london-stock-exchange-main-market-on-29-december-2026",
-        "source": "kalkine.co.uk",
-        "published_at": "2026-12-29T11:00:00+00:00",
-        "summary": "HSBC Bank plc announced the issuance and London Stock Exchange admission of seven series of structured notes linked to UKSED3P Investments Limited, with a combined value exceeding £10.1 million. The article identifies individual series and values but provides no coupon rates or maturity dates. This is a specific HSBC capital-markets issuance rather than evidence of a change to wealth or banking operations.",
+        "id": "4a1ede529c64f698ccbf",
+        "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows - Bellingham Herald",
+        "url": "https://bellinghamherald.com/news/nation-world/national/article318795534.html",
+        "source": "Bellingham Herald",
+        "published_at": "2026-12-30T07:44:01-08:00",
+        "summary": "A Reuters report on an HSBC survey said emerging-market investor net sentiment fell to 25%, its lowest level since December 2024, and that appetite for Asia fell to 12% from 46%. The survey of 103 investors managing $441 billion cited higher-for-longer US rates, slowing growth and uncertainty over AI investment among concerns. This is a market-sentiment indicator rather than a forecast of client flows; for wealth delivery, it supports sensitivity to changing risk appetite, but does not establish how clients or portfolios will respond.",
         "category": "HSBC News",
         "hsbc_relevancy": 7,
-        "adam_rel": 3,
-        "noise_level": 1,
+        "adam_rel": 5,
+        "noise_level": 2,
         "is_update": false,
-        "user_relevance": 3
+        "user_relevance": 5
       },
       {
-        "id": "29fbf8ff0e1608a89d7b",
-        "title": "MAS Fines Six Singapore Payment Firms S$1.32m Over AML Gaps",
-        "url": "https://journalarta.com/en/2026/12/29/mas-fines-six-singapore-payment-firms-1-32m-aml-psn01-2026",
-        "source": "JournalArta",
-        "published_at": "2026-12-29T01:57:17+00:00",
-        "summary": "MAS imposed S$1.32 million in composition penalties on six Singapore Major Payment Institutions for AML/CFT breaches involving cross-border money transfers; five had screening deficiencies and five omitted originator information from payment messages. MAS said all six had remediation plans and that it would monitor progress. For banking operations, the findings make customer due diligence and preservation of payment-message information concrete control points; the report does not describe the firms’ detailed remediation plans.",
+        "id": "febb2caac797fae4fc58",
+        "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total S$5.5 million",
+        "url": "https://businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
+        "source": "The Business Times",
+        "published_at": "2026-12-30T15:01:45+00:00",
+        "summary": "The Business Times reports that MAS fined CIMB, CGSI and Raffles Family Office a combined S$5.5 million for AML/CFT deficiencies, including weaknesses in transaction review, customer due diligence and source-of-wealth checks; it says all three paid the fines, took remedial action and appointed independent reviewers. For banking operations and wealth delivery, the findings make timely review completion and independently validated remediation concrete control considerations; the article does not detail the reviewers’ work or the firms’ remediation outcomes.",
         "category": "Regulatory & Markets",
+        "hsbc_relevancy": 6,
+        "adam_rel": 7,
+        "noise_level": 1,
+        "is_update": false,
+        "user_relevance": 7
+      },
+      {
+        "id": "cba293e16c25e283e1eb",
+        "title": "NH-Amundi Asset Management appoints Shin Yong-in as next CEO - Private Banker International",
+        "url": "https://privatebankerinternational.com/news/nh-amundi-asset-management-shin-yong-in-next-ceo",
+        "source": "Private Banker International",
+        "published_at": "2026-12-30T09:44:31+00:00",
+        "summary": "NH-Amundi Asset Management appointed Shin Yong-in, previously its chief marketing officer, as CEO following shareholder approval on 24 December; he is expected to take office in early January. His prior roles included leading NH NongHyup’s wealth-management and pension businesses. This is a competitor leadership change with relevant wealth-sector experience, but the report does not describe a specific operating or transformation plan.",
+        "category": "Competitor Intelligence",
         "hsbc_relevancy": 5,
         "adam_rel": 6,
         "noise_level": 1,
@@ -248,25 +238,24 @@
         "user_relevance": 6
       },
       {
-        "id": "9528953816dff5487651",
-        "title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
-        "url": "https://livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
-        "source": "Livemint",
-        "published_at": "2026-12-29T13:11:37+05:30",
-        "summary": "The RBI’s 2025–26 banking report highlights accountability, customer protection, explainability, privacy, security and third-party dependency risks as AI agents gain autonomy. Its voluntary principles-based guidance calls for task-suitability assessment, limits on autonomy, human intervention and ongoing oversight; the RBI also describes AI use in supervisory analysis. For banks, the report makes governance and supervisory evidence relevant to AI change decisions, but does not establish that the proposed practices have been adopted across the sector.",
-        "category": "Regulatory & Markets",
-        "hsbc_relevancy": 4,
-        "adam_rel": 7,
+        "id": "a48a988f4f19d6b04f82",
+        "title": "Flixapay Group Appoints Halima Begum as Global Head of Wealth & Asset ManagementFlixapay Group Appoints Halima Begum as Global Head of Wealth & Asset Management",
+        "url": "https://einpresswire.com/article/965076925/flixapay-group-appoints-halima-begum-as-global-head-of-wealth-asset-management",
+        "source": "EIN Presswire",
+        "published_at": "2026-12-29T07:03:38+00:00",
+        "summary": "A press release says Flixapay Group appointed Halima Begum, formerly of Barclays Private Bank, as Global Head of Wealth & Asset Management, to lead its strategy, including a planned Wealth Division launch. The supplied release provides no details on the proposed division, launch timing or the appointee’s remit. The announcement is a limited competitor signal; its practical significance is difficult to assess without evidence of the planned service or operating model.",
+        "category": "Competitor Intelligence",
+        "hsbc_relevancy": 3,
+        "adam_rel": 4,
         "noise_level": 1,
         "is_update": false,
-        "user_relevance": 7
+        "user_relevance": 4
       }
     ],
     "categories": {
-      "Competitor Intelligence": "#0891b2",
+      "Operations & Change": "#7c3aed",
       "Regulatory & Markets": "#d97706",
-      "Private Banking & Wealth": "#059669",
-      "AI & Technology": "#6366f1",
+      "Competitor Intelligence": "#0891b2",
       "HSBC News": "#dc2626"
     }
   }
